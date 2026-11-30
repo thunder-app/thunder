@@ -2429,7 +2429,7 @@
     "@visibility": {
         "description": "Visibility heading for community"
     },
-    "submit": "Senden",
+    "submit": "Absenden",
     "thisAccount": "Dieses Konto",
     "@thisAccount": {
         "description": "Referring to the currently active account in account settings"
@@ -2937,5 +2937,76 @@
     "postTagsHelperText": "Tags mit Kommas trennen",
     "@postTagsHelperText": {
         "description": "Helper text for comma-separated post tags"
+    },
+    "deleteDraftConfirmation": "Bist du sicher, dass du diesen Entwurf löschen möchtest?",
+    "@deleteDraftConfirmation": {
+        "description": "Confirmation message for deleting a draft"
+    },
+    "directMessage": "Direktnachricht",
+    "@directMessage": {
+        "description": "Title for the private message compose page"
+    },
+    "drafts": "Entwürfe",
+    "@drafts": {
+        "description": "Heading for drafts settings"
+    },
+    "failedToCreateDefaultProfile": "Erstellung des Standardprofils fehlgeschlagen",
+    "@failedToCreateDefaultProfile": {
+        "description": "Error when session bootstrap cannot create the default anonymous profile"
+    },
+    "instanceOffline": "Instanz ist offline",
+    "instanceOnline": "Instanz ist online",
+    "instanceStatusUnknown": "Unbekannter Instanzstatus",
+    "networkErrorMessage": "Kann den Server nicht erreichen. Überprüfe deine Verbindung und versuche es erneut.",
+    "noCommunitySelected": "Keine Community ausgewählt",
+    "@noCommunitySelected": {
+        "description": "Fallback subtitle when a draft has no selected community"
+    },
+    "noDrafts": "Du hast noch keine Entwürfe",
+    "@noDrafts": {
+        "description": "Placeholder message for empty draft list"
+    },
+    "notAvailable": "N/V",
+    "piefedSupportBeta": "PieFed-Unterstützung befindet sich derzeit in der Beta-Phase.\nNoch werden nicht alle Funktionen unterstützt.",
+    "postTitleBold": "Fette Posttitel",
+    "@postTitleBold": {
+        "description": "Setting for bolding post titles"
+    },
+    "postTitleFontWeight": "Posttitel-Schriftstärke",
+    "@postTitleFontWeight": {
+        "description": "Setting for post title font weight"
+    },
+    "postTitleFontWeightBold": "Fett",
+    "@postTitleFontWeightBold": {
+        "description": "Label for bold post title font weight"
+    },
+    "postTitleFontWeightExtraBold": "Extra Fett",
+    "@postTitleFontWeightExtraBold": {
+        "description": "Label for extra bold post title font weight"
+    },
+    "postTitleFontWeightNormal": "Normal",
+    "@postTitleFontWeightNormal": {
+        "description": "Label for normal post title font weight"
+    },
+    "profileOperationInProgress": "Profilbearbeitung läuft",
+    "replyToComment": "Auf Kommentar antworten",
+    "@replyToComment": {
+        "description": "Label used for comment drafts replying to another comment"
+    },
+    "selectRecipient": "Empfänger wählen",
+    "@selectRecipient": {
+        "description": "Prompt to choose a private message recipient"
+    },
+    "send": "Senden",
+    "@send": {
+        "description": "Action to send content"
+    },
+    "untitledCommentDraft": "Kommentarentwurf ohne Titel",
+    "@untitledCommentDraft": {
+        "description": "Fallback title for comment drafts without body text"
+    },
+    "untitledPostDraft": "Postentwurf ohne Titel",
+    "@untitledPostDraft": {
+        "description": "Fallback title for post drafts without a title"
     }
 }
