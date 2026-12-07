@@ -77,10 +77,14 @@
               <!--#AUTO_GEN_INSTANCE_LIST_DO_NOT_TOUCH#-->
               <data android:host="anarchist.nexus" />
               <data android:host="ani.social" />
+              <data android:host="api-dev.rabotaem.app" />
+              <data android:host="aussie.zone" />
               <data android:host="awful.systems" />
               <data android:host="beehaw.org" />
+              <data android:host="crustaceanson.theshelf.top" />
               <data android:host="discuss.online" />
               <data android:host="discuss.tchncs.de" />
+              <data android:host="enterprise.lemmy.ml" />
               <data android:host="europe.pub" />
               <data android:host="feddit.dk" />
               <data android:host="feddit.it" />
@@ -90,7 +94,6 @@
               <data android:host="feddit.org" />
               <data android:host="feddit.uk" />
               <data android:host="fedinsfw.app" />
-              <data android:host="forum.guncadindex.com" />
               <data android:host="hexbear.net" />
               <data android:host="infosec.pub" />
               <data android:host="jlai.lu" />
@@ -101,31 +104,30 @@
               <data android:host="lemmy.ca" />
               <data android:host="lemmy.cafe" />
               <data android:host="lemmy.dbzer0.com" />
-              <data android:host="lemmy.dorfrollenspiel.de" />
+              <data android:host="lemmy.eco.br" />
               <data android:host="lemmy.ml" />
               <data android:host="lemmy.nz" />
+              <data android:host="lemmy.org" />
               <data android:host="lemmy.sdf.org" />
               <data android:host="lemmy.today" />
               <data android:host="lemmy.world" />
               <data android:host="lemmy.wtf" />
               <data android:host="lemmy.zip" />
               <data android:host="lemmygrad.ml" />
-              <data android:host="lemmynsfw.com" />
-              <data android:host="midwest.social" />
+              <data android:host="nord.pub" />
               <data android:host="pawb.social" />
               <data android:host="piefed.blahaj.zone" />
               <data android:host="piefed.ca" />
               <data android:host="piefed.social" />
               <data android:host="piefed.world" />
+              <data android:host="piefed.zip" />
               <data android:host="programming.dev" />
               <data android:host="quokk.au" />
               <data android:host="reddthat.com" />
               <data android:host="sh.itjust.works" />
-              <data android:host="slrpnk.net" />
               <data android:host="sopuli.xyz" />
               <data android:host="startrek.website" />
               <data android:host="szmer.info" />
-              <data android:host="thelemmy.club" />
               <data android:host="ttrpg.network" />
               <!--#INSTANCE_LIST_END#-->
             </intent-filter>
