@@ -5261,6 +5261,10 @@ class AppLocalizationsEnGb extends AppLocalizationsEn {
   String get nestedCommentIndicatorStyle => 'Nested Comment Indicator Style';
 
   @override
+  String get networkErrorMessage =>
+      'Unable to reach the server. Check your connection and try again.';
+
+  @override
   String get never => 'Never';
 
   @override
@@ -5591,7 +5595,22 @@ class AppLocalizationsEnGb extends AppLocalizationsEn {
   String get postTitle => 'Title';
 
   @override
+  String get postTitleBold => 'Bold post titles';
+
+  @override
   String get postTitleFontScale => 'Post Title Font Scale';
+
+  @override
+  String get postTitleFontWeight => 'Post Title Weight';
+
+  @override
+  String get postTitleFontWeightBold => 'Bold';
+
+  @override
+  String get postTitleFontWeightExtraBold => 'Extra bold';
+
+  @override
+  String get postTitleFontWeightNormal => 'Normal';
 
   @override
   String get postTogglePreview => 'Toggle Preview';

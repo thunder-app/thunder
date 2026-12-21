@@ -744,7 +744,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get deleteDraftConfirmation =>
-      'Are you sure you want to delete this draft?';
+      'Bist du sicher, dass du diesen Entwurf löschen möchtest?';
 
   @override
   String get deleteImageConfirmMessage =>
@@ -802,7 +802,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get dimReadPosts => 'Gelesene Posts ausgrauen';
 
   @override
-  String get directMessage => 'Direct message';
+  String get directMessage => 'Direktnachricht';
 
   @override
   String get disable => 'Deaktivieren';
@@ -856,7 +856,7 @@ class AppLocalizationsDe extends AppLocalizations {
       'Herunterwählen ist auf dieser Instanz deaktiviert.';
 
   @override
-  String get drafts => 'Drafts';
+  String get drafts => 'Entwürfe';
 
   @override
   String get edit => 'Bearbeiten';
@@ -1025,7 +1025,8 @@ class AppLocalizationsDe extends AppLocalizations {
   }
 
   @override
-  String get failedToCreateDefaultProfile => 'Failed to create default profile';
+  String get failedToCreateDefaultProfile =>
+      'Erstellung des Standardprofils fehlgeschlagen';
 
   @override
   String failedToLoadBlocks(Object errorMessage) {
@@ -1283,13 +1284,13 @@ class AppLocalizationsDe extends AppLocalizations {
   String get instanceNameThickness => 'Instanz Name Stärke';
 
   @override
-  String get instanceOffline => 'Instance is offline';
+  String get instanceOffline => 'Instanz ist offline';
 
   @override
-  String get instanceOnline => 'Instance is online';
+  String get instanceOnline => 'Instanz ist online';
 
   @override
-  String get instanceStatusUnknown => 'Instance status unknown';
+  String get instanceStatusUnknown => 'Unbekannter Instanzstatus';
 
   @override
   String get instances => 'Instanzen';
@@ -1609,7 +1610,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get networkErrorMessage =>
-      'Unable to reach the server. Check your connection and try again.';
+      'Kann den Server nicht erreichen. Überprüfe deine Verbindung und versuche es erneut.';
 
   @override
   String get never => 'Niemals';
@@ -1643,7 +1644,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get noCommunityBlocks => 'Keine gesperrten Communities';
 
   @override
-  String get noCommunitySelected => 'No community selected';
+  String get noCommunitySelected => 'Keine Community ausgewählt';
 
   @override
   String get noCompatibleAppFound => 'Keine kompatible App gefunden';
@@ -1656,7 +1657,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get noDisplayNameSet => 'Kein Anzeigename festgelegt';
 
   @override
-  String get noDrafts => 'You do not have any drafts yet';
+  String get noDrafts => 'Du hast noch keine Entwürfe';
 
   @override
   String get noEmailSet => 'Keine E-Mail festgelegt';
@@ -1729,7 +1730,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get normal => 'Normal';
 
   @override
-  String get notAvailable => 'N/A';
+  String get notAvailable => 'N/V';
 
   @override
   String notValidLemmyInstance(Object instance) {
@@ -1847,7 +1848,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get piefedSupportBeta =>
-      'PieFed support is currently in beta.\nNot all features are supported yet.';
+      'PieFed-Unterstützung befindet sich derzeit in der Beta-Phase.\nNoch werden nicht alle Funktionen unterstützt.';
 
   @override
   String get pinPostToCommunity => 'Post an Community anheften';
@@ -1946,19 +1947,19 @@ class AppLocalizationsDe extends AppLocalizations {
   String get postTitle => 'Titel';
 
   @override
-  String get postTitleBold => 'Bold post titles';
+  String get postTitleBold => 'Fette Posttitel';
 
   @override
   String get postTitleFontScale => 'Posttitel Schriftgröße';
 
   @override
-  String get postTitleFontWeight => 'Post Title Weight';
+  String get postTitleFontWeight => 'Posttitel-Schriftstärke';
 
   @override
-  String get postTitleFontWeightBold => 'Bold';
+  String get postTitleFontWeightBold => 'Fett';
 
   @override
-  String get postTitleFontWeightExtraBold => 'Extra bold';
+  String get postTitleFontWeightExtraBold => 'Extra Fett';
 
   @override
   String get postTitleFontWeightNormal => 'Normal';
@@ -1990,7 +1991,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get profileBio => 'Profil Beschreibung';
 
   @override
-  String get profileOperationInProgress => 'Profile operation in progress';
+  String get profileOperationInProgress => 'Profilbearbeitung läuft';
 
   @override
   String get profiles => 'Profile';
@@ -2150,7 +2151,7 @@ class AppLocalizationsDe extends AppLocalizations {
       'Das Antworten aus dieser Ansicht wird derzeit noch nicht unterstützt';
 
   @override
-  String get replyToComment => 'Reply to Comment';
+  String get replyToComment => 'Auf Kommentar antworten';
 
   @override
   String get replyToPost => 'Auf Post antworten';
@@ -2333,7 +2334,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get selectLanguage => 'Sprache auswählen';
 
   @override
-  String get selectRecipient => 'Select recipient';
+  String get selectRecipient => 'Empfänger wählen';
 
   @override
   String get selectSearchType => 'Suchart auswählen';
@@ -2342,7 +2343,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get selectText => 'Text auswählen';
 
   @override
-  String get send => 'Send';
+  String get send => 'Senden';
 
   @override
   String get sendBackgroundTestLocalNotification =>
@@ -2686,7 +2687,7 @@ class AppLocalizationsDe extends AppLocalizations {
   String get status => 'Status';
 
   @override
-  String get submit => 'Senden';
+  String get submit => 'Absenden';
 
   @override
   String get subscribe => 'Abonnieren';
@@ -3075,10 +3076,10 @@ class AppLocalizationsDe extends AppLocalizations {
   String get unsubscribed => 'Abbestellt';
 
   @override
-  String get untitledCommentDraft => 'Untitled comment draft';
+  String get untitledCommentDraft => 'Kommentarentwurf ohne Titel';
 
   @override
-  String get untitledPostDraft => 'Untitled post draft';
+  String get untitledPostDraft => 'Postentwurf ohne Titel';
 
   @override
   String updateReleased(Object version) {
