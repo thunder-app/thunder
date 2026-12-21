@@ -1,0 +1,1 @@
+Hey everyone! Thunder v0.9.0 is finally here! 🎉 This release adds direct messages, post and comment drafts, and support for PieFed tags and flairs. It also upgrades Thunder to Flutter 3.50 and includes a bunch of under-the-hood improvements. If you run into any issues, please don't hesitate to report them on GitHub!
