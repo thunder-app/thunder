@@ -1,1 +1,3615 @@
-{}
+{
+    "about": "關於",
+    "@about": {
+        "description": "About settings category."
+    },
+    "accept": "接受",
+    "@accept": {
+        "description": "The ability to accept an option"
+    },
+    "accessibility": "無障礙功能",
+    "accessibilityProfilesDescription": "無障礙設定檔可一次套用多項設定，以符合特定的無障礙需求。",
+    "account": "{count, plural, zero {帳號} one {帳號} other {帳號} } ",
+    "@account": {
+        "description": "Describes the user account",
+        "placeholders": {
+            "count": {
+                "description": "The number of accounts"
+            }
+        }
+    },
+    "accountBirthday": "帳號生日 {additionalInfo}",
+    "@accountBirthday": {
+        "description": "User descriptor for accounts created on today's date",
+        "placeholders": {
+            "additionalInfo": {
+                "description": "Additional information about the account"
+            }
+        }
+    },
+    "accountSettingOverrideWarning": "您的帳號設定會覆蓋以下設定",
+    "@accountSettingOverrideWarning": {
+        "description": "Warning for account settings override"
+    },
+    "accountSettings": "帳號設定",
+    "accountSettingsExportedSuccessfully": "Lemmy 帳號設定已成功匯出至 {savedFilePath}！",
+    "@accountSettingsExportedSuccessfully": {
+        "description": "Message shown to user when account settings are exported successfully",
+        "placeholders": {
+            "savedFilePath": {
+                "description": "The path to the saved file"
+            }
+        }
+    },
+    "accountSettingsImportedSuccessfully": "Lemmy 帳號設定已成功匯入！",
+    "@accountSettingsImportedSuccessfully": {
+        "description": "Message shown to user when account settings are imported successfully"
+    },
+    "accountSwitchParentCommentNotFound": "在「{instance}」上找不到所選的留言",
+    "@accountSwitchParentCommentNotFound": {
+        "description": "Error message for when we couldn't resolve comment to reply to",
+        "placeholders": {
+            "instance": {
+                "description": "The instance name"
+            }
+        }
+    },
+    "accountSwitchPostNotFound": "在「{instance}」上找不到所選的文章",
+    "@accountSwitchPostNotFound": {
+        "description": "Error message for when we couldn't resolve post to reply to",
+        "placeholders": {
+            "instance": {
+                "description": "The instance name"
+            }
+        }
+    },
+    "actionColors": "操作色彩",
+    "@actionColors": {
+        "description": "Setting heading for action colors"
+    },
+    "actionColorsRedirect": "想自訂色彩嗎？",
+    "@actionColorsRedirect": {
+        "description": "Redirect hint to action colors"
+    },
+    "actions": "操作",
+    "active": "活躍",
+    "activity": "活動",
+    "@activity": {
+        "description": "A heading describing a user's activity statistics (e.g., posts/comments created)"
+    },
+    "add": "新增",
+    "addAccount": "新增帳號",
+    "addAccountToSeeProfile": "登入以檢視您的帳號。",
+    "addAnonymousInstance": "新增匿名站台",
+    "addAsCommunityModerator": "設為板主",
+    "@addAsCommunityModerator": {
+        "description": "Moderator action to add a user as community moderator"
+    },
+    "addDiscussionLanguage": "新增語言",
+    "@addDiscussionLanguage": {
+        "description": "Hint for text field to add language"
+    },
+    "addKeywordFilter": "新增關鍵字",
+    "@addKeywordFilter": {
+        "description": "Hint for text field to add keyword"
+    },
+    "addOriginalPostBody": "是否加入原文內容？",
+    "@addOriginalPostBody": {
+        "description": "Prompt to add the original post body to a cross post"
+    },
+    "addToFavorites": "加入最愛",
+    "@addToFavorites": {
+        "description": "Action to add a community in drawer to favorites"
+    },
+    "addUserLabel": "新增使用者標籤",
+    "@addUserLabel": {
+        "description": "Action for adding a user label"
+    },
+    "addedCommunityToSubscriptions": "已訂閱看板",
+    "addedInstanceMod": "已新增站台管理員",
+    "@addedInstanceMod": {
+        "description": "Short decription for moderator action to add a mod to an instance"
+    },
+    "addedModToCommunity": "已新增板主",
+    "@addedModToCommunity": {
+        "description": "Short decription for moderator action to add a mod to a community"
+    },
+    "addedUserAsCommunityModerator": "已將 {username} 設為板主",
+    "@addedUserAsCommunityModerator": {
+        "description": "Short decription for moderator action to add a user as community moderator",
+        "placeholders": {
+            "username": {
+                "description": "The username of the user"
+            }
+        }
+    },
+    "admin": "站長",
+    "@admin": {
+        "description": "Role name for admin"
+    },
+    "advanced": "進階",
+    "@advanced": {
+        "description": "Heading for advanced settings"
+    },
+    "ago": "{time}前",
+    "@ago": {
+        "description": "Represents a duration in the past",
+        "placeholders": {
+            "time": {
+                "description": "The duration in the past"
+            }
+        }
+    },
+    "all": "全部",
+    "allPosts": "全部文章",
+    "allowOpenSupportedLinks": "允許應用程式開啟支援的連結。",
+    "@allowOpenSupportedLinks": {
+        "description": "Option to permit the app to open supported links."
+    },
+    "alreadyPostedTo": "已發表於",
+    "altText": "替代文字",
+    "@altText": {
+        "description": "Create/edit post field for adding alt text to an image post"
+    },
+    "alternateSources": "其他來源",
+    "@alternateSources": {
+        "description": "Action for viewing a link from alternate sources"
+    },
+    "always": "永遠",
+    "andXMore": "及其他 {count} 項",
+    "@andXMore": {
+        "description": "Represents a number of items",
+        "placeholders": {
+            "count": {
+                "description": "The number of items"
+            }
+        }
+    },
+    "animations": "動畫",
+    "anonymous": "匿名",
+    "anonymousInstances": "匿名站台",
+    "@anonymousInstances": {
+        "description": "Heading for the anonymous instances section of the login page"
+    },
+    "appLanguage": "應用程式語言",
+    "@appLanguage": {
+        "description": "Language selection in settings."
+    },
+    "appearance": "外觀",
+    "@appearance": {
+        "description": "Title of Appearance in Settings -> Appearance"
+    },
+    "applePushNotificationService": "Apple 推播通知服務",
+    "@applePushNotificationService": {
+        "description": "Describes the notification type for Apple Push Notification Service"
+    },
+    "applied": "已套用",
+    "apply": "套用",
+    "areNotificationsAllowedBySystem": "系統是否允許通知：{yesOrNo}",
+    "@areNotificationsAllowedBySystem": {
+        "description": "A status indicator for whether notifications are allowed by OS permissions",
+        "placeholders": {
+            "yesOrNo": {
+                "description": "Whether notifications are allowed by OS permissions"
+            }
+        }
+    },
+    "averageComments": "每月 {x} 則留言",
+    "@averageComments": {
+        "description": "Describes the average number of comments created in the past month",
+        "placeholders": {
+            "x": {
+                "description": "The average number of comments created in the past month"
+            }
+        }
+    },
+    "averageContributions": "每月 {x} 次貢獻",
+    "@averageContributions": {
+        "description": "Describes the average number of contributions (both posts and comments) in the past month",
+        "placeholders": {
+            "x": {
+                "description": "The average number of contributions (both posts and comments) in the past month"
+            }
+        }
+    },
+    "averagePosts": "每月 {x} 篇文章",
+    "@averagePosts": {
+        "description": "Describes the average number of posts created in the past month",
+        "placeholders": {
+            "x": {
+                "description": "The average number of posts created in the past month"
+            }
+        }
+    },
+    "back": "上一頁",
+    "backButton": "返回按鈕",
+    "backToTop": "回到頂端",
+    "backgroundCheckWarning": "請注意，背景檢查通知會消耗額外電量",
+    "@backgroundCheckWarning": {
+        "description": "Warning for enabling notifications"
+    },
+    "ban": "停權",
+    "@ban": {
+        "description": "Short decription for moderator action to ban a user"
+    },
+    "banFromCommunity": "在此看板停權",
+    "@banFromCommunity": {
+        "description": "Moderator action to ban a user from a community"
+    },
+    "bannedUser": "已停權使用者",
+    "@bannedUser": {
+        "description": "Short decription for moderator action to ban a user"
+    },
+    "bannedUserFromCommunity": "已在看板停權使用者",
+    "@bannedUserFromCommunity": {
+        "description": "Short decription for moderator action to ban a user from a community"
+    },
+    "base": "基本",
+    "@base": {
+        "description": "Description for base font scale"
+    },
+    "block": "封鎖",
+    "@block": {
+        "description": "Action for blocking an item"
+    },
+    "blockCommunity": "封鎖看板",
+    "blockCommunityInstance": "封鎖看板所屬站台",
+    "@blockCommunityInstance": {
+        "description": "Action to block the instance of a community"
+    },
+    "blockInstance": "封鎖站台",
+    "blockManagement": "封鎖管理",
+    "@blockManagement": {
+        "description": "Setting for user, community, and instance block settings"
+    },
+    "blockSettingLabel": "使用者/看板/站台封鎖",
+    "@blockSettingLabel": {
+        "description": "Setting for user, community, and instance block settings"
+    },
+    "blockUser": "封鎖使用者",
+    "blockUserInstance": "封鎖使用者所屬站台",
+    "@blockUserInstance": {
+        "description": "Action to block the instance of a user"
+    },
+    "blockedCommunities": "已封鎖的看板",
+    "blockedInstances": "已封鎖的站台",
+    "blockedUsers": "已封鎖的使用者",
+    "blue": "藍色",
+    "@blue": {
+        "description": "The color blue"
+    },
+    "bold": "粗體",
+    "@bold": {
+        "description": "Bold name thickness/weight"
+    },
+    "boldCommunityName": "看板名稱使用粗體",
+    "@boldCommunityName": {
+        "description": "Setting for bolding the community name"
+    },
+    "boldInstanceName": "站台名稱使用粗體",
+    "@boldInstanceName": {
+        "description": "Setting for bolding the instance name"
+    },
+    "boldUserName": "使用者名稱使用粗體",
+    "@boldUserName": {
+        "description": "Setting for bolding the username"
+    },
+    "bot": "機器人",
+    "@bot": {
+        "description": "Label for a bot user."
+    },
+    "browserMode": "連結開啟方式",
+    "@browserMode": {
+        "description": "Title for link handling setting (called browserMode internally)"
+    },
+    "browsingAnonymously": "您目前正以匿名方式瀏覽 {instance}。",
+    "@browsingAnonymously": {
+        "description": "Message shown to user when browsing anonymously",
+        "placeholders": {
+            "instance": {
+                "description": "The instance name"
+            }
+        }
+    },
+    "cancel": "取消",
+    "cannotReportOwnComment": "您無法檢舉自己的留言。",
+    "cantBlockAdmin": "您無法封鎖站長。",
+    "cantBlockYourself": "您無法封鎖自己。",
+    "cardPostCardMetadataItems": "卡片風格中繼資料",
+    "@cardPostCardMetadataItems": {
+        "description": "Name of setting for card post card metadata items"
+    },
+    "cardView": "卡片風格",
+    "@cardView": {
+        "description": "Label for the card view option in Setting -> Appearance -> Posts"
+    },
+    "cardViewDescription": "啟用卡片風格以調整設定",
+    "@cardViewDescription": {
+        "description": "Description for the card view subcategory in Setting -> Appearance -> Posts"
+    },
+    "cardViewSettings": "卡片風格設定",
+    "@cardViewSettings": {
+        "description": "Subcategory in Setting -> Appearance -> Posts"
+    },
+    "changeAccountSettingsFor": "變更以下帳號的設定：",
+    "@changeAccountSettingsFor": {
+        "description": "Heading for the profiler modal when changing account settings"
+    },
+    "changeNotificationSettings": "變更通知設定…",
+    "@changeNotificationSettings": {
+        "description": "A shortcut to navigate to the notification settings"
+    },
+    "changePassword": "變更密碼",
+    "@changePassword": {
+        "description": "Label for action to change password"
+    },
+    "changePasswordWarning": "若要變更密碼，系統將把您重新導向至您的站台網頁。\n\n確定要繼續嗎？",
+    "@changePasswordWarning": {
+        "description": "Warning label for changing password"
+    },
+    "changeSort": "變更排序",
+    "clearCache": "清除快取（{cacheSize}）",
+    "@clearCache": {
+        "description": "Label for action to clear cache in the dialog",
+        "placeholders": {
+            "cacheSize": {
+                "description": "The size of the cache"
+            }
+        }
+    },
+    "clearCacheLabel": "清除快取",
+    "@clearCacheLabel": {
+        "description": "Label for action to clear cache in the dialog"
+    },
+    "clearDatabase": "清除資料庫",
+    "@clearDatabase": {
+        "description": "Label for action to clear local database in the dialog"
+    },
+    "clearPreferences": "清除偏好設定",
+    "@clearPreferences": {
+        "description": "Label for action to clear local user preferences in the dialog"
+    },
+    "clearSearch": "清除搜尋",
+    "clearedCache": "已成功清除快取。",
+    "@clearedCache": {
+        "description": "Message indicating that cache was cleared successfully"
+    },
+    "clearedDatabase": "已清除本機資料庫。請重新啟動 Thunder 以使變更生效。",
+    "clearedUserPreferences": "已清除所有使用者偏好設定",
+    "close": "關閉",
+    "collapse": "收合",
+    "@collapse": {
+        "description": "Action to collapse something"
+    },
+    "collapseCommentPreview": "收合留言預覽",
+    "@collapseCommentPreview": {
+        "description": "Semantic label for the collapse button in Setting -> Appearance -> Comments"
+    },
+    "collapseInformation": "收合資訊",
+    "@collapseInformation": {
+        "description": "Describes the action to collapse information - used in FAB settings"
+    },
+    "collapseParentCommentBodyOnGesture": "收合時隱藏上層留言",
+    "@collapseParentCommentBodyOnGesture": {
+        "description": "Toggle to collapse parent comment body on gesture."
+    },
+    "collapsePost": "收合文章",
+    "collapsePostPreview": "收合文章預覽",
+    "@collapsePostPreview": {
+        "description": "Semantic label for the collapse button in Setting -> Appearance -> Posts"
+    },
+    "collapseSpoiler": "收合防雷",
+    "@collapseSpoiler": {
+        "description": "Label for collapsing spoiler"
+    },
+    "color": "色彩",
+    "@color": {
+        "description": "Describes a color"
+    },
+    "colorizeCommunityName": "看板名稱上色",
+    "@colorizeCommunityName": {
+        "description": "Setting for colorizing community name"
+    },
+    "colorizeInstanceName": "站台名稱上色",
+    "@colorizeInstanceName": {
+        "description": "Setting for colorizing instance name"
+    },
+    "colorizeUserName": "使用者名稱上色",
+    "@colorizeUserName": {
+        "description": "Setting for colorizing username"
+    },
+    "colors": "色彩",
+    "@colors": {
+        "description": "Heading for colors"
+    },
+    "combineCommentScores": "合併留言分數",
+    "@combineCommentScores": {
+        "description": "Toggle to combine comment scores."
+    },
+    "combineCommentScoresLabel": "合併留言分數",
+    "@combineCommentScoresLabel": {
+        "description": "Label for setting to combine comment scores"
+    },
+    "combineNavAndFab": "合併 FAB 與導覽按鈕",
+    "combineNavAndFabDescription": "浮動操作按鈕將顯示於導覽按鈕之間。",
+    "comfortable": "舒適",
+    "@comfortable": {
+        "description": "Describes a comfortable visual density"
+    },
+    "comment": "留言",
+    "commentActions": "留言操作",
+    "@commentActions": {
+        "description": "Title for the comment actions bottom sheet"
+    },
+    "commentBehaviourSettings": "留言",
+    "@commentBehaviourSettings": {
+        "description": "Subcategory in Setting -> General"
+    },
+    "commentFontScale": "留言內容字型大小",
+    "@commentFontScale": {
+        "description": "Setting for comment font scale"
+    },
+    "commentPreview": "依目前設定顯示留言預覽",
+    "@commentPreview": {
+        "description": "Description for the comment preview in Setting -> Appearance -> Comments"
+    },
+    "commentReported": "此留言已標記為待審核。",
+    "commentSavedAsDraft": "留言已存為草稿",
+    "commentShowUserAvatar": "顯示使用者頭像",
+    "@commentShowUserAvatar": {
+        "description": "Settings toggle to display user avatar alongside their display name in comments"
+    },
+    "commentShowUserInstance": "顯示使用者所屬站台",
+    "@commentShowUserInstance": {
+        "description": "Settings toggle to display user instance alongside their display name in comments"
+    },
+    "commentSortType": "留言排序方式",
+    "commentSwipeActions": "留言滑動操作",
+    "@commentSwipeActions": {
+        "description": "Setting for comment swipe actions"
+    },
+    "commentSwipeGesturesHint": "想改用按鈕操作嗎？請到一般設定的「留言」區段啟用。",
+    "comments": "留言",
+    "communities": "看板",
+    "community": "看板",
+    "communityActions": "看板操作",
+    "@communityActions": {
+        "description": "Heading for community actions page"
+    },
+    "communityEntry": "看板「{community}」",
+    "@communityEntry": {
+        "description": "Entry in list for a community to perform further actions",
+        "placeholders": {
+            "community": {
+                "description": "The name of the community"
+            }
+        }
+    },
+    "communityFormat": "看板顯示格式",
+    "@communityFormat": {
+        "description": "Setting for community full name format"
+    },
+    "communityNameColor": "看板名稱色彩",
+    "@communityNameColor": {
+        "description": "Setting for community name color"
+    },
+    "communityNameThickness": "看板名稱粗細",
+    "@communityNameThickness": {
+        "description": "Setting for community name thickness"
+    },
+    "communityStyle": "看板樣式",
+    "@communityStyle": {
+        "description": "Heading for community style setting"
+    },
+    "compact": "精簡",
+    "@compact": {
+        "description": "Describes a compact visual density"
+    },
+    "compactPostCardMetadataItems": "精簡風格中繼資料",
+    "@compactPostCardMetadataItems": {
+        "description": "Name of setting for compact post card metadata items"
+    },
+    "compactView": "精簡風格",
+    "@compactView": {
+        "description": "Label for the compact view option in Setting -> Appearance -> Posts"
+    },
+    "compactViewDescription": "啟用精簡風格以調整設定",
+    "@compactViewDescription": {
+        "description": "Description for the compact view subcategory in Setting -> Appearance -> Posts"
+    },
+    "compactViewSettings": "精簡風格設定",
+    "@compactViewSettings": {
+        "description": "Subcategory in Setting -> Appearance -> Posts"
+    },
+    "condensed": "緊湊",
+    "@condensed": {
+        "description": "Condensed post body view type"
+    },
+    "confirm": "確認",
+    "@confirm": {
+        "description": "Label for the confirm action in the dialog"
+    },
+    "confirmLogOutBody": "確定要登出嗎？",
+    "@confirmLogOutBody": {
+        "description": "The body of the confirm logout dialog"
+    },
+    "confirmLogOutTitle": "登出？",
+    "@confirmLogOutTitle": {
+        "description": "The title of the confirm logout dialog"
+    },
+    "confirmMarkAllAsReadBody": "確定要將所有回覆、提及與站內信標記為已讀嗎？",
+    "@confirmMarkAllAsReadBody": {
+        "description": "The body of the confirm mark all as read dialog"
+    },
+    "confirmMarkAllAsReadTitle": "全部標記為已讀？",
+    "@confirmMarkAllAsReadTitle": {
+        "description": "The title of the confirm mark all as read dialog"
+    },
+    "confirmResetCommentPreferences": "這將重設所有留言偏好設定。確定要繼續嗎？",
+    "@confirmResetCommentPreferences": {
+        "description": "Description for reset preferences dialog in Setting -> Appearance -> Comments"
+    },
+    "confirmResetPostPreferences": "這將重設所有文章偏好設定。確定要繼續嗎？",
+    "@confirmResetPostPreferences": {
+        "description": "Description for reset preferences dialog in Setting -> Appearance -> Posts"
+    },
+    "confirmUnsubscription": "確定要取消訂閱嗎？",
+    "@confirmUnsubscription": {
+        "description": "Ask the user to confirm that they want to unsubscribe"
+    },
+    "connectedToUnifiedPushDistributorApp": "已連線至 {app}",
+    "@connectedToUnifiedPushDistributorApp": {
+        "description": "Tell the user which UnifiedPush app we're connected to",
+        "placeholders": {
+            "app": {
+                "description": "The name of the UnifiedPush app"
+            }
+        }
+    },
+    "contentManagement": "內容管理",
+    "@contentManagement": {
+        "description": "Setting for content management (languages/blocking)"
+    },
+    "contentWarning": "內容警告",
+    "@contentWarning": {
+        "description": "Heading for content warning dialog"
+    },
+    "controversial": "爭議",
+    "copiedToClipboard": "已複製到剪貼簿",
+    "copy": "複製",
+    "copyComment": "複製留言",
+    "@copyComment": {
+        "description": "Action for copying a whole comment"
+    },
+    "copySelected": "複製所選內容",
+    "@copySelected": {
+        "description": "Action for copying selected text"
+    },
+    "copyText": "複製文字",
+    "couldNotDetermineCommentDelete": "錯誤：無法判斷要刪除的留言所屬的文章。",
+    "couldNotDeterminePostComment": "錯誤：無法判斷要留言的目標文章。",
+    "couldntCreateReport": "目前無法送出檢舉，請稍後再試",
+    "couldntFindPost": "無法載入請求的文章，它可能已被刪除或移除。",
+    "@couldntFindPost": {
+        "description": "Error message for when we can't load a post."
+    },
+    "countComments": "{count} 則留言",
+    "@countComments": {
+        "description": "Number of comments",
+        "placeholders": {
+            "count": {
+                "description": "The number of comments"
+            }
+        }
+    },
+    "countLocalSubscribers": "{count} 位本站訂閱者",
+    "@countLocalSubscribers": {
+        "description": "Number of local subscribers",
+        "placeholders": {
+            "count": {
+                "description": "The number of local subscribers"
+            }
+        }
+    },
+    "countPosts": "{count} 篇文章",
+    "@countPosts": {
+        "description": "Number of posts",
+        "placeholders": {
+            "count": {
+                "description": "The number of posts"
+            }
+        }
+    },
+    "countSubscribers": "{count} 位訂閱者",
+    "@countSubscribers": {
+        "description": "Number of subscribers",
+        "placeholders": {
+            "count": {
+                "description": "The number of subscribers"
+            }
+        }
+    },
+    "countUsers": "{count} 位使用者",
+    "@countUsers": {
+        "description": "Describes a certain number of users",
+        "placeholders": {
+            "count": {
+                "description": "The number of users"
+            }
+        }
+    },
+    "countUsersActiveDay": "每日 {count} 位使用者",
+    "@countUsersActiveDay": {
+        "description": "Number of users active in the last day",
+        "placeholders": {
+            "count": {
+                "description": "The number of users active in the last day"
+            }
+        }
+    },
+    "countUsersActiveHalfYear": "每半年 {count} 位使用者",
+    "@countUsersActiveHalfYear": {
+        "description": "Number of users active in the last half year",
+        "placeholders": {
+            "count": {
+                "description": "The number of users active in the last half year"
+            }
+        }
+    },
+    "countUsersActiveMonth": "每月 {count} 位使用者",
+    "@countUsersActiveMonth": {
+        "description": "Number of users active in the last month",
+        "placeholders": {
+            "count": {
+                "description": "The number of users active in the last month"
+            }
+        }
+    },
+    "countUsersActiveWeek": "每週 {count} 位使用者",
+    "@countUsersActiveWeek": {
+        "description": "Number of users active in the last week",
+        "placeholders": {
+            "count": {
+                "description": "The number of users active in the last week"
+            }
+        }
+    },
+    "createAccount": "建立帳號",
+    "createComment": "發表留言",
+    "createNewCrossPost": "建立新轉貼",
+    "createPost": "發表文章",
+    "created": "建立於 {date}",
+    "@created": {
+        "description": "The date that something was created",
+        "placeholders": {
+            "date": {
+                "description": "The date that something was created"
+            }
+        }
+    },
+    "createdToday": "今日建立",
+    "@createdToday": {
+        "description": "An account descriptor for an account with a birthday today"
+    },
+    "creator": "建立者",
+    "@creator": {
+        "description": "The creator filter for searches."
+    },
+    "crossPostedFrom": "轉貼自：{postUrl}",
+    "@crossPostedFrom": {
+        "description": "Initial heading for text-based cross-post",
+        "placeholders": {
+            "postUrl": {
+                "description": "The URL of the post that was cross-posted from"
+            }
+        }
+    },
+    "crossPostedTo": "轉貼至",
+    "currentLongPress": "目前設為長按",
+    "currentNotificationsMode": "目前通知模式：{mode}",
+    "@currentNotificationsMode": {
+        "description": "A status indicator for the current notifications mode",
+        "placeholders": {
+            "mode": {
+                "description": "The current notifications mode"
+            }
+        }
+    },
+    "currentSinglePress": "目前設為短按",
+    "customizeSwipeActions": "自訂滑動操作（輕觸即可變更）",
+    "dangerZone": "危險區域",
+    "@dangerZone": {
+        "description": "Describes a section where the actions could be dangerous (e.g., permanently deleting account)"
+    },
+    "dark": "深色",
+    "@dark": {
+        "description": "Describes using the dark theme"
+    },
+    "databaseExportWarning": "資料庫可能包含與您 Lemmy 帳號相關的敏感資訊。匯出後請勿與他人分享。確定要繼續嗎？",
+    "@databaseExportWarning": {
+        "description": "Message shown to the user when exporting the db"
+    },
+    "databaseExportedSuccessfully": "資料庫已成功匯出至「{savedFilePath}」",
+    "@databaseExportedSuccessfully": {
+        "description": "Message shown to the user when the db was successfully exported",
+        "placeholders": {
+            "savedFilePath": {
+                "description": "The path to the saved file"
+            }
+        }
+    },
+    "databaseImportedSuccessfully": "資料庫已成功匯入！",
+    "@databaseImportedSuccessfully": {
+        "description": "Message shown to the user when the db was successfully imported"
+    },
+    "databaseNotExportedSuccessfully": "資料庫未成功匯出，或操作已取消。",
+    "@databaseNotExportedSuccessfully": {
+        "description": "Message shown to the user when the db was unsuccessfully exported"
+    },
+    "databaseNotImportedSuccessfully": "資料庫未成功匯入，或操作已取消。",
+    "@databaseNotImportedSuccessfully": {
+        "description": "Message shown to the user when the db was unsuccessfully imported"
+    },
+    "dateFormat": "日期格式",
+    "@dateFormat": {
+        "description": "Setting for date format"
+    },
+    "debug": "除錯",
+    "@debug": {
+        "description": "Debug settings category."
+    },
+    "debugDescription": "以下除錯設定僅應用於疑難排解。",
+    "@debugDescription": {
+        "description": "Explanation for debug settings page"
+    },
+    "debugNotificationsDescription": "使用以下選項來排解通知相關問題。",
+    "@debugNotificationsDescription": {
+        "description": "A description for the notification debugging section"
+    },
+    "decline": "拒絕",
+    "@decline": {
+        "description": "The ability to decline an option"
+    },
+    "defaultColor": "預設",
+    "@defaultColor": {
+        "description": "Default setting value (e.g., color)"
+    },
+    "defaultCommentSortType": "預設留言排序方式",
+    "@defaultCommentSortType": {
+        "description": "Setting for default comment sort type"
+    },
+    "defaultFeedSortType": "預設動態排序方式",
+    "@defaultFeedSortType": {
+        "description": "Default sorting type for the feed."
+    },
+    "defaultFeedType": "預設動態類型",
+    "@defaultFeedType": {
+        "description": "Default listing type for the feed."
+    },
+    "delete": "刪除",
+    "deleteAccount": "刪除帳號",
+    "@deleteAccount": {
+        "description": "Label for action to delete account"
+    },
+    "deleteAccountDescription": "若要永久刪除您的帳號，系統將把您重新導向至您的站台網頁。\n\n確定要繼續嗎？",
+    "@deleteAccountDescription": {
+        "description": "Description for confirmation action to delete account"
+    },
+    "deleteComment": "刪除留言",
+    "@deleteComment": {
+        "description": "Action for deleting a comment"
+    },
+    "deleteDraftConfirmation": "確定要刪除這份草稿嗎？",
+    "@deleteDraftConfirmation": {
+        "description": "Confirmation message for deleting a draft"
+    },
+    "deleteImageConfirmMessage": "確定要刪除這張圖片嗎？",
+    "@deleteImageConfirmMessage": {
+        "description": "Confirmation messages for deleting an image"
+    },
+    "deleteImageConfirmTitle": "刪除？",
+    "@deleteImageConfirmTitle": {
+        "description": "Confirmation title message for deleting an image"
+    },
+    "deleteLocalDatabase": "刪除本機資料庫",
+    "@deleteLocalDatabase": {
+        "description": "Label for action to delete local database"
+    },
+    "deleteLocalDatabaseDescription": "此操作會移除本機資料庫，並將您的所有帳號登出。\n\n確定要繼續嗎？",
+    "@deleteLocalDatabaseDescription": {
+        "description": "Description for confirmation action to delete local database"
+    },
+    "deleteLocalPreferences": "刪除本機偏好設定",
+    "@deleteLocalPreferences": {
+        "description": "Label for action to delete local preferences"
+    },
+    "deleteLocalPreferencesDescription": "這將清除您在 Thunder 中的所有偏好設定與組態。\n\n確定要繼續嗎？",
+    "@deleteLocalPreferencesDescription": {
+        "description": "Description for confirmation action to delete local preferences"
+    },
+    "deletePost": "刪除文章",
+    "@deletePost": {
+        "description": "Action for deleting a post"
+    },
+    "deleteUserLabelConfirmation": "確定要刪除此標籤嗎？",
+    "@deleteUserLabelConfirmation": {
+        "description": "Confirmation message for deleting a label"
+    },
+    "deleted": "已刪除",
+    "@deleted": {
+        "description": "Status to indicate that an item has been deleted"
+    },
+    "deletedByCreator": "已被作者刪除",
+    "@deletedByCreator": {
+        "description": "Placeholder text for a comment deleted by the creator. Be sure to keep this lowercase."
+    },
+    "deletedByModerator": "已被板主刪除",
+    "@deletedByModerator": {
+        "description": "Placeholder text for a comment deleted by a moderator. Be sure to keep this lowercase."
+    },
+    "deletedComment": "已刪除的留言",
+    "@deletedComment": {
+        "description": "Message shown when a comment is deleted"
+    },
+    "deletedPost": "已刪除的文章",
+    "@deletedPost": {
+        "description": "Message shown when a post is deleted"
+    },
+    "deselectUndeterminedWarning": "如果取消勾選「未確定」，您將看不到大多數的內容。",
+    "detailedReason": "原因：{reason}",
+    "@detailedReason": {
+        "description": "The reason for the moderation action",
+        "placeholders": {
+            "reason": {
+                "description": "The reason for the moderation action"
+            }
+        }
+    },
+    "dimReadPosts": "淡化已讀文章",
+    "@dimReadPosts": {
+        "description": "Description of the effect on read posts."
+    },
+    "directMessage": "站內信",
+    "@directMessage": {
+        "description": "Title for the private message compose page"
+    },
+    "disable": "停用",
+    "@disable": {
+        "description": "Action for disabling something"
+    },
+    "disablePushNotifications": "停用推播通知",
+    "@disablePushNotifications": {
+        "description": "Description when disabling push notifications"
+    },
+    "disabled": "已停用",
+    "@disabled": {
+        "description": "Describes the state of something that is disabled"
+    },
+    "discussionLanguages": "討論語言",
+    "@discussionLanguages": {
+        "description": "Only load posts and communities in your language(s)"
+    },
+    "discussionLanguagesTooltip": "內容會依所選語言進行篩選。",
+    "dismissRead": "略過已讀",
+    "displayName": "顯示名稱",
+    "@displayName": {
+        "description": "Label for display name"
+    },
+    "displayUserScore": "顯示使用者分數（Karma）。",
+    "@displayUserScore": {
+        "description": "Option for displaying user scores or karma."
+    },
+    "dividerAppearance": "分隔線外觀",
+    "@dividerAppearance": {
+        "description": "Divider appearance category"
+    },
+    "doNotShowAgain": "不再顯示",
+    "@doNotShowAgain": {
+        "description": "Action for hiding something permanently"
+    },
+    "doNotSupportMultipleUnifiedPushApps": "偵測到多個相容的應用程式；請僅保留一個",
+    "@doNotSupportMultipleUnifiedPushApps": {
+        "description": "Tell the user we don't currently support multiple UnifiedPush apps"
+    },
+    "downloadingMedia": "正在下載要分享的媒體…",
+    "downvote": "倒讚",
+    "@downvote": {
+        "description": "Action for downvoting a post/comment"
+    },
+    "downvoteColor": "倒讚色彩",
+    "@downvoteColor": {
+        "description": "Name of downvote color setting"
+    },
+    "downvoted": "已倒讚",
+    "@downvoted": {
+        "description": "Short description for downvoting a post/comment"
+    },
+    "downvotesDisabled": "此站台已停用倒讚功能。",
+    "drafts": "草稿",
+    "@drafts": {
+        "description": "Heading for drafts settings"
+    },
+    "edit": "編輯",
+    "editComment": "編輯留言",
+    "editPost": "編輯文章",
+    "@editPost": {
+        "description": "Title when editing a post."
+    },
+    "email": "電子郵件",
+    "@email": {
+        "description": "Label for email input"
+    },
+    "empty": "空白",
+    "emptyInbox": "清空信箱",
+    "emptyUri": "連結為空。請提供有效的動態連結以繼續。",
+    "@emptyUri": {
+        "description": "Error message for empty link."
+    },
+    "enableCommentNavigation": "啟用留言導覽",
+    "@enableCommentNavigation": {
+        "description": "Setting for enable comment navigation"
+    },
+    "enableExperimentalFeatures": "啟用實驗性功能",
+    "@enableExperimentalFeatures": {
+        "description": "Setting to enable experimental features"
+    },
+    "enableFeedFab": "在動態中啟用浮動按鈕",
+    "@enableFeedFab": {
+        "description": "Enable the Floating Action Button for the feed"
+    },
+    "enableFloatingButtonOnFeeds": "在動態中啟用浮動按鈕",
+    "@enableFloatingButtonOnFeeds": {
+        "description": "Setting for enable floating button on feeds"
+    },
+    "enableFloatingButtonOnPosts": "在文章中啟用浮動按鈕",
+    "@enableFloatingButtonOnPosts": {
+        "description": "Setting for enable floating button on posts"
+    },
+    "enableInboxNotifications": "啟用信箱通知",
+    "@enableInboxNotifications": {
+        "description": "Setting name for inbox notifications"
+    },
+    "enablePostFab": "在文章中啟用浮動按鈕",
+    "@enablePostFab": {
+        "description": "Enable the Floating Action Button for the post"
+    },
+    "endOfComments": "已到留言結尾",
+    "endSearch": "結束搜尋",
+    "errorDeletingImage": "刪除圖片時發生錯誤：{error}",
+    "@errorDeletingImage": {
+        "description": "Error message for deleting an image",
+        "placeholders": {
+            "error": {
+                "description": "The error message"
+            }
+        }
+    },
+    "errorDownloadingMedia": "無法下載要分享的媒體檔案：{errorMessage}",
+    "@errorDownloadingMedia": {
+        "description": "Error message for downloading media",
+        "placeholders": {
+            "errorMessage": {
+                "description": "The error message"
+            }
+        }
+    },
+    "errorImportingAccountSettings": "匯入設定時發生錯誤。檔案格式可能不正確。",
+    "@errorImportingAccountSettings": {
+        "description": "Message shown to user when account there was an error importing the settings"
+    },
+    "errorInitializingClient": "初始化用戶端時發生錯誤",
+    "@errorInitializingClient": {
+        "description": "Error message for initializing client"
+    },
+    "errorLoadingAccountSettings": "載入設定檔時發生錯誤，或操作已取消。",
+    "@errorLoadingAccountSettings": {
+        "description": "Message shown to user when there was an error loading the settings file"
+    },
+    "errorMarkingReplyRead": "將回覆標記為已讀時發生錯誤。",
+    "@errorMarkingReplyRead": {
+        "description": "Error message for marking a reply read"
+    },
+    "errorMarkingReplyUnread": "將回覆標記為未讀時發生錯誤。",
+    "@errorMarkingReplyUnread": {
+        "description": "Error message for marking a reply unread"
+    },
+    "errorNoActiveInstance": "找不到作用中的站台",
+    "@errorNoActiveInstance": {
+        "description": "Error message for no active instance found"
+    },
+    "errorParsingJson": "解析所選檔案時發生錯誤。它可能不是有效的 JSON。",
+    "@errorParsingJson": {
+        "description": "Message shown to user when there was an error parsing the selected file"
+    },
+    "errorSavingAccountSettings": "儲存設定檔時發生錯誤，或操作已取消。",
+    "@errorSavingAccountSettings": {
+        "description": "Message shown to user when there was an error saving the settings file"
+    },
+    "exceptionProcessingUri": "處理連結時發生錯誤。它可能在您的站台上無法使用。",
+    "@exceptionProcessingUri": {
+        "description": "An unspecified error during link processing."
+    },
+    "excessiveApiCallsWarning": "由於關鍵字篩選，您的動態可能需要較長時間載入。",
+    "@excessiveApiCallsWarning": {
+        "description": "A message shown to the user when the feed is taking a long time to load, possibly because many posts are being filtered out due to their keyword filters"
+    },
+    "expand": "展開",
+    "@expand": {
+        "description": "Action to expand something"
+    },
+    "expandCommentPreview": "展開留言預覽",
+    "@expandCommentPreview": {
+        "description": "Semantic label for the expand button in Setting -> Appearance -> Comments"
+    },
+    "expandInformation": "展開資訊",
+    "@expandInformation": {
+        "description": "Describes the action to expand information - used in FAB settings"
+    },
+    "expandOptions": "展開選項",
+    "expandPost": "展開文章",
+    "expandPostPreview": "展開文章預覽",
+    "@expandPostPreview": {
+        "description": "Semantic label for the expand button in Setting -> Appearance -> Posts"
+    },
+    "expandSpoiler": "展開防雷",
+    "@expandSpoiler": {
+        "description": "Label for expanding spoiler"
+    },
+    "expanded": "已展開",
+    "@expanded": {
+        "description": "Expanded post body view type"
+    },
+    "experimentalFeatures": "實驗性功能",
+    "@experimentalFeatures": {
+        "description": "Name of setting for experimental features"
+    },
+    "experimentalFeaturesDescription": "這些功能仍在開發中，可能不穩定，請自行評估風險。必須重新啟動 Thunder 才會生效。",
+    "@experimentalFeaturesDescription": {
+        "description": "Description for experimental features setting"
+    },
+    "exploreInstance": "探索站台",
+    "@exploreInstance": {
+        "description": "Button for exploring an instance"
+    },
+    "exportDatabase": "匯出資料庫",
+    "@exportDatabase": {
+        "description": "Name of the setting for exporting the db"
+    },
+    "exportDatabaseSubtitle": "資料庫包含帳號、最愛、匿名訂閱及使用者標籤的資訊。",
+    "@exportDatabaseSubtitle": {
+        "description": "Subtitle of setting for exporting the db"
+    },
+    "exportLemmyAccountSettingsDescription": "匯出 Lemmy 帳號設定",
+    "@exportLemmyAccountSettingsDescription": {
+        "description": "Description for setting related to Lemmy account settings export"
+    },
+    "exportSettingsSubtitle": "設定包含您在 Thunder 中調整的所有偏好設定。",
+    "@exportSettingsSubtitle": {
+        "description": "Subtitle of setting for exporting settings"
+    },
+    "extraLarge": "特大",
+    "@extraLarge": {
+        "description": "Description for extra large font scale"
+    },
+    "failedToBlock": "封鎖失敗：{errorMessage}",
+    "@failedToBlock": {
+        "description": "Error message for when we fail to block a user",
+        "placeholders": {
+            "errorMessage": {
+                "description": "The error message"
+            }
+        }
+    },
+    "failedToCommunicateWithThunderNotificationServer": "無法連線至位於 {serverAddress} 的 Thunder 通知伺服器。",
+    "@failedToCommunicateWithThunderNotificationServer": {
+        "description": "Error message for when we fail to communicate with Thunder notification server",
+        "placeholders": {
+            "serverAddress": {
+                "description": "The address of the Thunder notification server"
+            }
+        }
+    },
+    "failedToCreateDefaultProfile": "無法建立預設設定檔",
+    "@failedToCreateDefaultProfile": {
+        "description": "Error when session bootstrap cannot create the default anonymous profile"
+    },
+    "failedToLoadBlocks": "無法載入封鎖清單：{errorMessage}",
+    "@failedToLoadBlocks": {
+        "description": "Error message for when we fail to load blocks",
+        "placeholders": {
+            "errorMessage": {
+                "description": "The error message"
+            }
+        }
+    },
+    "failedToLoadVideo": "無法載入影片。要改在瀏覽器中開啟連結嗎？",
+    "@failedToLoadVideo": {
+        "description": "Error message that displays when we fail to load a video"
+    },
+    "failedToPerformAction": "操作執行失敗",
+    "@failedToPerformAction": {
+        "description": "Error message when we fail to perform an action"
+    },
+    "failedToUnblock": "無法解除封鎖：{errorMessage}",
+    "@failedToUnblock": {
+        "description": "Error message for when we fail to unblock a user",
+        "placeholders": {
+            "errorMessage": {
+                "description": "The error message"
+            }
+        }
+    },
+    "failedToUpdateNotificationSettings": "更新通知設定失敗",
+    "@failedToUpdateNotificationSettings": {
+        "description": "Error message when failed to update notification settings."
+    },
+    "favorite": "最愛",
+    "@favorite": {
+        "description": "Action for favoriting a community"
+    },
+    "favorites": "最愛",
+    "@favorites": {
+        "description": "The favorited communities on the drawer"
+    },
+    "featuredPost": "精選文章",
+    "@featuredPost": {
+        "description": "Short decription for moderator action to feature a post"
+    },
+    "feed": "動態",
+    "feedBehaviourSettings": "動態",
+    "@feedBehaviourSettings": {
+        "description": "Subcategory in Setting -> General"
+    },
+    "feedSettings": "動態設定",
+    "@feedSettings": {
+        "description": "Feed settings category."
+    },
+    "feedTypeAndSorts": "預設動態類型與排序",
+    "@feedTypeAndSorts": {
+        "description": "Subcategory in Setting -> General"
+    },
+    "fetchAccountError": "無法判斷帳號",
+    "filteringBy": "依 {entity} 篩選",
+    "@filteringBy": {
+        "description": "Filtering by a community or creator in search.",
+        "placeholders": {
+            "entity": {
+                "description": "The entity that is being filtered by"
+            }
+        }
+    },
+    "filters": "篩選器",
+    "@filters": {
+        "description": "Category to describe various filters (user, community, instance blocking)"
+    },
+    "floatingActionButton": "浮動操作按鈕",
+    "@floatingActionButton": {
+        "description": "Floating Action Button settings category."
+    },
+    "floatingActionButtonInformation": "Thunder 提供完全可自訂的 FAB 體驗，並支援以下手勢：\n- 向上滑動以顯示更多 FAB 操作\n- 向下/向上滑動以隱藏或顯示 FAB\n\n若要自訂 FAB 的主要與次要操作，請長按下方任一操作。",
+    "@floatingActionButtonInformation": {
+        "description": "Description of the FAB in the settings page"
+    },
+    "floatingActionButtonLongPressDescription": "代表 FAB 的長按操作。",
+    "@floatingActionButtonLongPressDescription": {
+        "description": "Description of the FAB's long-press action"
+    },
+    "floatingActionButtonSinglePressDescription": "代表 FAB 的短按操作。",
+    "@floatingActionButtonSinglePressDescription": {
+        "description": "Description of the FAB's single-press action"
+    },
+    "fonts": "字型",
+    "@fonts": {
+        "description": "Settings category for fonts"
+    },
+    "forward": "下一頁",
+    "@forward": {
+        "description": "Label for navigating forward (e.g., in a browser)"
+    },
+    "foundUnifiedPushDistribtorApp": "找到相容的應用程式；請重新啟動 Thunder 以連線",
+    "@foundUnifiedPushDistribtorApp": {
+        "description": "Tell the user we found a compatible UnifiedPush app but they have to restart to connect"
+    },
+    "fullScreenNavigationSwipeDescription": "停用由左向右滑動手勢時，在任意位置滑動即可返回",
+    "fullscreen": "全螢幕",
+    "@fullscreen": {
+        "description": "Action for entering fullscreen"
+    },
+    "fullscreenSwipeGestures": "全螢幕滑動手勢",
+    "@fullscreenSwipeGestures": {
+        "description": "Setting for fullscreen swipe gestures"
+    },
+    "general": "一般",
+    "@general": {
+        "description": "General settings category."
+    },
+    "generalSettings": "一般設定",
+    "@generalSettings": {
+        "description": "Subcategory in Settings"
+    },
+    "gestures": "手勢",
+    "gettingStarted": "開始使用",
+    "green": "綠色",
+    "@green": {
+        "description": "The color green"
+    },
+    "guestModeFeedSettings": "訪客模式動態設定",
+    "@guestModeFeedSettings": {
+        "description": "Feed settings for guest accounts"
+    },
+    "guestModeFeedSettingsLabel": "以下設定僅適用於訪客帳號。若要調整您個人帳號的動態設定，請前往帳號設定。",
+    "@guestModeFeedSettingsLabel": {
+        "description": "Description for guest mode feed settings"
+    },
+    "havingIssuesWithNotifications": "通知遇到問題嗎？",
+    "@havingIssuesWithNotifications": {
+        "description": "A shortcut to navigate to the notification debugging section"
+    },
+    "hidCommunity": "已隱藏看板",
+    "@hidCommunity": {
+        "description": "Short decription for moderator action to hide a community"
+    },
+    "hidden": "已隱藏",
+    "@hidden": {
+        "description": "Describes a post that is hidden"
+    },
+    "hide": "隱藏",
+    "@hide": {
+        "description": "The action to hide a post"
+    },
+    "hideBottomBarOnScroll": "捲動時隱藏底部列",
+    "@hideBottomBarOnScroll": {
+        "description": "Settings toggle to hide the bottom navigation bar on scroll"
+    },
+    "hideColor": "隱藏色彩",
+    "@hideColor": {
+        "description": "Name of the hide color setting"
+    },
+    "hideNsfwPostsFromFeed": "在動態中隱藏 NSFW 文章",
+    "@hideNsfwPostsFromFeed": {
+        "description": "Toggle to hide NSFW posts from the feed."
+    },
+    "hideNsfwPreviews": "模糊 NSFW 預覽",
+    "@hideNsfwPreviews": {
+        "description": "Toggle to blur NSFW previews."
+    },
+    "hidePassword": "隱藏密碼",
+    "hideThumbnails": "隱藏縮圖",
+    "@hideThumbnails": {
+        "description": "Option to hide thumbnails in feed"
+    },
+    "hideTopBarOnScroll": "捲動時隱藏頂部列",
+    "@hideTopBarOnScroll": {
+        "description": "Settings toggle to hide the top bar on scroll"
+    },
+    "hostInstance": "託管站台",
+    "@hostInstance": {
+        "description": "The instance hosting a community"
+    },
+    "hot": "熱門",
+    "image": "圖片",
+    "imageDimensionTimeout": "圖片尺寸偵測逾時",
+    "@imageDimensionTimeout": {
+        "description": "Setting for how long to wait for the image dimensions to be fetched"
+    },
+    "imagePeekDuration": "圖片長按預覽延遲",
+    "@imagePeekDuration": {
+        "description": "Setting for image peek duration"
+    },
+    "imagePeekDurationDescription": "長按多久後觸發圖片預覽",
+    "@imagePeekDurationDescription": {
+        "description": "Description for image peek duration setting"
+    },
+    "importDatabase": "匯入資料庫",
+    "@importDatabase": {
+        "description": "Name of setting for importing the db"
+    },
+    "importExportDatabase": "匯入/匯出 Thunder 資料庫",
+    "@importExportDatabase": {
+        "description": "Overall name of setting for importing or exporting the db (for searching)"
+    },
+    "importExportLemmyAccountSettings": "匯入/匯出 Lemmy 帳號設定",
+    "@importExportLemmyAccountSettings": {
+        "description": "This is specifically used in search results to distinguish from Thunder import/export"
+    },
+    "importExportLemmyAccountSettingsSubtitle": "包含訂閱的看板、封鎖清單與帳號偏好設定",
+    "@importExportLemmyAccountSettingsSubtitle": {
+        "description": "Subtitle for Lemmy account settings import/export section"
+    },
+    "importExportSettings": "匯入/匯出設定",
+    "@importExportSettings": {
+        "description": "Category for settings related to import and export."
+    },
+    "importExportThunderSettings": "匯入/匯出 Thunder 設定",
+    "@importExportThunderSettings": {
+        "description": "This is specifically used in search results to distinguish from Lemmy import/export"
+    },
+    "importLemmyAccountSettingsDescription": "匯入 Lemmy 帳號設定",
+    "@importLemmyAccountSettingsDescription": {
+        "description": "Description for setting related to Lemmy account settings import"
+    },
+    "importSettings": "匯入設定",
+    "@importSettings": {
+        "description": "Action to import application settings."
+    },
+    "inReplyTo": "回覆 {community} 中的 {post}",
+    "@inReplyTo": {
+        "description": "Indicates that a comment/post is in reply to a certain post in a certain community",
+        "placeholders": {
+            "post": {
+                "description": "The post that is being replied to"
+            },
+            "community": {
+                "description": "The community that the post is in"
+            }
+        }
+    },
+    "in_": "於",
+    "@in_": {
+        "description": "Connecting word used to indicate that a certain comment/post post came from a certain community"
+    },
+    "inbox": "信箱",
+    "includeCommunity": "包含看板",
+    "includeExternalLink": "包含外部連結",
+    "includeImage": "包含圖片",
+    "includePostLink": "包含文章連結",
+    "includeText": "包含文字",
+    "includeTitle": "包含標題",
+    "information": "資訊",
+    "@information": {
+        "description": "Information heading - used in the FAB settings page"
+    },
+    "instance": "{count, plural, zero {站台} one {站台} other {站台} } ",
+    "@instance": {
+        "description": "Heading for an instance",
+        "placeholders": {
+            "count": {
+                "description": "The number of instances"
+            }
+        }
+    },
+    "instanceActions": "站台操作",
+    "@instanceActions": {
+        "description": "Heading for instance actions page"
+    },
+    "instanceEntry": "站台「{username}」",
+    "@instanceEntry": {
+        "description": "Entry in list for a instance to perform further actions",
+        "placeholders": {
+            "username": {
+                "description": "The username of the instance"
+            }
+        }
+    },
+    "instanceHasAlreadyBenAdded": "{instance} 已經加入過了。",
+    "@instanceHasAlreadyBenAdded": {
+        "description": "Error message for when an instance has already been added",
+        "placeholders": {
+            "instance": {
+                "description": "The instance that has already been added"
+            }
+        }
+    },
+    "instanceNameColor": "站台名稱色彩",
+    "@instanceNameColor": {
+        "description": "Setting for instance name color"
+    },
+    "instanceNameThickness": "站台名稱粗細",
+    "@instanceNameThickness": {
+        "description": "Setting for instance name thickness"
+    },
+    "instanceOffline": "站台目前離線",
+    "instanceOnline": "站台目前上線",
+    "instanceStatusUnknown": "站台狀態不明",
+    "instances": "站台",
+    "@instances": {
+        "description": "Title for settings related to instances"
+    },
+    "internetOrInstanceIssues": "您可能未連線至網際網路，或您的站台目前無法使用。",
+    "invalidUrl": "網址格式無效",
+    "@invalidUrl": {
+        "description": "Error message for invalid URL format"
+    },
+    "joined": "於 {x} 加入",
+    "@joined": {
+        "description": "Describes the time when a user joined the site (or was created)",
+        "placeholders": {
+            "x": {
+                "description": "The time when a user joined the site (or was created)"
+            }
+        }
+    },
+    "keywordFilterDescription": "篩選標題、內文或網址中包含任一關鍵字的文章",
+    "@keywordFilterDescription": {
+        "description": "Description of keyword filter settings"
+    },
+    "keywordFilters": "關鍵字篩選器",
+    "@keywordFilters": {
+        "description": "Subcategory in Settings -> Filters"
+    },
+    "label": "標籤",
+    "@label": {
+        "description": "Text field label for a user label"
+    },
+    "language": "語言",
+    "@language": {
+        "description": "Label when creating or editing a post."
+    },
+    "languageFilters": "在找語言篩選器嗎？",
+    "languageNotAllowed": "您要發文的看板不允許使用您所選的語言。請換一種語言試試。",
+    "@languageNotAllowed": {
+        "description": "The error message for the language_not_allowed Lemmy exception"
+    },
+    "large": "大",
+    "@large": {
+        "description": "Description for large font scale"
+    },
+    "leftLongSwipe": "向左長滑",
+    "@leftLongSwipe": {
+        "description": "Setting for left long swipe"
+    },
+    "leftShortSwipe": "向左短滑",
+    "@leftShortSwipe": {
+        "description": "Setting for left short swipe"
+    },
+    "light": "淺色",
+    "@light": {
+        "description": "Describes using the light theme"
+    },
+    "link": "{count, plural, zero {連結} one {連結} other {連結} } ",
+    "@link": {
+        "description": "Describes a link",
+        "placeholders": {
+            "count": {
+                "description": "The number of links"
+            }
+        }
+    },
+    "linkActions": "連結操作",
+    "linkHandlingCustomTabs": "在應用程式內嵌系統瀏覽器中開啟",
+    "@linkHandlingCustomTabs": {
+        "description": "Description for custom tabs link handling"
+    },
+    "linkHandlingCustomTabsShort": "應用程式內嵌",
+    "@linkHandlingCustomTabsShort": {
+        "description": "Short description for custom tabs link handling"
+    },
+    "linkHandlingExternal": "以外部系統瀏覽器開啟",
+    "@linkHandlingExternal": {
+        "description": "Description for external link handling"
+    },
+    "linkHandlingExternalShort": "外部瀏覽器",
+    "@linkHandlingExternalShort": {
+        "description": "Short description for external link handling"
+    },
+    "linkHandlingInApp": "使用 Thunder 內建瀏覽器",
+    "@linkHandlingInApp": {
+        "description": "Description for in-app link handling"
+    },
+    "linkHandlingInAppShort": "應用程式內",
+    "@linkHandlingInAppShort": {
+        "description": "Short description for in-app link handling"
+    },
+    "linkPostsUseCompactView": "連結文章使用精簡風格",
+    "@linkPostsUseCompactView": {
+        "description": "Toggle to use compact view for link posts."
+    },
+    "linksBehaviourSettings": "連結",
+    "@linksBehaviourSettings": {
+        "description": "Subcategory in Setting -> General"
+    },
+    "loadMorePlural": "載入另外 {count} 則回覆…",
+    "@loadMorePlural": {
+        "description": "Load more replies",
+        "placeholders": {
+            "count": {
+                "description": "The number of replies to load"
+            }
+        }
+    },
+    "loadMoreSingular": "載入另外 {count} 則回覆…",
+    "@loadMoreSingular": {
+        "description": "Load more replies",
+        "placeholders": {
+            "count": {
+                "description": "The number of replies to load"
+            }
+        }
+    },
+    "loading": "載入中…",
+    "@loading": {
+        "description": "Placeholder text for loading"
+    },
+    "local": "本站",
+    "localNotifications": "本機通知",
+    "@localNotifications": {
+        "description": "Describes the notification type for Local Notifications"
+    },
+    "localOnly": "僅本站",
+    "@localOnly": {
+        "description": "Local community visibility"
+    },
+    "localPosts": "本站文章",
+    "lockPost": "鎖定文章",
+    "@lockPost": {
+        "description": "Action for locking a post (moderator action)"
+    },
+    "locked": "已鎖定",
+    "@locked": {
+        "description": "Status to indicate that an item has been locked"
+    },
+    "lockedPost": "已鎖定的文章",
+    "@lockedPost": {
+        "description": "Short decription for moderator action to lock a post"
+    },
+    "logOut": "登出",
+    "login": "登入",
+    "loginAttemptCanceled": "登入已取消。",
+    "@loginAttemptCanceled": {
+        "description": "Message shown to user when they cancel a login attempt"
+    },
+    "loginFailed": "無法登入，請再試一次。（錯誤：{errorMessage}）",
+    "@loginFailed": {
+        "description": "Message shown to user when their login attempt failed",
+        "placeholders": {
+            "errorMessage": {
+                "description": "The error message"
+            }
+        }
+    },
+    "loginSucceeded": "已登入。",
+    "loginToPerformAction": "您必須先登入才能執行此操作。",
+    "loginToSeeInbox": "登入以查看您的信箱",
+    "lookingForAccountSpecificFeedSettings": "想找個別帳號的動態設定嗎？",
+    "@lookingForAccountSpecificFeedSettings": {
+        "description": "Helper setting which navigates to account page"
+    },
+    "malformedUri": "您提供的連結格式不受支援。請確認這是有效的連結。",
+    "@malformedUri": {
+        "description": "Error related to unsupported link format."
+    },
+    "manageAccounts": "管理帳號",
+    "manageMedia": "管理媒體",
+    "@manageMedia": {
+        "description": "Setting name and page title for media management"
+    },
+    "markAllAsRead": "全部標記為已讀",
+    "@markAllAsRead": {
+        "description": "The mark all as read action"
+    },
+    "markAsRead": "標記為已讀",
+    "@markAsRead": {
+        "description": "Label for the action to mark a message as read"
+    },
+    "markPostAsReadOnMediaView": "檢視媒體後標記為已讀",
+    "@markPostAsReadOnMediaView": {
+        "description": "Toggle to mark posts as read after viewing media."
+    },
+    "markPostAsReadOnScroll": "捲動時標記為已讀",
+    "@markPostAsReadOnScroll": {
+        "description": "Toggle to mark posts as read as you scroll past them in the feed."
+    },
+    "markReadColor": "標記已讀/未讀色彩",
+    "@markReadColor": {
+        "description": "Name of mark read/unread color setting"
+    },
+    "matrixUser": "Matrix 使用者",
+    "@matrixUser": {
+        "description": "Label for Matrix user id"
+    },
+    "me": "我",
+    "@me": {
+        "description": "Label for the current user."
+    },
+    "media": "媒體",
+    "@media": {
+        "description": "Describes a piece of media content (e.g., image, video)"
+    },
+    "medium": "中",
+    "@medium": {
+        "description": "Description for medium font scale"
+    },
+    "mention": "{count, plural, zero {提及} one {提及} other {提及} }",
+    "@mention": {
+        "description": "Describes a mention",
+        "placeholders": {
+            "count": {
+                "description": "The number of mentions"
+            }
+        }
+    },
+    "menu": "選單",
+    "@menu": {
+        "description": "Menu button description"
+    },
+    "message": "{count, plural, zero {站內信} one {站內信} other {站內信} }",
+    "@message": {
+        "description": "Describes a message",
+        "placeholders": {
+            "count": {
+                "description": "The number of messages"
+            }
+        }
+    },
+    "metadataFontScale": "中繼資料字型大小",
+    "@metadataFontScale": {
+        "description": "Setting for metadata font scale"
+    },
+    "missingErrorMessage": "沒有可用的錯誤訊息",
+    "modAdd": "新增/移除站台管理員",
+    "@modAdd": {
+        "description": "Description for modlog filter for actions that add instance moderators"
+    },
+    "modAddCommunity": "新增/移除板主",
+    "@modAddCommunity": {
+        "description": "Description for modlog filter for actions that add moderators to communities"
+    },
+    "modBan": "停權/解除停權站台使用者",
+    "@modBan": {
+        "description": "Description for modlog filter for actions that ban instance users"
+    },
+    "modBanFromCommunity": "在看板停權/解除停權使用者",
+    "@modBanFromCommunity": {
+        "description": "Description for modlog filter for actions that ban users from communities"
+    },
+    "modFeaturePost": "設為精選/取消精選文章",
+    "@modFeaturePost": {
+        "description": "Description for modlog filter for actions that feature posts"
+    },
+    "modLockPost": "鎖定/解鎖文章",
+    "@modLockPost": {
+        "description": "Description for modlog filter for actions that lock posts"
+    },
+    "modRemoveComment": "移除/還原留言",
+    "@modRemoveComment": {
+        "description": "Description for modlog filter for actions that remove comments"
+    },
+    "modRemoveCommunity": "移除/還原看板",
+    "@modRemoveCommunity": {
+        "description": "Description for modlog filter for actions that remove communities"
+    },
+    "modRemovePost": "移除/還原文章",
+    "@modRemovePost": {
+        "description": "Description for modlog filter for actions that remove posts"
+    },
+    "modTransferCommunity": "轉移看板",
+    "@modTransferCommunity": {
+        "description": "Description for modlog filter for actions that transfer moderators to another community"
+    },
+    "moderatedCommunities": "管理的看板",
+    "@moderatedCommunities": {
+        "description": "Describes a list of communities that are moderated by the current user."
+    },
+    "moderates": "擔任板主",
+    "@moderates": {
+        "description": "A heading describing the communities that a user moderates"
+    },
+    "moderator": "{count, plural, zero {板主} one {板主} other {板主}}",
+    "@moderator": {
+        "description": "Role name for moderator",
+        "placeholders": {
+            "count": {
+                "description": "The number of moderators"
+            }
+        }
+    },
+    "moderatorActions": "板主操作",
+    "@moderatorActions": {
+        "description": "Actions for moderators to perform on posts"
+    },
+    "modlog": "管理紀錄",
+    "@modlog": {
+        "description": "Option for viewing modlog."
+    },
+    "mostComments": "最多留言",
+    "mustBeLoggedIn": "您需要先登入",
+    "mustBeLoggedInComment": "您需要先登入才能留言",
+    "mustBeLoggedInPost": "您需要先登入才能發文",
+    "names": "名稱",
+    "@names": {
+        "description": "Heading for name-related settings"
+    },
+    "navbarDoubleTapGestures": "導覽列雙擊手勢",
+    "@navbarDoubleTapGestures": {
+        "description": "Setting for navbar double tap gestures"
+    },
+    "navbarSwipeGestures": "導覽列滑動手勢",
+    "@navbarSwipeGestures": {
+        "description": "Setting for navbar swipe gestures"
+    },
+    "navigateDown": "下一則留言",
+    "navigateUp": "上一則留言",
+    "navigation": "導覽",
+    "nestedCommentIndicatorColor": "巢狀留言指示線色彩",
+    "@nestedCommentIndicatorColor": {
+        "description": "Setting for nested comment indicator color"
+    },
+    "nestedCommentIndicatorStyle": "巢狀留言指示線樣式",
+    "@nestedCommentIndicatorStyle": {
+        "description": "Setting for nested comment indicator style"
+    },
+    "networkErrorMessage": "無法連線至伺服器，請檢查您的網路連線後再試一次。",
+    "never": "從不",
+    "newComments": "最新留言",
+    "newPost": "新文章",
+    "@newPost": {
+        "description": "Setting for new post"
+    },
+    "new_": "最新",
+    "no": "否",
+    "@no": {
+        "description": "A negative status"
+    },
+    "noAccountsAdded": "尚未新增任何帳號",
+    "@noAccountsAdded": {
+        "description": "Placeholder text when no accounts have been added"
+    },
+    "noAnonymousInstances": "尚未新增任何匿名站台",
+    "@noAnonymousInstances": {
+        "description": "Placeholder text when no anonymous instances have been added"
+    },
+    "noCommentsFound": "找不到留言",
+    "noCommunitiesFound": "找不到看板",
+    "noCommunityBlocks": "沒有已封鎖的看板",
+    "noCommunitySelected": "尚未選擇看板",
+    "@noCommunitySelected": {
+        "description": "Fallback subtitle when a draft has no selected community"
+    },
+    "noCompatibleAppFound": "找不到相容的應用程式",
+    "@noCompatibleAppFound": {
+        "description": "Tell the user we didn't find a compatible UnifiedPush app"
+    },
+    "noDiscussionLanguages": "沒有依語言隱藏任何內容。",
+    "@noDiscussionLanguages": {
+        "description": "Message for no discussion languages added"
+    },
+    "noDisplayNameSet": "尚未設定顯示名稱",
+    "@noDisplayNameSet": {
+        "description": "Message for no display name set"
+    },
+    "noDrafts": "您目前沒有任何草稿",
+    "@noDrafts": {
+        "description": "Placeholder message for empty draft list"
+    },
+    "noEmailSet": "尚未設定電子郵件",
+    "@noEmailSet": {
+        "description": "Message for no email set"
+    },
+    "noFavoritedCommunities": "沒有已加入最愛的看板",
+    "@noFavoritedCommunities": {
+        "description": "Message for no favorited communities on the drawer"
+    },
+    "noImages": "看來您尚未上傳任何圖片。",
+    "@noImages": {
+        "description": "Message for no uploaded images"
+    },
+    "noInstanceBlocks": "沒有已封鎖的站台。",
+    "noItems": "沒有項目",
+    "@noItems": {
+        "description": "Generic text when there are no items"
+    },
+    "noKeywordFilters": "尚未新增任何關鍵字篩選器",
+    "@noKeywordFilters": {
+        "description": "Message for no keyword filters added"
+    },
+    "noLanguage": "無語言",
+    "@noLanguage": {
+        "description": "The entry for no language when selecting a post language"
+    },
+    "noMatrixUserSet": "尚未設定 Matrix 使用者",
+    "@noMatrixUserSet": {
+        "description": "Message for no matrix user set"
+    },
+    "noMentions": "沒有提及",
+    "@noMentions": {
+        "description": "Label for when there are no person mentions in the list"
+    },
+    "noMessages": "沒有站內信",
+    "@noMessages": {
+        "description": "Label for when there are no messages in the inbox"
+    },
+    "noPostsFound": "找不到文章。",
+    "noProfileBioSet": "尚未設定個人簡介",
+    "@noProfileBioSet": {
+        "description": "Message for no profile bio set"
+    },
+    "noReferencesToImage": "找不到包含這張圖片的文章或留言，但它仍可能被用於網際網路上的其他地方。",
+    "@noReferencesToImage": {
+        "description": "Message indicating media was not found on Lemmy"
+    },
+    "noReplies": "沒有回覆",
+    "@noReplies": {
+        "description": "Label for when there are no replies in the list"
+    },
+    "noResultsFound": "找不到結果。",
+    "noSubscriptions": "沒有訂閱",
+    "@noSubscriptions": {
+        "description": "Message for no subscriptions on the drawer"
+    },
+    "noUserBlocks": "沒有已封鎖的使用者。",
+    "noUserLabels": "您尚未建立任何使用者標籤",
+    "@noUserLabels": {
+        "description": "Placeholder message for empty list of labels"
+    },
+    "noUsersFound": "找不到使用者。",
+    "noVisibleComments": "因為此看板已被封鎖，留言可能無法顯示。",
+    "@noVisibleComments": {
+        "description": "A message that shows up when a user navigates to a post but the associated community is blocked."
+    },
+    "none": "無",
+    "@none": {
+        "description": "Describes the notification type when push notifications are disabled"
+    },
+    "normal": "正常",
+    "@normal": {
+        "description": "Normal name thickness/weight"
+    },
+    "notAvailable": "不適用",
+    "notValidLemmyInstance": "{instance} 似乎不是有效的站台",
+    "@notValidLemmyInstance": {
+        "description": "Message for when an instance is not a valid Lemmy/PieFed instance",
+        "placeholders": {
+            "instance": {
+                "description": "The instance that is not a valid Lemmy/PieFed instance"
+            }
+        }
+    },
+    "notValidUrl": "不是有效的網址",
+    "nothingToShare": "沒有可分享的內容",
+    "notifications": "{count, plural, zero {通知} one {通知} other {通知}}",
+    "@notifications": {
+        "description": "Message formatting for notifications count.",
+        "placeholders": {
+            "count": {
+                "description": "The number of notifications"
+            }
+        }
+    },
+    "notificationsBehaviourSettings": "通知",
+    "@notificationsBehaviourSettings": {
+        "description": "Subcategory in Setting -> General"
+    },
+    "notificationsNotAllowed": "系統設定未允許 Thunder 發送通知",
+    "@notificationsNotAllowed": {
+        "description": "Description for when notifications are now allowed for app"
+    },
+    "notificationsWarningDialog": "通知屬於**實驗性功能**，在部分裝置上可能無法正常運作。\n\n - 系統約每 15 分鐘檢查一次，會消耗額外電量。\n\n - 關閉電池最佳化可提高成功收到通知的機率。\n\n 詳情請參閱以下頁面。",
+    "@notificationsWarningDialog": {
+        "description": "The content of the warning dialog for the notifications feature"
+    },
+    "nsfw": "NSFW",
+    "@nsfw": {
+        "description": "Short description for NSFW label"
+    },
+    "nsfwWarning": "NSFW - 輕觸以顯示",
+    "@nsfwWarning": {
+        "description": "Warning for NSFW posts"
+    },
+    "off": "關閉",
+    "offline": "離線",
+    "@offline": {
+        "description": "Describes a service that is unavailable"
+    },
+    "ok": "確定",
+    "old": "最舊",
+    "on": "開啟",
+    "onWifi": "僅限 Wi-Fi",
+    "onlyModsCanPostInCommunity": "僅限板主能在此看板發文",
+    "open": "開啟",
+    "openAccountSwitcher": "開啟帳號切換器",
+    "openByDefault": "設為預設開啟",
+    "@openByDefault": {
+        "description": "Indicating the default behavior of opening links."
+    },
+    "openInBrowser": "在瀏覽器中開啟",
+    "openInstance": "開啟站台",
+    "openLinksInExternalBrowser": "在外部瀏覽器中開啟連結",
+    "@openLinksInExternalBrowser": {
+        "description": "Toggle to open links in an external browser."
+    },
+    "openLinksInReaderMode": "以閱讀模式開啟連結",
+    "@openLinksInReaderMode": {
+        "description": "Toggle to open links in reader mode when available."
+    },
+    "openSettings": "開啟設定",
+    "@openSettings": {
+        "description": "Prompt for the user to open system settings"
+    },
+    "orange": "橘色",
+    "@orange": {
+        "description": "The color orange"
+    },
+    "originalPoster": "原 PO",
+    "@originalPoster": {
+        "description": "Label for the original poster."
+    },
+    "overview": "總覽",
+    "password": "密碼",
+    "pending": "待處理",
+    "@pending": {
+        "description": "Describes the subscription status for 'Pending'"
+    },
+    "performedBy": "執行者：{user}",
+    "@performedBy": {
+        "description": "Describes the user who performed an action (e.g., moderator)",
+        "placeholders": {
+            "user": {
+                "description": "The user who performed the action"
+            }
+        }
+    },
+    "permissionDenied": "Thunder 尚未取得顯示通知的權限，請至系統設定中啟用。",
+    "@permissionDenied": {
+        "description": "Title for error when user denies OS permissions"
+    },
+    "permissionDeniedMessage": "Thunder 需要儲存權限才能下載此圖片，但權限已被拒絕。",
+    "@permissionDeniedMessage": {
+        "description": "Explanation for error when user denies OS permissions"
+    },
+    "piefedSupportBeta": "PieFed 支援目前仍處於 Beta 測試階段。\n尚未支援所有功能。",
+    "pinPostToCommunity": "在看板中置頂文章",
+    "@pinPostToCommunity": {
+        "description": "Action for pinning a post to a community (moderator action)"
+    },
+    "pinToCommunity": "在看板中置頂",
+    "@pinToCommunity": {
+        "description": "Setting for pinning a post to a community (moderator action)"
+    },
+    "pinned": "已置頂",
+    "@pinned": {
+        "description": "Status to indicate that an item has been pinned"
+    },
+    "pinnedPostToCommunity": "已將文章置頂於看板",
+    "@pinnedPostToCommunity": {
+        "description": "Message shown when a post is pinned to a community"
+    },
+    "pinnedPostsUseCompactView": "置頂文章使用精簡風格",
+    "@pinnedPostsUseCompactView": {
+        "description": "Toggle to use compact view for pinned posts."
+    },
+    "placeholderText": "這是一段用於預覽介面與字型顯示效果的範例文字，包含繁體中文、English words、數字 1234567890 以及常見標點符號「，。！？」。您可以透過調整字型大小、粗細與間距，即時確認文章標題、內文與留言在 Thunder 中的實際閱讀體驗。Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "@placeholderText": {
+        "description": "Placeholder text for any previews. This comes from https://www.lipsum.com/"
+    },
+    "post": "文章",
+    "@post": {
+        "description": "Describes a single post"
+    },
+    "postActions": "文章操作",
+    "@postActions": {
+        "description": "Describes a given set of actions that can be performed on a post"
+    },
+    "postBehaviourSettings": "文章",
+    "@postBehaviourSettings": {
+        "description": "Subcategory in Setting -> General"
+    },
+    "postBody": "文章內文",
+    "postBodySettings": "文章內文設定",
+    "@postBodySettings": {
+        "description": "Settings heading for post body settings"
+    },
+    "postBodySettingsDescription": "這些設定會影響文章內文的顯示方式",
+    "@postBodySettingsDescription": {
+        "description": "Description of post body settings"
+    },
+    "postBodyShowCommunityInstance": "顯示看板所屬站台",
+    "@postBodyShowCommunityInstance": {
+        "description": "Whether to show the community instance for post bodies"
+    },
+    "postBodyShowUserInstance": "顯示使用者所屬站台",
+    "@postBodyShowUserInstance": {
+        "description": "Whether to show the user instance for post bodies"
+    },
+    "postBodyViewType": "文章內文檢視類型",
+    "@postBodyViewType": {
+        "description": "Setting name for the post body view type setting"
+    },
+    "postContentFontScale": "文章內文字型大小",
+    "@postContentFontScale": {
+        "description": "Setting for post content font scale"
+    },
+    "postCreatedSuccessfully": "文章發表成功！",
+    "@postCreatedSuccessfully": {
+        "description": "Notifying the user that their post was created successfully"
+    },
+    "postFlairs": "分類標籤",
+    "@postFlairs": {
+        "description": "Label for post flair selection"
+    },
+    "postFlairsUnavailable": "此看板沒有可用的分類標籤",
+    "@postFlairsUnavailable": {
+        "description": "Helper text when no post flairs are available"
+    },
+    "postLocked": "文章已鎖定，無法回覆。",
+    "postMetadataInstructions": "您可以透過拖放來調整要顯示的中繼資料項目與順序",
+    "@postMetadataInstructions": {
+        "description": "Instructions on how to customize the post metadata information. This is found in the Appearance -> Post settings page"
+    },
+    "postNSFW": "標記為 NSFW",
+    "postPreview": "依目前設定顯示文章預覽",
+    "@postPreview": {
+        "description": "Description for the post preview in Setting -> Appearance -> Posts"
+    },
+    "postSavedAsDraft": "文章已存為草稿",
+    "postShowUserInstance": "顯示使用者所屬站台",
+    "@postShowUserInstance": {
+        "description": "Whether to show the user instance for post listings"
+    },
+    "postSwipeActions": "文章滑動操作",
+    "@postSwipeActions": {
+        "description": "Setting for post swipe actions"
+    },
+    "postSwipeGesturesHint": "想改用按鈕操作嗎？請到一般設定調整文章卡片上顯示的按鈕。",
+    "postTags": "標籤",
+    "@postTags": {
+        "description": "Label for post tags"
+    },
+    "postTagsHelperText": "請以逗號分隔多個標籤",
+    "@postTagsHelperText": {
+        "description": "Helper text for comma-separated post tags"
+    },
+    "postTitle": "標題",
+    "postTitleBold": "文章標題使用粗體",
+    "@postTitleBold": {
+        "description": "Setting for bolding post titles"
+    },
+    "postTitleFontScale": "文章標題字型大小",
+    "@postTitleFontScale": {
+        "description": "Setting for post title font scale"
+    },
+    "postTitleFontWeight": "文章標題粗細",
+    "@postTitleFontWeight": {
+        "description": "Setting for post title font weight"
+    },
+    "postTitleFontWeightBold": "粗體",
+    "@postTitleFontWeightBold": {
+        "description": "Label for bold post title font weight"
+    },
+    "postTitleFontWeightExtraBold": "特粗體",
+    "@postTitleFontWeightExtraBold": {
+        "description": "Label for extra bold post title font weight"
+    },
+    "postTitleFontWeightNormal": "標準",
+    "@postTitleFontWeightNormal": {
+        "description": "Label for normal post title font weight"
+    },
+    "postTogglePreview": "切換預覽",
+    "postURL": "網址",
+    "postUploadImageError": "無法上傳圖片",
+    "postViewType": "文章檢視類型",
+    "@postViewType": {
+        "description": "Label for the post view type (compact/card) in Setting -> Appearance -> Posts"
+    },
+    "posts": "文章",
+    "preview": "預覽",
+    "profileAppliedSuccessfully": "已成功套用 {profile}！",
+    "@profileAppliedSuccessfully": {
+        "description": "Message shown to user when a profile is applied successfully",
+        "placeholders": {
+            "profile": {
+                "description": "The profile that was applied"
+            }
+        }
+    },
+    "profileBio": "個人簡介",
+    "@profileBio": {
+        "description": "Setting for profile bio"
+    },
+    "profileOperationInProgress": "設定檔作業進行中",
+    "profiles": "設定檔",
+    "public": "公開",
+    "@public": {
+        "description": "Public community visibility"
+    },
+    "pureBlack": "純黑",
+    "@pureBlack": {
+        "description": "Describes using the pure black theme"
+    },
+    "purgedComment": "已徹底刪除的留言",
+    "@purgedComment": {
+        "description": "Short decription for moderator action to purge a comment"
+    },
+    "purgedCommunity": "已徹底刪除的看板",
+    "@purgedCommunity": {
+        "description": "Short decription for moderator action to purge a community"
+    },
+    "purgedPerson": "已徹底刪除的使用者",
+    "@purgedPerson": {
+        "description": "Short decription for moderator action to purge a person"
+    },
+    "purgedPost": "已徹底刪除的文章",
+    "@purgedPost": {
+        "description": "Short decription for moderator action to purge a post"
+    },
+    "purple": "紫色",
+    "@purple": {
+        "description": "The color purple"
+    },
+    "pushNotification": "推播通知",
+    "@pushNotification": {
+        "description": "Setting for push notifications"
+    },
+    "pushNotificationDescription": "啟用後，Thunder 會將您的 JWT 權杖傳送至伺服器以輪詢新通知。\n\n **注意：** 此設定須於下次啟動應用程式時才會生效。",
+    "@pushNotificationDescription": {
+        "description": "Description of push notification setting"
+    },
+    "pushNotificationServer": "推播通知伺服器",
+    "@pushNotificationServer": {
+        "description": "Setting for choosing push notification server"
+    },
+    "pushNotificationServerDescription": "設定推播通知伺服器。該伺服器必須已正確設定，才能將推播通知傳送至您的裝置。\n\n **請只輸入您信任且願意交付憑證的伺服器。**",
+    "@pushNotificationServerDescription": {
+        "description": "Description of choosing push notification server setting"
+    },
+    "rateLimitErrorMessage": "此請求已達速率限制，請稍候再試。",
+    "@rateLimitErrorMessage": {
+        "description": "Error message for the rate-limit Lemmy exception"
+    },
+    "reachedTheBottom": "已無更多內容可載入",
+    "read": "已讀",
+    "@read": {
+        "description": "Indicates that a post has been read"
+    },
+    "readAll": "全部已讀",
+    "readerMode": "閱讀模式",
+    "@readerMode": {
+        "description": "Menu item for toggling reader mode"
+    },
+    "reason": "原因",
+    "@reason": {
+        "description": "The reason for the moderation action (e.g., removing post)"
+    },
+    "red": "紅色",
+    "@red": {
+        "description": "The color red"
+    },
+    "reduceAnimations": "減少動畫",
+    "@reduceAnimations": {
+        "description": "Toggle to reduce animations."
+    },
+    "reducesAnimations": "減少 Thunder 中的動畫效果",
+    "refresh": "重新整理",
+    "refreshContent": "重新整理內容",
+    "removalReason": "移除原因",
+    "@removalReason": {
+        "description": "Title for the dialog for removing a post"
+    },
+    "remove": "移除",
+    "removeAccount": "移除帳號",
+    "removeAsCommunityModerator": "移除板主權限",
+    "@removeAsCommunityModerator": {
+        "description": "Moderator action to remove user as community moderator"
+    },
+    "removeComment": "移除留言",
+    "@removeComment": {
+        "description": "Moderator action to remove a comment"
+    },
+    "removeFromFavorites": "從最愛中移除",
+    "@removeFromFavorites": {
+        "description": "Action to remove a community in drawer from favorites"
+    },
+    "removeInstance": "移除站台",
+    "removeKeyword": "移除「{keyword}」？",
+    "@removeKeyword": {
+        "description": "Description of removing a keyword filter",
+        "placeholders": {
+            "keyword": {
+                "description": "The keyword that is being removed"
+            }
+        }
+    },
+    "removeKeywordFilter": "移除關鍵字",
+    "@removeKeywordFilter": {
+        "description": "Title for dialog to remove keyword filter"
+    },
+    "removePost": "移除文章",
+    "@removePost": {
+        "description": "Action to remove a post (moderator action)"
+    },
+    "removeUserData": "移除使用者資料",
+    "@removeUserData": {
+        "description": "Description for removing user data when banning user"
+    },
+    "removed": "已移除",
+    "@removed": {
+        "description": "Status to indicate that an item has been removed"
+    },
+    "removedComment": "已移除的留言",
+    "@removedComment": {
+        "description": "Short decription for moderator action to remove a comment"
+    },
+    "removedCommunity": "已移除的看板",
+    "@removedCommunity": {
+        "description": "Short decription for moderator action to remove a community"
+    },
+    "removedCommunityFromSubscriptions": "已取消訂閱看板",
+    "removedInstanceMod": "已移除站台管理員",
+    "@removedInstanceMod": {
+        "description": "Short decription for moderator action to remove a mod from an instance"
+    },
+    "removedModFromCommunity": "已移除板主",
+    "@removedModFromCommunity": {
+        "description": "Short decription for moderator action to remove a mod from a community"
+    },
+    "removedPost": "已移除的文章",
+    "@removedPost": {
+        "description": "Short decription for moderator action to remove a post"
+    },
+    "removedUserAsCommunityModerator": "已移除 {username} 的板主身分",
+    "@removedUserAsCommunityModerator": {
+        "description": "Short decription for moderator action to remove a user as community moderator",
+        "placeholders": {
+            "username": {
+                "description": "The username of the user that was removed as community moderator"
+            }
+        }
+    },
+    "reorder": "重新排序",
+    "@reorder": {
+        "description": "Tooltip text for the list editor button"
+    },
+    "reply": "{count, plural, zero {回覆} one {回覆} other {回覆} }",
+    "@reply": {
+        "description": "Message formatting for reply count.",
+        "placeholders": {
+            "count": {
+                "description": "The number of replies"
+            }
+        }
+    },
+    "replyColor": "回覆色彩",
+    "@replyColor": {
+        "description": "Name of reply color setting"
+    },
+    "replyNotSupported": "目前不支援從此檢視畫面回覆",
+    "replyToComment": "回覆留言",
+    "@replyToComment": {
+        "description": "Label used for comment drafts replying to another comment"
+    },
+    "replyToPost": "回覆文章",
+    "replyingTo": "回覆 {author}",
+    "@replyingTo": {
+        "description": "Describes the author of the post that is being replied to",
+        "placeholders": {
+            "author": {
+                "description": "The author of the post that is being replied to"
+            }
+        }
+    },
+    "report": "{count, plural, zero {檢舉} one {檢舉} other {檢舉} } ",
+    "@report": {
+        "description": "Message formatting for report count.",
+        "placeholders": {
+            "count": {
+                "description": "The number of reports"
+            }
+        }
+    },
+    "reportComment": "檢舉留言",
+    "reportPost": "檢舉文章",
+    "@reportPost": {
+        "description": "Action to report a post (moderator action)"
+    },
+    "reportedComment": "已檢舉的留言",
+    "@reportedComment": {
+        "description": "Message shown when a comment is reported"
+    },
+    "reportedPost": "已檢舉的文章",
+    "@reportedPost": {
+        "description": "Message shown when a post is reported"
+    },
+    "reporter": "檢舉人：",
+    "@reporter": {
+        "description": "Name of reporter that reported a post/comment"
+    },
+    "requiredField": "*必填",
+    "@requiredField": {
+        "description": "Helper text for a required form field"
+    },
+    "reset": "重設",
+    "@reset": {
+        "description": "Label for the reset button in Setting -> Appearance -> Posts/Comments"
+    },
+    "resetCommentPreferences": "重設留言偏好設定",
+    "@resetCommentPreferences": {
+        "description": "Semantic label for button in comment appearance settings."
+    },
+    "resetPostPreferences": "重設文章偏好設定",
+    "@resetPostPreferences": {
+        "description": "Semantic label for button in post appearance settings."
+    },
+    "resetPreferences": "重設偏好設定",
+    "resetPreferencesAndData": "重設偏好設定與資料",
+    "@resetPreferencesAndData": {
+        "description": "Debug setting header for resetting all user preferences and data."
+    },
+    "restore": "還原",
+    "restoreComment": "還原留言",
+    "@restoreComment": {
+        "description": "Moderator action to restore a comment"
+    },
+    "restorePost": "還原文章",
+    "@restorePost": {
+        "description": "Action to restore a post (moderator action)"
+    },
+    "restoredComment": "已還原留言",
+    "@restoredComment": {
+        "description": "Short decription for moderator action to restore a comment"
+    },
+    "restoredCommentFromDraft": "已從草稿還原留言",
+    "restoredCommunity": "已還原看板",
+    "@restoredCommunity": {
+        "description": "Short decription for moderator action to restore a community"
+    },
+    "restoredPost": "已還原文章",
+    "@restoredPost": {
+        "description": "Short decription for moderator action to restore a post"
+    },
+    "restoredPostFromDraft": "已從草稿還原文章",
+    "retry": "重試",
+    "rightLongSwipe": "向右長滑",
+    "@rightLongSwipe": {
+        "description": "Setting for right long swipe"
+    },
+    "rightShortSwipe": "向右短滑",
+    "@rightShortSwipe": {
+        "description": "Setting for right short swipe"
+    },
+    "save": "收藏",
+    "saveColor": "收藏色彩",
+    "@saveColor": {
+        "description": "Name of save color setting"
+    },
+    "saveSettings": "儲存設定",
+    "@saveSettings": {
+        "description": "Action to save the application settings."
+    },
+    "saved": "已收藏",
+    "scaled": "加權熱門",
+    "scrapeMissingLinkPreviews": "擷取缺少的連結預覽",
+    "@scrapeMissingLinkPreviews": {
+        "description": "Toggle to scrape missing external link previews."
+    },
+    "screenReaderProfile": "螢幕閱讀器設定檔",
+    "screenReaderProfileDescription": "透過精簡整體元素並移除可能衝突的手勢，為螢幕閱讀器最佳化 Thunder。",
+    "search": "搜尋",
+    "searchByText": "依文字搜尋",
+    "searchByUrl": "依網址搜尋",
+    "searchComments": "搜尋留言",
+    "searchCommentsFederatedWith": "搜尋與 {instance} 聯邦的留言",
+    "@searchCommentsFederatedWith": {
+        "description": "Placeholder text for searching for comments",
+        "placeholders": {
+            "instance": {
+                "description": "The instance that the comments are federated with"
+            }
+        }
+    },
+    "searchCommunitiesFederatedWith": "搜尋與 {instance} 聯邦的看板",
+    "@searchCommunitiesFederatedWith": {
+        "description": "Placeholder text for searching for communities",
+        "placeholders": {
+            "instance": {
+                "description": "The instance that the communities are federated with"
+            }
+        }
+    },
+    "searchInstance": "搜尋 {instance}",
+    "@searchInstance": {
+        "description": "Placeholder text for searching for an instance",
+        "placeholders": {
+            "instance": {
+                "description": "The instance that is being searched for"
+            }
+        }
+    },
+    "searchInstancesFederatedWith": "搜尋與 {instance} 聯邦的站台",
+    "@searchInstancesFederatedWith": {
+        "description": "Placeholder text for searching for instances",
+        "placeholders": {
+            "instance": {
+                "description": "The instance that the instances are federated with"
+            }
+        }
+    },
+    "searchPostSearchType": "選擇文章搜尋類型",
+    "searchPostsFederatedWith": "搜尋與 {instance} 聯邦的文章",
+    "@searchPostsFederatedWith": {
+        "description": "Placeholder text for searching for posts",
+        "placeholders": {
+            "instance": {
+                "description": "The instance that the posts are federated with"
+            }
+        }
+    },
+    "searchTerm": "搜尋關鍵字",
+    "searchUsersFederatedWith": "搜尋與 {instance} 聯邦的使用者",
+    "@searchUsersFederatedWith": {
+        "description": "Placeholder text for searching for users",
+        "placeholders": {
+            "instance": {
+                "description": "The instance that the users are federated with"
+            }
+        }
+    },
+    "selectAccountToCommentAs": "選擇要以哪個帳號留言",
+    "@selectAccountToCommentAs": {
+        "description": "Profile modal heading for commenting as other user"
+    },
+    "selectAccountToPostAs": "選擇要以哪個帳號發文",
+    "@selectAccountToPostAs": {
+        "description": "Heading for account selector when posting"
+    },
+    "selectAll": "全選",
+    "@selectAll": {
+        "description": "Action for selecting all text"
+    },
+    "selectCommunity": "選擇看板（必填）",
+    "selectFeedType": "選擇動態類型",
+    "selectLanguage": "選擇語言",
+    "@selectLanguage": {
+        "description": "The prompt to select a language in the post creation page"
+    },
+    "selectRecipient": "選擇收件人",
+    "@selectRecipient": {
+        "description": "Prompt to choose a private message recipient"
+    },
+    "selectSearchType": "選擇搜尋類型",
+    "selectText": "選取文字",
+    "@selectText": {
+        "description": "Post and comment action for selecting text"
+    },
+    "send": "傳送",
+    "@send": {
+        "description": "Action to send content"
+    },
+    "sendBackgroundTestLocalNotification": "傳送背景測試本機通知",
+    "@sendBackgroundTestLocalNotification": {
+        "description": "The option to send a background notification for testing"
+    },
+    "sendBackgroundTestUnifiedPushNotification": "傳送背景測試 UnifiedPush 通知",
+    "@sendBackgroundTestUnifiedPushNotification": {
+        "description": "The option to send a background UnifiedPUsh notification for testing"
+    },
+    "sendTestLocalNotification": "傳送測試本機通知",
+    "@sendTestLocalNotification": {
+        "description": "The option to send a notification for testing"
+    },
+    "sendTestUnifiedPushNotification": "傳送測試 UnifiedPush 通知",
+    "@sendTestUnifiedPushNotification": {
+        "description": "The option to send a UnifiedPush notification for testing"
+    },
+    "sensitiveContentWarning": "可能包含敏感內容，輕觸以顯示。",
+    "@sensitiveContentWarning": {
+        "description": "Warning for sensitive content (e.g., from modlog)"
+    },
+    "sentRequestForTestNotification": "已送出測試通知請求。",
+    "serverErrorComments": "取得更多留言時發生伺服器錯誤：{message}",
+    "@serverErrorComments": {
+        "description": "Error message for when we fail to fetch more comments",
+        "placeholders": {
+            "message": {
+                "description": "The error message"
+            }
+        }
+    },
+    "setAction": "設定操作",
+    "@setAction": {
+        "description": "Label for the action to set (short-press, long-press)"
+    },
+    "setLongPress": "設為長按操作",
+    "setShortPress": "設為短按操作",
+    "settingOverrideLabel": "這些設定會覆蓋 Thunder 的預設設定。",
+    "@settingOverrideLabel": {
+        "description": "Message which indicates that the (instance) settings override the app settings"
+    },
+    "settingTypeNotSupported": "尚不支援 {settingType} 類型的設定。",
+    "@settingTypeNotSupported": {
+        "description": "Error message for when a setting type is not supported",
+        "placeholders": {
+            "settingType": {
+                "description": "The type of setting that is not supported"
+            }
+        }
+    },
+    "settings": "設定",
+    "settingsExportedSuccessfully": "設定已成功儲存至「{savedFilePath}」",
+    "@settingsExportedSuccessfully": {
+        "description": "Message shown to the user when the settings were exported successfully",
+        "placeholders": {
+            "savedFilePath": {
+                "description": "The path to the saved file"
+            }
+        }
+    },
+    "settingsFeedCards": "這些設定適用於主動態中的卡片，實際點開文章時仍可使用所有操作。",
+    "@settingsFeedCards": {
+        "description": "Settings for controlling the display of cards in the main feed."
+    },
+    "settingsImportedSuccessfully": "設定已成功匯入！",
+    "@settingsImportedSuccessfully": {
+        "description": "Message shown to the user when the settings were imported successfully"
+    },
+    "settingsNotExportedSuccessfully": "設定未成功儲存，或操作已取消。",
+    "@settingsNotExportedSuccessfully": {
+        "description": "Message shown to the user when the settings were exported unsuccessfully"
+    },
+    "settingsNotImportedSuccessfully": "設定未成功匯入，或操作已取消。",
+    "@settingsNotImportedSuccessfully": {
+        "description": "Message shown to the user when the settings were imported unsuccessfully"
+    },
+    "settingsPage": "設定頁面",
+    "@settingsPage": {
+        "description": "Settings page subtitle for search results"
+    },
+    "settingsPageAbout": "關於",
+    "@settingsPageAbout": {
+        "description": "About settings page"
+    },
+    "settingsPageAccessibility": "無障礙功能",
+    "@settingsPageAccessibility": {
+        "description": "Accessibility settings page"
+    },
+    "settingsPageAccount": "帳號",
+    "@settingsPageAccount": {
+        "description": "Account settings page"
+    },
+    "settingsPageAccountBlocks": "封鎖清單",
+    "@settingsPageAccountBlocks": {
+        "description": "Account blocklist (user/community/instance) page"
+    },
+    "settingsPageAccountLanguages": "討論語言",
+    "@settingsPageAccountLanguages": {
+        "description": "Account discussion languages page"
+    },
+    "settingsPageAccountMedia": "管理媒體",
+    "@settingsPageAccountMedia": {
+        "description": "Account manage media page"
+    },
+    "settingsPageAppearance": "外觀",
+    "@settingsPageAppearance": {
+        "description": "Appearance settings page"
+    },
+    "settingsPageAppearanceComments": "留言",
+    "@settingsPageAppearanceComments": {
+        "description": "Theming comments page"
+    },
+    "settingsPageAppearancePosts": "文章",
+    "@settingsPageAppearancePosts": {
+        "description": "Theming posts page"
+    },
+    "settingsPageAppearanceTheming": "佈景主題",
+    "@settingsPageAppearanceTheming": {
+        "description": "Theming settings page"
+    },
+    "settingsPageDebug": "除錯",
+    "@settingsPageDebug": {
+        "description": "Debug settings page"
+    },
+    "settingsPageFilters": "篩選器",
+    "@settingsPageFilters": {
+        "description": "Filters settings page"
+    },
+    "settingsPageFloatingActionButton": "浮動操作按鈕",
+    "@settingsPageFloatingActionButton": {
+        "description": "Floating action button settings page"
+    },
+    "settingsPageGeneral": "一般",
+    "@settingsPageGeneral": {
+        "description": "General settings page"
+    },
+    "settingsPageGestures": "手勢",
+    "@settingsPageGestures": {
+        "description": "Gestures settings page"
+    },
+    "settingsPageUserLabels": "使用者標籤",
+    "@settingsPageUserLabels": {
+        "description": "User labels settings page"
+    },
+    "settingsPageVideo": "影片",
+    "@settingsPageVideo": {
+        "description": "Video settings page"
+    },
+    "share": "分享",
+    "shareComment": "分享留言連結",
+    "@shareComment": {
+        "description": "Menu item for sharing a comment"
+    },
+    "shareCommentLocal": "分享留言連結（我的站台）",
+    "@shareCommentLocal": {
+        "description": "Menu item for sharing a local link to comment"
+    },
+    "shareCommunity": "分享看板",
+    "@shareCommunity": {
+        "description": "Heading for sharing a community"
+    },
+    "shareCommunityLink": "分享看板連結",
+    "@shareCommunityLink": {
+        "description": "Menu item for sharing a community"
+    },
+    "shareCommunityLinkLocal": "分享看板連結（我的站台）",
+    "@shareCommunityLinkLocal": {
+        "description": "Menu item for sharing a local community link"
+    },
+    "shareImage": "分享圖片",
+    "@shareImage": {
+        "description": "Action for sharing an image"
+    },
+    "shareLemmyLink": "分享 Lemmy 連結",
+    "@shareLemmyLink": {
+        "description": "Menu item for sharing a Lemmy link"
+    },
+    "shareLink": "分享外部連結",
+    "shareMedia": "分享媒體",
+    "shareMediaLink": "分享媒體連結",
+    "@shareMediaLink": {
+        "description": "Action for sharing the link to the media associated with a post"
+    },
+    "shareOriginalLink": "分享原始連結",
+    "@shareOriginalLink": {
+        "description": "Action for sharing the original link associated with a post"
+    },
+    "sharePost": "分享文章連結",
+    "sharePostLocal": "分享文章連結（我的站台）",
+    "@sharePostLocal": {
+        "description": "Item for sharing a link to a post on my instance"
+    },
+    "shareThumbnail": "分享縮圖",
+    "@shareThumbnail": {
+        "description": "Action for sharing the thumbnail of a post"
+    },
+    "shareThumbnailAsImage": "以圖片形式分享縮圖",
+    "@shareThumbnailAsImage": {
+        "description": "Action for sharing the thumbnail of a post as an image"
+    },
+    "shareUser": "分享使用者",
+    "@shareUser": {
+        "description": "Heading for sharing a user"
+    },
+    "shareUserLink": "分享使用者連結",
+    "@shareUserLink": {
+        "description": "Menu item for sharing a user"
+    },
+    "shareUserLinkLocal": "分享使用者連結（我的站台）",
+    "@shareUserLinkLocal": {
+        "description": "Menu item for sharing a local user link"
+    },
+    "showAll": "顯示全部",
+    "showBotAccounts": "顯示機器人帳號",
+    "@showBotAccounts": {
+        "description": "Option to show bot accounts."
+    },
+    "showCommentActionButtons": "顯示留言操作按鈕",
+    "@showCommentActionButtons": {
+        "description": "Toggle to show comment action buttons."
+    },
+    "showCommunityDisplayNames": "顯示看板顯示名稱",
+    "@showCommunityDisplayNames": {
+        "description": "Setting for showing community display names"
+    },
+    "showCrossPosts": "顯示轉貼",
+    "@showCrossPosts": {
+        "description": "Toggle to show cross posts."
+    },
+    "showEdgeToEdgeImages": "圖片滿版顯示",
+    "@showEdgeToEdgeImages": {
+        "description": "Toggle to view edge to edge images."
+    },
+    "showExpandedTaglines": "顯示展開的標語",
+    "@showExpandedTaglines": {
+        "description": "Toggle that shows the full expanded tagline in the feed page"
+    },
+    "showFullDate": "顯示完整日期",
+    "@showFullDate": {
+        "description": "Toggle to show full date on posts"
+    },
+    "showFullDateDescription": "在文章上顯示完整日期",
+    "@showFullDateDescription": {
+        "description": "Description to show full date on posts"
+    },
+    "showFullHeightImages": "顯示完整高度圖片",
+    "@showFullHeightImages": {
+        "description": "Toggle to view full height images."
+    },
+    "showHiddenPosts": "顯示已隱藏的文章",
+    "@showHiddenPosts": {
+        "description": "The name of the setting for showing hidden posts"
+    },
+    "showInAppUpdateNotifications": "有新的 GitHub 版本時通知我",
+    "@showInAppUpdateNotifications": {
+        "description": "Toggle to get notified of new GitHub releases."
+    },
+    "showLess": "顯示較少",
+    "showMore": "顯示更多",
+    "showNavigationLabels": "顯示導覽標籤",
+    "@showNavigationLabels": {
+        "description": "Setting for showing navigation labels"
+    },
+    "showNavigationLabelsDescription": "是否在底部導覽按鈕下方顯示文字標籤",
+    "@showNavigationLabelsDescription": {
+        "description": "Description for setting for showing navigation labels"
+    },
+    "showNsfwContent": "顯示 NSFW 內容",
+    "@showNsfwContent": {
+        "description": "Toggle to show NSFW content."
+    },
+    "showOwnContent": "顯示自己的內容",
+    "@showOwnContent": {
+        "description": "Toggle to show your own posts/comments."
+    },
+    "showPassword": "顯示密碼",
+    "showPostAuthor": "顯示文章作者",
+    "@showPostAuthor": {
+        "description": "Toggle to show post author."
+    },
+    "showPostAuthorSubtitle": "在看板動態中一律會顯示文章作者",
+    "@showPostAuthorSubtitle": {
+        "description": "Subtitle for the Show Post Author setting"
+    },
+    "showPostCommunityFirst": "優先顯示看板與作者",
+    "@showPostCommunityFirst": {
+        "description": "Toggle to show community and author first."
+    },
+    "showPostCommunityIcons": "顯示看板圖示",
+    "@showPostCommunityIcons": {
+        "description": "Toggle to show community icons."
+    },
+    "showPostSaveAction": "顯示收藏按鈕",
+    "@showPostSaveAction": {
+        "description": "Toggle to show save button."
+    },
+    "showPostTextContentPreview": "顯示文字預覽",
+    "@showPostTextContentPreview": {
+        "description": "Toggle to show text previews."
+    },
+    "showPostTitleFirst": "優先顯示標題",
+    "@showPostTitleFirst": {
+        "description": "Toggle to show post title first."
+    },
+    "showPostVoteActions": "顯示讚/倒讚按鈕",
+    "@showPostVoteActions": {
+        "description": "Toggle to show vote buttons."
+    },
+    "showReadPosts": "顯示已讀文章",
+    "@showReadPosts": {
+        "description": "Setting to show read posts in feed."
+    },
+    "showSavedContent": "顯示已收藏的內容",
+    "@showSavedContent": {
+        "description": "Toggle to show saved posts/comments."
+    },
+    "showScoreCounters": "顯示使用者分數",
+    "@showScoreCounters": {
+        "description": "Toggle to display user scores."
+    },
+    "showScores": "顯示文章/留言分數",
+    "@showScores": {
+        "description": "Option to show scores on posts and comments."
+    },
+    "showTextPostIndicator": "顯示純文字文章標示",
+    "@showTextPostIndicator": {
+        "description": "Toggle to show text post indicator."
+    },
+    "showThumbnailPreviewOnRight": "在右側顯示縮圖",
+    "@showThumbnailPreviewOnRight": {
+        "description": "Toggle to show thumbnails on the right side."
+    },
+    "showUnreadOnly": "僅顯示未讀",
+    "@showUnreadOnly": {
+        "description": "Show unread replies/mentions/messages only"
+    },
+    "showUpdateChangelogs": "顯示更新紀錄",
+    "@showUpdateChangelogs": {
+        "description": "Setting for showing changelogs after updates"
+    },
+    "showUpdateChangelogsSubtitle": "更新後顯示變更清單",
+    "@showUpdateChangelogsSubtitle": {
+        "description": "Subtitle for setting for showing changelogs after updates"
+    },
+    "showUserAvatar": "顯示使用者頭像",
+    "@showUserAvatar": {
+        "description": "Toggle to show user avatar."
+    },
+    "showUserDisplayNames": "顯示使用者顯示名稱",
+    "@showUserDisplayNames": {
+        "description": "Toggle to show user display names."
+    },
+    "showUserInstance": "顯示使用者所屬站台",
+    "@showUserInstance": {
+        "description": "Toggle to show user instance."
+    },
+    "sidebar": "側邊欄",
+    "sidebarBottomNavDoubleTapDescription": "雙擊底部導覽列以開啟側邊欄",
+    "sidebarBottomNavSwipeDescription": "滑動底部導覽列以開啟側邊欄",
+    "small": "小",
+    "@small": {
+        "description": "Description for small font scale"
+    },
+    "somethingWentWrong": "哎呀，出了點問題！",
+    "sortBy": "排序方式",
+    "sortByTop": "依最高分排序",
+    "sortOptions": "排序選項",
+    "spoiler": "防雷",
+    "@spoiler": {
+        "description": "Placeholder label for spoiler"
+    },
+    "standard": "標準",
+    "@standard": {
+        "description": "Describes a standard visual density"
+    },
+    "stats": "統計",
+    "@stats": {
+        "description": "Community statistics"
+    },
+    "status": "狀態",
+    "@status": {
+        "description": "Status of the action"
+    },
+    "submit": "送出",
+    "subscribe": "訂閱",
+    "subscribeToCommunity": "訂閱看板",
+    "@subscribeToCommunity": {
+        "description": "Action for subscribing to a community"
+    },
+    "subscribed": "已訂閱",
+    "subscriptionRequestSent": "已送出訂閱請求",
+    "@subscriptionRequestSent": {
+        "description": "Message for subscription request sent"
+    },
+    "subscriptions": "訂閱清單",
+    "successfullyBannedUser": "已停權 {username}",
+    "@successfullyBannedUser": {
+        "description": "Notification for successfully banning a user",
+        "placeholders": {
+            "username": {
+                "description": "The username of the user that was banned"
+            }
+        }
+    },
+    "successfullyBlocked": "已封鎖。",
+    "successfullyBlockedCommunity": "已封鎖 {communityName}",
+    "@successfullyBlockedCommunity": {
+        "description": "Notification for successfully blocking a community",
+        "placeholders": {
+            "communityName": {
+                "description": "The name of the community that was blocked"
+            }
+        }
+    },
+    "successfullyBlockedUser": "已封鎖 {username}",
+    "@successfullyBlockedUser": {
+        "description": "Notification for successfully blocking a user",
+        "placeholders": {
+            "username": {
+                "description": "The username of the user that was blocked"
+            }
+        }
+    },
+    "successfullyUnbannedUser": "已解除停權 {username}",
+    "@successfullyUnbannedUser": {
+        "description": "Notification for successfully unbanning a user",
+        "placeholders": {
+            "username": {
+                "description": "The username of the user that was unbanned"
+            }
+        }
+    },
+    "successfullyUnblocked": "已解除封鎖。",
+    "successfullyUnblockedCommunity": "已解除封鎖 {communityName}",
+    "@successfullyUnblockedCommunity": {
+        "description": "Notification for successfully unblocking a community",
+        "placeholders": {
+            "communityName": {
+                "description": "The name of the community that was unblocked"
+            }
+        }
+    },
+    "successfullyUnblockedUser": "已解除封鎖 {username}",
+    "@successfullyUnblockedUser": {
+        "description": "Notification for successfully unblocking a user",
+        "placeholders": {
+            "username": {
+                "description": "The username of the user that was unblocked"
+            }
+        }
+    },
+    "suchAs": "例如",
+    "@suchAs": {
+        "description": "This is a connecting phrase and could be translated into anything equivalent of 'like', 'e.g.,', 'for example', etc."
+    },
+    "suggestedTitle": "建議標題",
+    "@suggestedTitle": {
+        "description": "Suggested title for the post."
+    },
+    "switchedAccount": "已切換至 {username}",
+    "@switchedAccount": {
+        "description": "Message shown to the user when Thunder automatically switches accounts",
+        "placeholders": {
+            "username": {
+                "description": "The username of the account that was switched to"
+            }
+        }
+    },
+    "system": "跟隨系統",
+    "@system": {
+        "description": "Describes using the system settings for theme"
+    },
+    "systemDarkMode": "純黑模式",
+    "@systemDarkMode": {
+        "description": "Setting which toggles the pure black theme type when the theme is dark"
+    },
+    "systemDarkModeDescription": "在深色模式下啟用純黑佈景主題",
+    "@systemDarkModeDescription": {
+        "description": "Toggle which enables the pure black theme when dark mode is selected"
+    },
+    "tabletMode": "平板模式（雙欄檢視）",
+    "@tabletMode": {
+        "description": "Toggle to enable 2-column tablet mode."
+    },
+    "tapToExit": "再按一次返回鍵即可退出",
+    "tappableAuthorCommunity": "可點擊的作者與看板",
+    "@tappableAuthorCommunity": {
+        "description": "Toggle to make authors and communities tappable."
+    },
+    "teal": "藍綠色",
+    "@teal": {
+        "description": "The color teal"
+    },
+    "testBackgroundNotificationDescription": "Thunder 將會自動關閉，並嘗試在背景產生通知。（至少需要 15 分鐘。）",
+    "@testBackgroundNotificationDescription": {
+        "description": "A message describing the background test notification"
+    },
+    "testBackgroundUnifiedPushNotificationDescription": "Thunder 將要求通知伺服器傳送延遲通知，然後自動關閉。（可能需要幾分鐘。）",
+    "@testBackgroundUnifiedPushNotificationDescription": {
+        "description": "A message describing the UnifiedPush background test notification"
+    },
+    "text": "文字",
+    "textActions": "文字操作",
+    "@textActions": {
+        "description": "Option for text actions"
+    },
+    "theme": "佈景主題",
+    "@theme": {
+        "description": "Setting for theme"
+    },
+    "themeAccentColor": "強調色",
+    "@themeAccentColor": {
+        "description": "Setting for theme accent color"
+    },
+    "themePrimary": "主題主色",
+    "@themePrimary": {
+        "description": "Name of primary theme color"
+    },
+    "themeSecondary": "主題次色",
+    "@themeSecondary": {
+        "description": "Name of secondary theme color"
+    },
+    "themeTertiary": "主題第三色",
+    "@themeTertiary": {
+        "description": "Name of primary theme color"
+    },
+    "theming": "佈景主題",
+    "@theming": {
+        "description": "Title of Theming in Settings -> Appearance -> Theming"
+    },
+    "thickness": "粗細",
+    "@thickness": {
+        "description": "Describes a thickness (e.g., divider)"
+    },
+    "thisAccount": "此帳號",
+    "@thisAccount": {
+        "description": "Referring to the currently active account in account settings"
+    },
+    "thumbnailUrl": "縮圖網址",
+    "@thumbnailUrl": {
+        "description": "Post field for adding a custom thumbnail to the post"
+    },
+    "thunderHasBeenUpdated": "Thunder 已更新至 {version}！",
+    "@thunderHasBeenUpdated": {
+        "description": "Heading for changelog when Thunder has been updated",
+        "placeholders": {
+            "version": {
+                "description": "The version of Thunder that has been updated"
+            }
+        }
+    },
+    "thunderNotificationServer": "Thunder 通知伺服器：{server}",
+    "@thunderNotificationServer": {
+        "description": "Text for the user to know what the currently selected notification server is",
+        "placeholders": {
+            "server": {
+                "description": "The currently selected notification server"
+            }
+        }
+    },
+    "timeoutComments": "錯誤：取得留言時逾時",
+    "timeoutErrorMessage": "等待回應逾時。",
+    "timeoutSaveComment": "錯誤：收藏留言時逾時",
+    "timeoutSavingPost": "錯誤：收藏文章時逾時。",
+    "timeoutUpvoteComment": "錯誤：對留言投票時逾時",
+    "timeoutVotingPost": "錯誤：對文章投票時逾時。",
+    "toggelRead": "切換已讀狀態",
+    "top": "最高分",
+    "topAll": "歷史最高分",
+    "topDay": "今日最高分",
+    "topHour": "過去 1 小時最高分",
+    "topMonth": "本月最高分",
+    "topNineMonths": "過去 9 個月最高分",
+    "@topNineMonths": {
+        "description": "Sort mode for top in past 9 months"
+    },
+    "topSixHour": "過去 6 小時最高分",
+    "topSixMonths": "過去 6 個月最高分",
+    "@topSixMonths": {
+        "description": "Sort mode for top in past 6 months"
+    },
+    "topThreeMonths": "過去 3 個月最高分",
+    "@topThreeMonths": {
+        "description": "Sort mode for top in past 3 months"
+    },
+    "topTwelveHour": "過去 12 小時最高分",
+    "topWeek": "本週最高分",
+    "topYear": "今年最高分",
+    "totalComments": "{x} 則留言",
+    "@totalComments": {
+        "description": "The total comments created by a user",
+        "placeholders": {
+            "x": {
+                "description": "The total comments created by a user"
+            }
+        }
+    },
+    "totalPosts": "{x} 篇文章",
+    "@totalPosts": {
+        "description": "The total posts created by a user",
+        "placeholders": {
+            "x": {
+                "description": "The total posts created by a user"
+            }
+        }
+    },
+    "totp": "TOTP（選填）",
+    "transferredModToCommunity": "已轉移看板",
+    "@transferredModToCommunity": {
+        "description": "Short decription for moderator action to transfer a community"
+    },
+    "translationsMayNotBeComplete": "請注意，翻譯可能尚未完全完成",
+    "@translationsMayNotBeComplete": {
+        "description": "Warning that translations may not be complete when selecting a language in the settings"
+    },
+    "trendingCommunities": "熱門看板",
+    "trySearchingFor": "試著搜尋…",
+    "@trySearchingFor": {
+        "description": "Suggestion for the user to try searching for a different type"
+    },
+    "unableToFindCommunity": "找不到看板",
+    "unableToFindCommunityName": "找不到看板「{communityName}」",
+    "@unableToFindCommunityName": {
+        "description": "Error message for when we are unable to find a community, including the name",
+        "placeholders": {
+            "communityName": {
+                "description": "The name of the community that was unable to be found"
+            }
+        }
+    },
+    "unableToFindCommunityOnInstance": "在所選使用者的站台上找不到該看板。",
+    "@unableToFindCommunityOnInstance": {
+        "description": "An error message for when we can't find a community on an instance"
+    },
+    "unableToFindInstance": "找不到站台",
+    "unableToFindLanguage": "找不到語言",
+    "@unableToFindLanguage": {
+        "description": "Error message when language cannot be found."
+    },
+    "unableToFindPost": "找不到文章",
+    "@unableToFindPost": {
+        "description": "Error message when we are unable to find a post"
+    },
+    "unableToFindUser": "找不到使用者",
+    "unableToFindUserName": "找不到使用者「{username}」",
+    "@unableToFindUserName": {
+        "description": "Error message when we are unable to find a user",
+        "placeholders": {
+            "username": {
+                "description": "The username of the user that was unable to be found"
+            }
+        }
+    },
+    "unableToLoadImage": "無法載入圖片",
+    "@unableToLoadImage": {
+        "description": "Placeholder for when we are unable to load a binary image"
+    },
+    "unableToLoadImageFrom": "無法從 {domain} 載入圖片",
+    "@unableToLoadImageFrom": {
+        "description": "Placeholder for when we are unable to load an image from a URL",
+        "placeholders": {
+            "domain": {
+                "description": "The domain that the image is from"
+            }
+        }
+    },
+    "unableToLoadInstance": "無法載入 {instance}",
+    "@unableToLoadInstance": {
+        "description": "Error message when we are unable to load an instance",
+        "placeholders": {
+            "instance": {
+                "description": "The instance that was unable to be loaded"
+            }
+        }
+    },
+    "unableToLoadPost": "無法載入文章",
+    "@unableToLoadPost": {
+        "description": "Error message shown when we are unable to load a post."
+    },
+    "unableToLoadPostsFrominstance": "無法從 {instance} 載入文章",
+    "@unableToLoadPostsFrominstance": {
+        "description": "Error message when we are unable to load posts from an instance",
+        "placeholders": {
+            "instance": {
+                "description": "The instance that the posts are from"
+            }
+        }
+    },
+    "unableToLoadReplies": "無法載入更多回覆。",
+    "unableToNavigateToInstance": "無法前往 {instanceHost}，它可能不是有效的 Lemmy 站台。",
+    "@unableToNavigateToInstance": {
+        "description": "Error message for when we can't navigate to a Lemmy instance",
+        "placeholders": {
+            "instanceHost": {
+                "description": "The host of the instance that we are unable to navigate to"
+            }
+        }
+    },
+    "unableToResolveReport": "無法處理檢舉",
+    "@unableToResolveReport": {
+        "description": "Error message when we are unable to resolve a report"
+    },
+    "unableToRetrieveChangelog": "無法取得版本 {version} 的更新紀錄。",
+    "@unableToRetrieveChangelog": {
+        "description": "Error message for when we are unable to retrieve the changelog.",
+        "placeholders": {
+            "version": {
+                "description": "The version of the changelog that we are unable to retrieve"
+            }
+        }
+    },
+    "unbanFromCommunity": "解除看板停權",
+    "@unbanFromCommunity": {
+        "description": "Moderator action to unban a user from a community"
+    },
+    "unbannedUser": "已解除停權的使用者",
+    "@unbannedUser": {
+        "description": "Short decription for moderator action to unban a user"
+    },
+    "unbannedUserFromCommunity": "已解除 {username} 的看板停權",
+    "@unbannedUserFromCommunity": {
+        "description": "Short decription for moderator action to unban a user from a community",
+        "placeholders": {
+            "username": {
+                "description": "The username of the user that was unbanned from the community"
+            }
+        }
+    },
+    "unblock": "解除封鎖",
+    "@unblock": {
+        "description": "Action for unblocking an item"
+    },
+    "unblockCommunity": "解除封鎖看板",
+    "@unblockCommunity": {
+        "description": "Action to unblock a community"
+    },
+    "unblockCommunityInstance": "解除封鎖看板所屬站台",
+    "@unblockCommunityInstance": {
+        "description": "Action to unblock the instance of a given community"
+    },
+    "unblockInstance": "解除封鎖站台",
+    "@unblockInstance": {
+        "description": "Tooltip for unblocking an instance"
+    },
+    "unblockUser": "解除封鎖使用者",
+    "@unblockUser": {
+        "description": "Action to unblock a user"
+    },
+    "unblockUserInstance": "解除封鎖使用者所屬站台",
+    "@unblockUserInstance": {
+        "description": "Action to unblock the instance of a given user"
+    },
+    "understandEnable": "我了解，啟用",
+    "@understandEnable": {
+        "description": "Action for acknowledging and enabling something"
+    },
+    "unexpectedError": "發生預期外的錯誤",
+    "@unexpectedError": {
+        "description": "Error message for unexpected error"
+    },
+    "unfavorite": "從最愛中移除",
+    "@unfavorite": {
+        "description": "Action for unfavoriting a community"
+    },
+    "unfeaturedPost": "已取消精選文章",
+    "@unfeaturedPost": {
+        "description": "Short decription for moderator action to unfeature a post"
+    },
+    "unhidCommunity": "已取消隱藏看板",
+    "@unhidCommunity": {
+        "description": "Short decription for moderator action to unhide a community"
+    },
+    "unhide": "取消隱藏",
+    "@unhide": {
+        "description": "The action to unhide a post"
+    },
+    "unifiedPushDistributorApp": "UnifiedPush 分發應用程式：{app}（{count} 個可用）",
+    "@unifiedPushDistributorApp": {
+        "description": "A status indicator telling the current state of the UnifiedPush distributor app",
+        "placeholders": {
+            "app": {
+                "description": "The name of the UnifiedPush distributor app"
+            },
+            "count": {
+                "description": "The number of available UnifiedPush distributor apps"
+            }
+        }
+    },
+    "unifiedPushNotifications": "UnifiedPush 通知",
+    "@unifiedPushNotifications": {
+        "description": "Describes the notification type for UnifiedPush Notifications"
+    },
+    "unifiedPushServer": "UnifiedPush 伺服器：{server}",
+    "@unifiedPushServer": {
+        "description": "Debug text that tells the user what UnifiedPush server is being used",
+        "placeholders": {
+            "server": {
+                "description": "The UnifiedPush server that is being used"
+            }
+        }
+    },
+    "unifiedpush": "UnifiedPush",
+    "@unifiedpush": {
+        "description": "The UnifiedPush notification type (maybe shouldn't be translated)"
+    },
+    "unlockPost": "解鎖文章",
+    "@unlockPost": {
+        "description": "Action for unlocking a post (moderator action)"
+    },
+    "unlockedPost": "已解鎖的文章",
+    "@unlockedPost": {
+        "description": "Short decription for moderator action to unlock a post"
+    },
+    "unpinFromCommunity": "從看板取消置頂",
+    "@unpinFromCommunity": {
+        "description": "Setting for unpinning a post from a community (moderator action)"
+    },
+    "unpinPostFromCommunity": "取消文章置頂",
+    "@unpinPostFromCommunity": {
+        "description": "Moderator action to unpin a post from a community"
+    },
+    "unpinnedPostFromCommunity": "已從看板取消文章置頂",
+    "@unpinnedPostFromCommunity": {
+        "description": "Message shown when a post is unpinned from a community"
+    },
+    "unreachable": "無法連線",
+    "@unreachable": {
+        "description": "Describes an instance that is currently unreachable"
+    },
+    "unresolved": "未解決",
+    "@unresolved": {
+        "description": "Description for unresolved status (e.g., unresolved reports)"
+    },
+    "unsubscribe": "取消訂閱",
+    "unsubscribeFromCommunity": "取消訂閱看板",
+    "@unsubscribeFromCommunity": {
+        "description": "Action for unsubscribing from a community"
+    },
+    "unsubscribePending": "取消訂閱（訂閱待審核）",
+    "unsubscribed": "已取消訂閱",
+    "untitledCommentDraft": "未命名的留言草稿",
+    "@untitledCommentDraft": {
+        "description": "Fallback title for comment drafts without body text"
+    },
+    "untitledPostDraft": "未命名的文章草稿",
+    "@untitledPostDraft": {
+        "description": "Fallback title for post drafts without a title"
+    },
+    "updateReleased": "已發布新版本：{version}",
+    "@updateReleased": {
+        "description": "Message shown to the user when a new update is released",
+        "placeholders": {
+            "version": {
+                "description": "The version of the update that was released"
+            }
+        }
+    },
+    "uploadImage": "上傳圖片",
+    "uploadedDate": "上傳時間：{date}",
+    "@uploadedDate": {
+        "description": "Metadata for image uploads",
+        "placeholders": {
+            "date": {
+                "description": "The date of the image upload"
+            }
+        }
+    },
+    "upvote": "讚",
+    "@upvote": {
+        "description": "Action for upvoting a post/comment"
+    },
+    "upvoteColor": "按讚色彩",
+    "@upvoteColor": {
+        "description": "Name of upvote color setting"
+    },
+    "upvoted": "已按讚",
+    "@upvoted": {
+        "description": "Short description for upvoted post/comment"
+    },
+    "uriNotSupported": "目前尚未支援此類型的連結。",
+    "@uriNotSupported": {
+        "description": "Unsupported link type at the present time."
+    },
+    "url": "網址",
+    "useAdvancedShareSheet": "使用進階分享選單",
+    "@useAdvancedShareSheet": {
+        "description": "Toggle to use advanced share sheet."
+    },
+    "useApplePushNotifications": "使用 APNs 通知",
+    "@useApplePushNotifications": {
+        "description": "Toggle to use APNs."
+    },
+    "useApplePushNotificationsDescription": "使用 Apple 的推播通知服務",
+    "@useApplePushNotificationsDescription": {
+        "description": "Subtitle of the setting for using APNs"
+    },
+    "useCompactView": "開啟為精簡文章風格，關閉為大圖風格。",
+    "@useCompactView": {
+        "description": "Option to enable or disable compact view for small posts."
+    },
+    "useLocalNotifications": "使用本機通知（實驗性）",
+    "@useLocalNotifications": {
+        "description": "Toggle to use local notifications."
+    },
+    "useLocalNotificationsDescription": "定期在背景檢查通知",
+    "@useLocalNotificationsDescription": {
+        "description": "Subtitle of the setting for using local notifications"
+    },
+    "useMaterialYouTheme": "使用 Material You 佈景主題",
+    "@useMaterialYouTheme": {
+        "description": "Toggle to use Material You theme."
+    },
+    "useMaterialYouThemeDescription": "覆蓋目前所選的自訂佈景主題",
+    "@useMaterialYouThemeDescription": {
+        "description": "Subtitle of the setting for using Material You theme"
+    },
+    "useProfilePictureForDrawer": "側邊欄圖示使用個人頭像",
+    "@useProfilePictureForDrawer": {
+        "description": "Setting name for using the profile picture for the drawer"
+    },
+    "useProfilePictureForDrawerSubtitle": "登入後，以使用者頭像取代側邊欄圖示",
+    "@useProfilePictureForDrawerSubtitle": {
+        "description": "Setting subtitle for using the profile picture for the drawer"
+    },
+    "useSuggestedTitle": "使用建議標題：{title}",
+    "@useSuggestedTitle": {
+        "description": "Message shown to the user when the suggested title is found",
+        "placeholders": {
+            "title": {
+                "description": "The suggested title"
+            }
+        }
+    },
+    "useUnifiedPushNotifications": "使用 UnifiedPush 通知",
+    "@useUnifiedPushNotifications": {
+        "description": "Toggle to use UnifiedPush Notifications"
+    },
+    "useUnifiedPushNotificationsDescription": "需要相容的應用程式",
+    "@useUnifiedPushNotificationsDescription": {
+        "description": "Subtitle of the setting for using UnifiedPush Notifications"
+    },
+    "user": "使用者",
+    "@user": {
+        "description": "Role name for user"
+    },
+    "userActions": "使用者操作",
+    "@userActions": {
+        "description": "Heading for user actions page"
+    },
+    "userEntry": "使用者「{username}」",
+    "@userEntry": {
+        "description": "Entry in list for a user to perform further actions",
+        "placeholders": {
+            "username": {
+                "description": "The username of the user"
+            }
+        }
+    },
+    "userFormat": "使用者顯示格式",
+    "@userFormat": {
+        "description": "Setting for user full name format"
+    },
+    "userLabelHint": "這是我最喜歡的使用者",
+    "@userLabelHint": {
+        "description": "Hint text for adding a new user label"
+    },
+    "userLabels": "使用者標籤",
+    "@userLabels": {
+        "description": "Heading for user labels settings"
+    },
+    "userLabelsSettingsPageDescription": "您可以新增、修改或移除與使用者相關聯的標籤。",
+    "@userLabelsSettingsPageDescription": {
+        "description": "Description text for user labels settings page"
+    },
+    "userNameColor": "使用者名稱色彩",
+    "@userNameColor": {
+        "description": "Setting for username color"
+    },
+    "userNameThickness": "使用者名稱粗細",
+    "@userNameThickness": {
+        "description": "Setting for user name thickness"
+    },
+    "userNotLoggedIn": "使用者未登入",
+    "userProfiles": "個人檔案",
+    "@userProfiles": {
+        "description": "Settings related to user profiles."
+    },
+    "userSettingDescription": "這些設定會與您的 Lemmy 帳號同步，且僅套用至個別帳號。",
+    "@userSettingDescription": {
+        "description": "Description which explains that the settings are applied globally to the current user."
+    },
+    "userStyle": "使用者樣式",
+    "@userStyle": {
+        "description": "Heading for user style setting"
+    },
+    "username": "使用者名稱",
+    "usernameFormattingRedirect": "想找使用者名稱格式設定嗎？",
+    "@usernameFormattingRedirect": {
+        "description": "Setting title for sending the user to the new formatting options"
+    },
+    "users": "使用者",
+    "versionNumber": "版本 {version}",
+    "@versionNumber": {
+        "description": "String for describing the current version",
+        "placeholders": {
+            "version": {
+                "description": "The version of the current version"
+            }
+        }
+    },
+    "video": "影片",
+    "@video": {
+        "description": "String for video "
+    },
+    "videoAutoFullscreen": "自動全螢幕",
+    "@videoAutoFullscreen": {
+        "description": "Option to always start the video players in landscape"
+    },
+    "videoAutoLoop": "循環播放影片",
+    "@videoAutoLoop": {
+        "description": "Option to always loop a video"
+    },
+    "videoAutoMute": "影片預設靜音",
+    "@videoAutoMute": {
+        "description": "Option to always mute videos"
+    },
+    "videoAutoPlay": "自動播放影片",
+    "@videoAutoPlay": {
+        "description": "Option to always autoplay videos"
+    },
+    "videoDefaultPlaybackSpeed": "預設播放速度",
+    "@videoDefaultPlaybackSpeed": {
+        "description": "Option to select the default video playback Speed"
+    },
+    "videoLinkHandlingExternal": "以外部應用程式播放影片",
+    "@videoLinkHandlingExternal": {
+        "description": "Description to Open video with an external application"
+    },
+    "videoPlayerInApp": "使用 Thunder 內建播放器",
+    "@videoPlayerInApp": {
+        "description": "Description for using in-app video player"
+    },
+    "videoPlayerMode": "播放器模式",
+    "@videoPlayerMode": {
+        "description": "Option to select video player mode (in-app or external)  "
+    },
+    "viewAll": "檢視全部",
+    "@viewAll": {
+        "description": "A title for viewing all of something (e.g., instances)"
+    },
+    "viewAllComments": "檢視所有留言",
+    "viewCommentSource": "檢視留言原始碼",
+    "@viewCommentSource": {
+        "description": "Menu item for viewing a comment's source"
+    },
+    "viewModlog": "檢視管理紀錄",
+    "@viewModlog": {
+        "description": "Action which allows the user to navigate to the modlog for a particular entity"
+    },
+    "viewOriginal": "檢視原文",
+    "@viewOriginal": {
+        "description": "Action for viewing original text (as opposed to raw markdown)"
+    },
+    "viewPostAsDifferentAccount": "以其他帳號檢視文章",
+    "@viewPostAsDifferentAccount": {
+        "description": "Action for viewing a post as a different account"
+    },
+    "viewPostSource": "檢視文章原始碼",
+    "@viewPostSource": {
+        "description": "Menu item for viewing a post's source"
+    },
+    "viewSource": "檢視原始碼",
+    "@viewSource": {
+        "description": "Action for viewing source (raw markdown)"
+    },
+    "viewingAll": "檢視全部",
+    "@viewingAll": {
+        "description": "Chip for viewing all possible search results"
+    },
+    "visibility": "可見性：{visibility}",
+    "@visibility": {
+        "description": "Visibility heading for community",
+        "placeholders": {
+            "visibility": {
+                "description": "The visibility of the community"
+            }
+        }
+    },
+    "visitCommunity": "前往看板",
+    "visitCommunityInstance": "前往看板所屬站台",
+    "@visitCommunityInstance": {
+        "description": "Action to visit the instance of a community"
+    },
+    "visitInstance": "前往站台",
+    "visitUserInstance": "前往使用者所屬站台",
+    "@visitUserInstance": {
+        "description": "Action to visit the instance of a user"
+    },
+    "visitUserProfile": "檢視個人檔案",
+    "warning": "警告",
+    "@warning": {
+        "description": "Heading for warning dialogs"
+    },
+    "xDownvotes": "{x} 個倒讚",
+    "@xDownvotes": {
+        "description": "The total downvotes of post or comment",
+        "placeholders": {
+            "x": {
+                "description": "The total downvotes of post or comment"
+            }
+        }
+    },
+    "xScore": "{x} 分",
+    "@xScore": {
+        "description": "The total score of post or comment",
+        "placeholders": {
+            "x": {
+                "description": "The total score of post or comment"
+            }
+        }
+    },
+    "xUpvotes": "{x} 個讚",
+    "@xUpvotes": {
+        "description": "The total upvotes of post or comment",
+        "placeholders": {
+            "x": {
+                "description": "The total upvotes of post or comment"
+            }
+        }
+    },
+    "xYearsOld": "{count, plural, zero {{x} 歲} one {{x} 歲} other {{x} 歲}}",
+    "@xYearsOld": {
+        "description": "An account descriptor representing how old an account is",
+        "placeholders": {
+            "count": {
+                "description": "The number of years old the account is"
+            },
+            "x": {
+                "description": "The number of years old the account is"
+            }
+        }
+    },
+    "yes": "是",
+    "@yes": {
+        "description": "A positive status"
+    },
+    "youMustSelectAJsonFile": "您必須選擇一個 .json 檔案。",
+    "@youMustSelectAJsonFile": {
+        "description": "Error message shown to user when they attempt to import a JSON file that doesn't have the right extension"
+    }
+}
