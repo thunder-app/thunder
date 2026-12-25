@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 
 import 'package:drift/drift.dart';
 import 'package:drift_flutter/drift_flutter.dart';
+import 'package:sqlite3/common.dart';
 
 import 'package:thunder/src/core/persistence/database/tables.dart';
 import 'package:thunder/src/core/persistence/database/type_converters.dart';
@@ -21,7 +22,7 @@ class AppDatabase extends _$AppDatabase {
   static QueryExecutor _openConnection() {
     return driftDatabase(
       name: 'thunder',
-      native: const DriftNativeOptions(),
+      native: const DriftNativeOptions(setup: enableWriteAheadLog),
       web: DriftWebOptions(sqlite3Wasm: Uri.parse('sqlite3.wasm'), driftWorker: Uri.parse('drift_worker.js')),
     );
   }
@@ -146,6 +147,18 @@ class AppDatabase extends _$AppDatabase {
         }
       },
     );
+  }
+}
+
+/// Enables write-ahead logging (WAL) on the database.
+///
+/// This avoids F2FS atomic writes on Android, which can corrupt the database if the app is killed while saving.
+void enableWriteAheadLog(CommonDatabase db) {
+  try {
+    db.execute('PRAGMA journal_mode = WAL');
+  } on SqliteException catch (e) {
+    // The database is in use by another connection. This will be attempted again the next time it is opened.
+    if (e.resultCode != SqlError.SQLITE_BUSY) rethrow;
   }
 }
 
