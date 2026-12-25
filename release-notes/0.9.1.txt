@@ -1,0 +1,1 @@
+Hey everyone! This is a quick hotfix for an issue where Thunder's database could become corrupted on some Android devices. If you're already affected, you can now clear the database from the error screen, which will log you out of all your accounts.
