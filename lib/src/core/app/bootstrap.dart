@@ -24,7 +24,7 @@ Future<void> bootstrap() async {
 
   runApp(
     BlocProvider<AppStartupCubit>(
-      create: (context) => AppStartupCubit(taskRunner: runStartupTasks),
+      create: (context) => AppStartupCubit(taskRunner: runStartupTasks, databaseReset: deleteLocalDatabase),
       child: AppStartupGate(
         builder: (context) => BlocProvider<SessionBloc>(create: (context) => createSessionBloc()..add(const SessionInitialized()), child: const ThunderApp()),
         onReady: () => clearImageCache(),

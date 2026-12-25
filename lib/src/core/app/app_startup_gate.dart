@@ -32,6 +32,23 @@ class _AppStartupGateState extends State<AppStartupGate> {
     });
   }
 
+  void _confirmDatabaseReset(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+
+    showThunderDialog<void>(
+      context: context,
+      title: l10n.deleteLocalDatabase,
+      contentText: l10n.deleteLocalDatabaseDescription,
+      onSecondaryButtonPressed: (dialogContext) => Navigator.of(dialogContext).pop(),
+      secondaryButtonText: l10n.cancel,
+      onPrimaryButtonPressed: (dialogContext, _) {
+        Navigator.of(dialogContext).pop();
+        context.read<AppStartupCubit>().initialize(resetDatabase: true);
+      },
+      primaryButtonText: l10n.clearDatabase,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return BlocConsumer<AppStartupCubit, AppStartupState>(
@@ -56,7 +73,10 @@ class _AppStartupGateState extends State<AppStartupGate> {
                 builder: (context) => ThunderStateView(
                   title: AppLocalizations.of(context)!.somethingWentWrong,
                   message: state.error,
-                  actions: [ThunderStateAction(label: AppLocalizations.of(context)!.retry, onPressed: () => context.read<AppStartupCubit>().initialize(), primary: true)],
+                  actions: [
+                    ThunderStateAction(label: AppLocalizations.of(context)!.retry, onPressed: () => context.read<AppStartupCubit>().initialize(), primary: true),
+                    if (state.databaseDamaged) ThunderStateAction(label: AppLocalizations.of(context)!.clearDatabase, onPressed: () => _confirmDatabaseReset(context)),
+                  ],
                 ),
               ),
               AppStartupStatus.initial || AppStartupStatus.running => const Center(child: CircularProgressIndicator()),
