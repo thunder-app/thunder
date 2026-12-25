@@ -186,6 +186,8 @@ jobs:
           chmod 600 "$key_path"
           echo "APP_STORE_CONNECT_API_KEY_PATH=$key_path" >> "$GITHUB_ENV"
 
+      # Development signing creates a new certificate on every runner until the account reaches its limit.
+      # Archive without it, the export below signs the app for distribution.
       - name: Archive iOS app
         run: |
           rm -rf "$HOME/Library/Caches/org.swift.swiftpm/artifacts"
@@ -200,14 +202,17 @@ jobs:
             -packageCachePath "$RUNNER_TEMP/swiftpm/cache" \
             -onlyUsePackageVersionsFromResolvedFile \
             -skipPackageUpdates \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$APP_STORE_CONNECT_API_KEY_PATH" \
-            -authenticationKeyID "$APP_STORE_CONNECT_API_KEY_ID" \
-            -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID" \
-            DEVELOPMENT_TEAM=L7P596HY6P \
-            CODE_SIGN_STYLE=Automatic \
+            CODE_SIGNING_ALLOWED=NO \
             "FLUTTER_BUILD_NAME=$IOS_VERSION" \
             "FLUTTER_BUILD_NUMBER=$BUILD_NUMBER"
+
+      # The export reads the entitlements from the archived app's signature.
+      - name: Add entitlements to the archived app
+        run: |
+          app="$RUNNER_TEMP/Thunder.xcarchive/Products/Applications/Runner.app"
+          find "$app" -depth \( -name '*.framework' -o -name '*.dylib' -o -name '*.appex' \) -print0 |
+            xargs -0 -n 1 codesign --force --sign -
+          codesign --force --sign - --entitlements ios/Runner/Runner.entitlements "$app"
 
       - name: Export iOS IPA
         run: |
@@ -227,7 +232,7 @@ jobs:
           fi
           mv "$ipa_path" "$IPA_PATH"
 
-      - name: Verify iOS IPA versions
+      - name: Verify iOS IPA versions and signature
         run: |
           extracted=$(mktemp -d "$RUNNER_TEMP/thunder-ipa.XXXXXX")
           trap 'rm -rf "$extracted"' EXIT
@@ -241,6 +246,16 @@ jobs:
               exit 1
             fi
           done
+
+          codesign --verify --deep --strict "$app"
+          entitlements="$extracted/entitlements.plist"
+          codesign --display --entitlements - --xml "$app" > "$entitlements"
+          aps=$(/usr/libexec/PlistBuddy -c 'Print aps-environment' "$entitlements")
+          domain=$(/usr/libexec/PlistBuddy -c 'Print com.apple.developer.associated-domains:0' "$entitlements")
+          if [[ "$aps" != "production" || "$domain" != "applinks:thunderapp.dev" ]]; then
+            echo "::error::Unexpected iOS entitlements: aps-environment=$aps, associated-domains=$domain."
+            exit 1
+          fi
 
       - uses: actions/upload-artifact@v4
         with:
