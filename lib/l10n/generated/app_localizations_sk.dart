@@ -2951,7 +2951,7 @@ class AppLocalizationsSk extends AppLocalizations {
 
   @override
   String unbannedUserFromCommunity(Object username) {
-    return 'Odblokovaný používateľ z komunity';
+    return 'Odblokovaný používateľ $username z komunity';
   }
 
   @override
