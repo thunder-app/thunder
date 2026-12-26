@@ -3004,7 +3004,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String unbannedUserFromCommunity(Object username) {
-    return 'Usuario no expulsado de la comunidad';
+    return 'Se anuló la expulsión de $username de la comunidad';
   }
 
   @override

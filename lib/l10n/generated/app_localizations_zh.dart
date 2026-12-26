@@ -6300,3 +6300,3180 @@ class AppLocalizationsZhHans extends AppLocalizationsZh {
   @override
   String get youMustSelectAJsonFile => '您必须选择一个 .json 文件。';
 }
+
+/// The translations for Chinese, using the Han script (`zh_Hant`).
+class AppLocalizationsZhHant extends AppLocalizationsZh {
+  AppLocalizationsZhHant() : super('zh_Hant');
+
+  @override
+  String get about => '關於';
+
+  @override
+  String get accept => '接受';
+
+  @override
+  String get accessibility => '無障礙功能';
+
+  @override
+  String get accessibilityProfilesDescription => '無障礙設定檔可一次套用多項設定，以符合特定的無障礙需求。';
+
+  @override
+  String account(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '帳號',
+      one: '帳號',
+      zero: '帳號',
+    );
+    return '$_temp0 ';
+  }
+
+  @override
+  String accountBirthday(Object additionalInfo) {
+    return '帳號生日 $additionalInfo';
+  }
+
+  @override
+  String get accountSettingOverrideWarning => '您的帳號設定會覆蓋以下設定';
+
+  @override
+  String get accountSettings => '帳號設定';
+
+  @override
+  String accountSettingsExportedSuccessfully(Object savedFilePath) {
+    return 'Lemmy 帳號設定已成功匯出至 $savedFilePath！';
+  }
+
+  @override
+  String get accountSettingsImportedSuccessfully => 'Lemmy 帳號設定已成功匯入！';
+
+  @override
+  String accountSwitchParentCommentNotFound(Object instance) {
+    return '在「$instance」上找不到所選的留言';
+  }
+
+  @override
+  String accountSwitchPostNotFound(Object instance) {
+    return '在「$instance」上找不到所選的文章';
+  }
+
+  @override
+  String get actionColors => '操作色彩';
+
+  @override
+  String get actionColorsRedirect => '想自訂色彩嗎？';
+
+  @override
+  String get actions => '操作';
+
+  @override
+  String get active => '活躍';
+
+  @override
+  String get activity => '活動';
+
+  @override
+  String get add => '新增';
+
+  @override
+  String get addAccount => '新增帳號';
+
+  @override
+  String get addAccountToSeeProfile => '登入以檢視您的帳號。';
+
+  @override
+  String get addAnonymousInstance => '新增匿名站台';
+
+  @override
+  String get addAsCommunityModerator => '設為板主';
+
+  @override
+  String get addDiscussionLanguage => '新增語言';
+
+  @override
+  String get addKeywordFilter => '新增關鍵字';
+
+  @override
+  String get addOriginalPostBody => '是否加入原文內容？';
+
+  @override
+  String get addToFavorites => '加入最愛';
+
+  @override
+  String get addUserLabel => '新增使用者標籤';
+
+  @override
+  String get addedCommunityToSubscriptions => '已訂閱看板';
+
+  @override
+  String get addedInstanceMod => '已新增站台管理員';
+
+  @override
+  String get addedModToCommunity => '已新增板主';
+
+  @override
+  String addedUserAsCommunityModerator(Object username) {
+    return '已將 $username 設為板主';
+  }
+
+  @override
+  String get admin => '站長';
+
+  @override
+  String get advanced => '進階';
+
+  @override
+  String ago(Object time) {
+    return '$time前';
+  }
+
+  @override
+  String get all => '全部';
+
+  @override
+  String get allPosts => '全部文章';
+
+  @override
+  String get allowOpenSupportedLinks => '允許應用程式開啟支援的連結。';
+
+  @override
+  String get alreadyPostedTo => '已發表於';
+
+  @override
+  String get altText => '替代文字';
+
+  @override
+  String get alternateSources => '其他來源';
+
+  @override
+  String get always => '永遠';
+
+  @override
+  String andXMore(Object count) {
+    return '及其他 $count 項';
+  }
+
+  @override
+  String get animations => '動畫';
+
+  @override
+  String get anonymous => '匿名';
+
+  @override
+  String get anonymousInstances => '匿名站台';
+
+  @override
+  String get appLanguage => '應用程式語言';
+
+  @override
+  String get appearance => '外觀';
+
+  @override
+  String get applePushNotificationService => 'Apple 推播通知服務';
+
+  @override
+  String get applied => '已套用';
+
+  @override
+  String get apply => '套用';
+
+  @override
+  String areNotificationsAllowedBySystem(Object yesOrNo) {
+    return '系統是否允許通知：$yesOrNo';
+  }
+
+  @override
+  String averageComments(Object x) {
+    return '每月 $x 則留言';
+  }
+
+  @override
+  String averageContributions(Object x) {
+    return '每月 $x 次貢獻';
+  }
+
+  @override
+  String averagePosts(Object x) {
+    return '每月 $x 篇文章';
+  }
+
+  @override
+  String get back => '上一頁';
+
+  @override
+  String get backButton => '返回按鈕';
+
+  @override
+  String get backToTop => '回到頂端';
+
+  @override
+  String get backgroundCheckWarning => '請注意，背景檢查通知會消耗額外電量';
+
+  @override
+  String get ban => '停權';
+
+  @override
+  String get banFromCommunity => '在此看板停權';
+
+  @override
+  String get bannedUser => '已停權使用者';
+
+  @override
+  String get bannedUserFromCommunity => '已在看板停權使用者';
+
+  @override
+  String get base => '基本';
+
+  @override
+  String get block => '封鎖';
+
+  @override
+  String get blockCommunity => '封鎖看板';
+
+  @override
+  String get blockCommunityInstance => '封鎖看板所屬站台';
+
+  @override
+  String get blockInstance => '封鎖站台';
+
+  @override
+  String get blockManagement => '封鎖管理';
+
+  @override
+  String get blockSettingLabel => '使用者/看板/站台封鎖';
+
+  @override
+  String get blockUser => '封鎖使用者';
+
+  @override
+  String get blockUserInstance => '封鎖使用者所屬站台';
+
+  @override
+  String get blockedCommunities => '已封鎖的看板';
+
+  @override
+  String get blockedInstances => '已封鎖的站台';
+
+  @override
+  String get blockedUsers => '已封鎖的使用者';
+
+  @override
+  String get blue => '藍色';
+
+  @override
+  String get bold => '粗體';
+
+  @override
+  String get boldCommunityName => '看板名稱使用粗體';
+
+  @override
+  String get boldInstanceName => '站台名稱使用粗體';
+
+  @override
+  String get boldUserName => '使用者名稱使用粗體';
+
+  @override
+  String get bot => '機器人';
+
+  @override
+  String get browserMode => '連結開啟方式';
+
+  @override
+  String browsingAnonymously(Object instance) {
+    return '您目前正以匿名方式瀏覽 $instance。';
+  }
+
+  @override
+  String get cancel => '取消';
+
+  @override
+  String get cannotReportOwnComment => '您無法檢舉自己的留言。';
+
+  @override
+  String get cantBlockAdmin => '您無法封鎖站長。';
+
+  @override
+  String get cantBlockYourself => '您無法封鎖自己。';
+
+  @override
+  String get cardPostCardMetadataItems => '卡片風格中繼資料';
+
+  @override
+  String get cardView => '卡片風格';
+
+  @override
+  String get cardViewDescription => '啟用卡片風格以調整設定';
+
+  @override
+  String get cardViewSettings => '卡片風格設定';
+
+  @override
+  String get changeAccountSettingsFor => '變更以下帳號的設定：';
+
+  @override
+  String get changeNotificationSettings => '變更通知設定…';
+
+  @override
+  String get changePassword => '變更密碼';
+
+  @override
+  String get changePasswordWarning => '若要變更密碼，系統將把您重新導向至您的站台網頁。\n\n確定要繼續嗎？';
+
+  @override
+  String get changeSort => '變更排序';
+
+  @override
+  String clearCache(Object cacheSize) {
+    return '清除快取（$cacheSize）';
+  }
+
+  @override
+  String get clearCacheLabel => '清除快取';
+
+  @override
+  String get clearDatabase => '清除資料庫';
+
+  @override
+  String get clearPreferences => '清除偏好設定';
+
+  @override
+  String get clearSearch => '清除搜尋';
+
+  @override
+  String get clearedCache => '已成功清除快取。';
+
+  @override
+  String get clearedDatabase => '已清除本機資料庫。請重新啟動 Thunder 以使變更生效。';
+
+  @override
+  String get clearedUserPreferences => '已清除所有使用者偏好設定';
+
+  @override
+  String get close => '關閉';
+
+  @override
+  String get collapse => '收合';
+
+  @override
+  String get collapseCommentPreview => '收合留言預覽';
+
+  @override
+  String get collapseInformation => '收合資訊';
+
+  @override
+  String get collapseParentCommentBodyOnGesture => '收合時隱藏上層留言';
+
+  @override
+  String get collapsePost => '收合文章';
+
+  @override
+  String get collapsePostPreview => '收合文章預覽';
+
+  @override
+  String get collapseSpoiler => '收合防雷';
+
+  @override
+  String get color => '色彩';
+
+  @override
+  String get colorizeCommunityName => '看板名稱上色';
+
+  @override
+  String get colorizeInstanceName => '站台名稱上色';
+
+  @override
+  String get colorizeUserName => '使用者名稱上色';
+
+  @override
+  String get colors => '色彩';
+
+  @override
+  String get combineCommentScores => '合併留言分數';
+
+  @override
+  String get combineCommentScoresLabel => '合併留言分數';
+
+  @override
+  String get combineNavAndFab => '合併 FAB 與導覽按鈕';
+
+  @override
+  String get combineNavAndFabDescription => '浮動操作按鈕將顯示於導覽按鈕之間。';
+
+  @override
+  String get comfortable => '舒適';
+
+  @override
+  String get comment => '留言';
+
+  @override
+  String get commentActions => '留言操作';
+
+  @override
+  String get commentBehaviourSettings => '留言';
+
+  @override
+  String get commentFontScale => '留言內容字型大小';
+
+  @override
+  String get commentPreview => '依目前設定顯示留言預覽';
+
+  @override
+  String get commentReported => '此留言已標記為待審核。';
+
+  @override
+  String get commentSavedAsDraft => '留言已存為草稿';
+
+  @override
+  String get commentShowUserAvatar => '顯示使用者頭像';
+
+  @override
+  String get commentShowUserInstance => '顯示使用者所屬站台';
+
+  @override
+  String get commentSortType => '留言排序方式';
+
+  @override
+  String get commentSwipeActions => '留言滑動操作';
+
+  @override
+  String get commentSwipeGesturesHint => '想改用按鈕操作嗎？請到一般設定的「留言」區段啟用。';
+
+  @override
+  String get comments => '留言';
+
+  @override
+  String get communities => '看板';
+
+  @override
+  String get community => '看板';
+
+  @override
+  String get communityActions => '看板操作';
+
+  @override
+  String communityEntry(Object community) {
+    return '看板「$community」';
+  }
+
+  @override
+  String get communityFormat => '看板顯示格式';
+
+  @override
+  String get communityNameColor => '看板名稱色彩';
+
+  @override
+  String get communityNameThickness => '看板名稱粗細';
+
+  @override
+  String get communityStyle => '看板樣式';
+
+  @override
+  String get compact => '精簡';
+
+  @override
+  String get compactPostCardMetadataItems => '精簡風格中繼資料';
+
+  @override
+  String get compactView => '精簡風格';
+
+  @override
+  String get compactViewDescription => '啟用精簡風格以調整設定';
+
+  @override
+  String get compactViewSettings => '精簡風格設定';
+
+  @override
+  String get condensed => '緊湊';
+
+  @override
+  String get confirm => '確認';
+
+  @override
+  String get confirmLogOutBody => '確定要登出嗎？';
+
+  @override
+  String get confirmLogOutTitle => '登出？';
+
+  @override
+  String get confirmMarkAllAsReadBody => '確定要將所有回覆、提及與站內信標記為已讀嗎？';
+
+  @override
+  String get confirmMarkAllAsReadTitle => '全部標記為已讀？';
+
+  @override
+  String get confirmResetCommentPreferences => '這將重設所有留言偏好設定。確定要繼續嗎？';
+
+  @override
+  String get confirmResetPostPreferences => '這將重設所有文章偏好設定。確定要繼續嗎？';
+
+  @override
+  String get confirmUnsubscription => '確定要取消訂閱嗎？';
+
+  @override
+  String connectedToUnifiedPushDistributorApp(Object app) {
+    return '已連線至 $app';
+  }
+
+  @override
+  String get contentManagement => '內容管理';
+
+  @override
+  String get contentWarning => '內容警告';
+
+  @override
+  String get controversial => '爭議';
+
+  @override
+  String get copiedToClipboard => '已複製到剪貼簿';
+
+  @override
+  String get copy => '複製';
+
+  @override
+  String get copyComment => '複製留言';
+
+  @override
+  String get copySelected => '複製所選內容';
+
+  @override
+  String get copyText => '複製文字';
+
+  @override
+  String get couldNotDetermineCommentDelete => '錯誤：無法判斷要刪除的留言所屬的文章。';
+
+  @override
+  String get couldNotDeterminePostComment => '錯誤：無法判斷要留言的目標文章。';
+
+  @override
+  String get couldntCreateReport => '目前無法送出檢舉，請稍後再試';
+
+  @override
+  String get couldntFindPost => '無法載入請求的文章，它可能已被刪除或移除。';
+
+  @override
+  String countComments(Object count) {
+    return '$count 則留言';
+  }
+
+  @override
+  String countLocalSubscribers(Object count) {
+    return '$count 位本站訂閱者';
+  }
+
+  @override
+  String countPosts(Object count) {
+    return '$count 篇文章';
+  }
+
+  @override
+  String countSubscribers(Object count) {
+    return '$count 位訂閱者';
+  }
+
+  @override
+  String countUsers(Object count) {
+    return '$count 位使用者';
+  }
+
+  @override
+  String countUsersActiveDay(Object count) {
+    return '每日 $count 位使用者';
+  }
+
+  @override
+  String countUsersActiveHalfYear(Object count) {
+    return '每半年 $count 位使用者';
+  }
+
+  @override
+  String countUsersActiveMonth(Object count) {
+    return '每月 $count 位使用者';
+  }
+
+  @override
+  String countUsersActiveWeek(Object count) {
+    return '每週 $count 位使用者';
+  }
+
+  @override
+  String get createAccount => '建立帳號';
+
+  @override
+  String get createComment => '發表留言';
+
+  @override
+  String get createNewCrossPost => '建立新轉貼';
+
+  @override
+  String get createPost => '發表文章';
+
+  @override
+  String created(Object date) {
+    return '建立於 $date';
+  }
+
+  @override
+  String get createdToday => '今日建立';
+
+  @override
+  String get creator => '建立者';
+
+  @override
+  String crossPostedFrom(Object postUrl) {
+    return '轉貼自：$postUrl';
+  }
+
+  @override
+  String get crossPostedTo => '轉貼至';
+
+  @override
+  String get currentLongPress => '目前設為長按';
+
+  @override
+  String currentNotificationsMode(Object mode) {
+    return '目前通知模式：$mode';
+  }
+
+  @override
+  String get currentSinglePress => '目前設為短按';
+
+  @override
+  String get customizeSwipeActions => '自訂滑動操作（輕觸即可變更）';
+
+  @override
+  String get dangerZone => '危險區域';
+
+  @override
+  String get dark => '深色';
+
+  @override
+  String get databaseExportWarning =>
+      '資料庫可能包含與您 Lemmy 帳號相關的敏感資訊。匯出後請勿與他人分享。確定要繼續嗎？';
+
+  @override
+  String databaseExportedSuccessfully(Object savedFilePath) {
+    return '資料庫已成功匯出至「$savedFilePath」';
+  }
+
+  @override
+  String get databaseImportedSuccessfully => '資料庫已成功匯入！';
+
+  @override
+  String get databaseNotExportedSuccessfully => '資料庫未成功匯出，或操作已取消。';
+
+  @override
+  String get databaseNotImportedSuccessfully => '資料庫未成功匯入，或操作已取消。';
+
+  @override
+  String get dateFormat => '日期格式';
+
+  @override
+  String get debug => '除錯';
+
+  @override
+  String get debugDescription => '以下除錯設定僅應用於疑難排解。';
+
+  @override
+  String get debugNotificationsDescription => '使用以下選項來排解通知相關問題。';
+
+  @override
+  String get decline => '拒絕';
+
+  @override
+  String get defaultColor => '預設';
+
+  @override
+  String get defaultCommentSortType => '預設留言排序方式';
+
+  @override
+  String get defaultFeedSortType => '預設動態排序方式';
+
+  @override
+  String get defaultFeedType => '預設動態類型';
+
+  @override
+  String get delete => '刪除';
+
+  @override
+  String get deleteAccount => '刪除帳號';
+
+  @override
+  String get deleteAccountDescription =>
+      '若要永久刪除您的帳號，系統將把您重新導向至您的站台網頁。\n\n確定要繼續嗎？';
+
+  @override
+  String get deleteComment => '刪除留言';
+
+  @override
+  String get deleteDraftConfirmation => '確定要刪除這份草稿嗎？';
+
+  @override
+  String get deleteImageConfirmMessage => '確定要刪除這張圖片嗎？';
+
+  @override
+  String get deleteImageConfirmTitle => '刪除？';
+
+  @override
+  String get deleteLocalDatabase => '刪除本機資料庫';
+
+  @override
+  String get deleteLocalDatabaseDescription =>
+      '此操作會移除本機資料庫，並將您的所有帳號登出。\n\n確定要繼續嗎？';
+
+  @override
+  String get deleteLocalPreferences => '刪除本機偏好設定';
+
+  @override
+  String get deleteLocalPreferencesDescription =>
+      '這將清除您在 Thunder 中的所有偏好設定與組態。\n\n確定要繼續嗎？';
+
+  @override
+  String get deletePost => '刪除文章';
+
+  @override
+  String get deleteUserLabelConfirmation => '確定要刪除此標籤嗎？';
+
+  @override
+  String get deleted => '已刪除';
+
+  @override
+  String get deletedByCreator => '已被作者刪除';
+
+  @override
+  String get deletedByModerator => '已被板主刪除';
+
+  @override
+  String get deletedComment => '已刪除的留言';
+
+  @override
+  String get deletedPost => '已刪除的文章';
+
+  @override
+  String get deselectUndeterminedWarning => '如果取消勾選「未確定」，您將看不到大多數的內容。';
+
+  @override
+  String detailedReason(Object reason) {
+    return '原因：$reason';
+  }
+
+  @override
+  String get dimReadPosts => '淡化已讀文章';
+
+  @override
+  String get directMessage => '站內信';
+
+  @override
+  String get disable => '停用';
+
+  @override
+  String get disablePushNotifications => '停用推播通知';
+
+  @override
+  String get disabled => '已停用';
+
+  @override
+  String get discussionLanguages => '討論語言';
+
+  @override
+  String get discussionLanguagesTooltip => '內容會依所選語言進行篩選。';
+
+  @override
+  String get dismissRead => '略過已讀';
+
+  @override
+  String get displayName => '顯示名稱';
+
+  @override
+  String get displayUserScore => '顯示使用者分數（Karma）。';
+
+  @override
+  String get dividerAppearance => '分隔線外觀';
+
+  @override
+  String get doNotShowAgain => '不再顯示';
+
+  @override
+  String get doNotSupportMultipleUnifiedPushApps => '偵測到多個相容的應用程式；請僅保留一個';
+
+  @override
+  String get downloadingMedia => '正在下載要分享的媒體…';
+
+  @override
+  String get downvote => '倒讚';
+
+  @override
+  String get downvoteColor => '倒讚色彩';
+
+  @override
+  String get downvoted => '已倒讚';
+
+  @override
+  String get downvotesDisabled => '此站台已停用倒讚功能。';
+
+  @override
+  String get drafts => '草稿';
+
+  @override
+  String get edit => '編輯';
+
+  @override
+  String get editComment => '編輯留言';
+
+  @override
+  String get editPost => '編輯文章';
+
+  @override
+  String get email => '電子郵件';
+
+  @override
+  String get empty => '空白';
+
+  @override
+  String get emptyInbox => '清空信箱';
+
+  @override
+  String get emptyUri => '連結為空。請提供有效的動態連結以繼續。';
+
+  @override
+  String get enableCommentNavigation => '啟用留言導覽';
+
+  @override
+  String get enableExperimentalFeatures => '啟用實驗性功能';
+
+  @override
+  String get enableFeedFab => '在動態中啟用浮動按鈕';
+
+  @override
+  String get enableFloatingButtonOnFeeds => '在動態中啟用浮動按鈕';
+
+  @override
+  String get enableFloatingButtonOnPosts => '在文章中啟用浮動按鈕';
+
+  @override
+  String get enableInboxNotifications => '啟用信箱通知';
+
+  @override
+  String get enablePostFab => '在文章中啟用浮動按鈕';
+
+  @override
+  String get endOfComments => '已到留言結尾';
+
+  @override
+  String get endSearch => '結束搜尋';
+
+  @override
+  String errorDeletingImage(Object error) {
+    return '刪除圖片時發生錯誤：$error';
+  }
+
+  @override
+  String errorDownloadingMedia(Object errorMessage) {
+    return '無法下載要分享的媒體檔案：$errorMessage';
+  }
+
+  @override
+  String get errorImportingAccountSettings => '匯入設定時發生錯誤。檔案格式可能不正確。';
+
+  @override
+  String get errorInitializingClient => '初始化用戶端時發生錯誤';
+
+  @override
+  String get errorLoadingAccountSettings => '載入設定檔時發生錯誤，或操作已取消。';
+
+  @override
+  String get errorMarkingReplyRead => '將回覆標記為已讀時發生錯誤。';
+
+  @override
+  String get errorMarkingReplyUnread => '將回覆標記為未讀時發生錯誤。';
+
+  @override
+  String get errorNoActiveInstance => '找不到作用中的站台';
+
+  @override
+  String get errorParsingJson => '解析所選檔案時發生錯誤。它可能不是有效的 JSON。';
+
+  @override
+  String get errorSavingAccountSettings => '儲存設定檔時發生錯誤，或操作已取消。';
+
+  @override
+  String get exceptionProcessingUri => '處理連結時發生錯誤。它可能在您的站台上無法使用。';
+
+  @override
+  String get excessiveApiCallsWarning => '由於關鍵字篩選，您的動態可能需要較長時間載入。';
+
+  @override
+  String get expand => '展開';
+
+  @override
+  String get expandCommentPreview => '展開留言預覽';
+
+  @override
+  String get expandInformation => '展開資訊';
+
+  @override
+  String get expandOptions => '展開選項';
+
+  @override
+  String get expandPost => '展開文章';
+
+  @override
+  String get expandPostPreview => '展開文章預覽';
+
+  @override
+  String get expandSpoiler => '展開防雷';
+
+  @override
+  String get expanded => '已展開';
+
+  @override
+  String get experimentalFeatures => '實驗性功能';
+
+  @override
+  String get experimentalFeaturesDescription =>
+      '這些功能仍在開發中，可能不穩定，請自行評估風險。必須重新啟動 Thunder 才會生效。';
+
+  @override
+  String get exploreInstance => '探索站台';
+
+  @override
+  String get exportDatabase => '匯出資料庫';
+
+  @override
+  String get exportDatabaseSubtitle => '資料庫包含帳號、最愛、匿名訂閱及使用者標籤的資訊。';
+
+  @override
+  String get exportLemmyAccountSettingsDescription => '匯出 Lemmy 帳號設定';
+
+  @override
+  String get exportSettingsSubtitle => '設定包含您在 Thunder 中調整的所有偏好設定。';
+
+  @override
+  String get extraLarge => '特大';
+
+  @override
+  String failedToBlock(Object errorMessage) {
+    return '封鎖失敗：$errorMessage';
+  }
+
+  @override
+  String failedToCommunicateWithThunderNotificationServer(
+    Object serverAddress,
+  ) {
+    return '無法連線至位於 $serverAddress 的 Thunder 通知伺服器。';
+  }
+
+  @override
+  String get failedToCreateDefaultProfile => '無法建立預設設定檔';
+
+  @override
+  String failedToLoadBlocks(Object errorMessage) {
+    return '無法載入封鎖清單：$errorMessage';
+  }
+
+  @override
+  String get failedToLoadVideo => '無法載入影片。要改在瀏覽器中開啟連結嗎？';
+
+  @override
+  String get failedToPerformAction => '操作執行失敗';
+
+  @override
+  String failedToUnblock(Object errorMessage) {
+    return '無法解除封鎖：$errorMessage';
+  }
+
+  @override
+  String get failedToUpdateNotificationSettings => '更新通知設定失敗';
+
+  @override
+  String get favorite => '最愛';
+
+  @override
+  String get favorites => '最愛';
+
+  @override
+  String get featuredPost => '精選文章';
+
+  @override
+  String get feed => '動態';
+
+  @override
+  String get feedBehaviourSettings => '動態';
+
+  @override
+  String get feedSettings => '動態設定';
+
+  @override
+  String get feedTypeAndSorts => '預設動態類型與排序';
+
+  @override
+  String get fetchAccountError => '無法判斷帳號';
+
+  @override
+  String filteringBy(Object entity) {
+    return '依 $entity 篩選';
+  }
+
+  @override
+  String get filters => '篩選器';
+
+  @override
+  String get floatingActionButton => '浮動操作按鈕';
+
+  @override
+  String get floatingActionButtonInformation =>
+      'Thunder 提供完全可自訂的 FAB 體驗，並支援以下手勢：\n- 向上滑動以顯示更多 FAB 操作\n- 向下/向上滑動以隱藏或顯示 FAB\n\n若要自訂 FAB 的主要與次要操作，請長按下方任一操作。';
+
+  @override
+  String get floatingActionButtonLongPressDescription => '代表 FAB 的長按操作。';
+
+  @override
+  String get floatingActionButtonSinglePressDescription => '代表 FAB 的短按操作。';
+
+  @override
+  String get fonts => '字型';
+
+  @override
+  String get forward => '下一頁';
+
+  @override
+  String get foundUnifiedPushDistribtorApp => '找到相容的應用程式；請重新啟動 Thunder 以連線';
+
+  @override
+  String get fullScreenNavigationSwipeDescription => '停用由左向右滑動手勢時，在任意位置滑動即可返回';
+
+  @override
+  String get fullscreen => '全螢幕';
+
+  @override
+  String get fullscreenSwipeGestures => '全螢幕滑動手勢';
+
+  @override
+  String get general => '一般';
+
+  @override
+  String get generalSettings => '一般設定';
+
+  @override
+  String get gestures => '手勢';
+
+  @override
+  String get gettingStarted => '開始使用';
+
+  @override
+  String get green => '綠色';
+
+  @override
+  String get guestModeFeedSettings => '訪客模式動態設定';
+
+  @override
+  String get guestModeFeedSettingsLabel =>
+      '以下設定僅適用於訪客帳號。若要調整您個人帳號的動態設定，請前往帳號設定。';
+
+  @override
+  String get havingIssuesWithNotifications => '通知遇到問題嗎？';
+
+  @override
+  String get hidCommunity => '已隱藏看板';
+
+  @override
+  String get hidden => '已隱藏';
+
+  @override
+  String get hide => '隱藏';
+
+  @override
+  String get hideBottomBarOnScroll => '捲動時隱藏底部列';
+
+  @override
+  String get hideColor => '隱藏色彩';
+
+  @override
+  String get hideNsfwPostsFromFeed => '在動態中隱藏 NSFW 文章';
+
+  @override
+  String get hideNsfwPreviews => '模糊 NSFW 預覽';
+
+  @override
+  String get hidePassword => '隱藏密碼';
+
+  @override
+  String get hideThumbnails => '隱藏縮圖';
+
+  @override
+  String get hideTopBarOnScroll => '捲動時隱藏頂部列';
+
+  @override
+  String get hostInstance => '託管站台';
+
+  @override
+  String get hot => '熱門';
+
+  @override
+  String get image => '圖片';
+
+  @override
+  String get imageDimensionTimeout => '圖片尺寸偵測逾時';
+
+  @override
+  String get imagePeekDuration => '圖片長按預覽延遲';
+
+  @override
+  String get imagePeekDurationDescription => '長按多久後觸發圖片預覽';
+
+  @override
+  String get importDatabase => '匯入資料庫';
+
+  @override
+  String get importExportDatabase => '匯入/匯出 Thunder 資料庫';
+
+  @override
+  String get importExportLemmyAccountSettings => '匯入/匯出 Lemmy 帳號設定';
+
+  @override
+  String get importExportLemmyAccountSettingsSubtitle => '包含訂閱的看板、封鎖清單與帳號偏好設定';
+
+  @override
+  String get importExportSettings => '匯入/匯出設定';
+
+  @override
+  String get importExportThunderSettings => '匯入/匯出 Thunder 設定';
+
+  @override
+  String get importLemmyAccountSettingsDescription => '匯入 Lemmy 帳號設定';
+
+  @override
+  String get importSettings => '匯入設定';
+
+  @override
+  String inReplyTo(Object post, Object community) {
+    return '回覆 $community 中的 $post';
+  }
+
+  @override
+  String get in_ => '於';
+
+  @override
+  String get inbox => '信箱';
+
+  @override
+  String get includeCommunity => '包含看板';
+
+  @override
+  String get includeExternalLink => '包含外部連結';
+
+  @override
+  String get includeImage => '包含圖片';
+
+  @override
+  String get includePostLink => '包含文章連結';
+
+  @override
+  String get includeText => '包含文字';
+
+  @override
+  String get includeTitle => '包含標題';
+
+  @override
+  String get information => '資訊';
+
+  @override
+  String instance(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '站台',
+      one: '站台',
+      zero: '站台',
+    );
+    return '$_temp0 ';
+  }
+
+  @override
+  String get instanceActions => '站台操作';
+
+  @override
+  String instanceEntry(Object username) {
+    return '站台「$username」';
+  }
+
+  @override
+  String instanceHasAlreadyBenAdded(Object instance) {
+    return '$instance 已經加入過了。';
+  }
+
+  @override
+  String get instanceNameColor => '站台名稱色彩';
+
+  @override
+  String get instanceNameThickness => '站台名稱粗細';
+
+  @override
+  String get instanceOffline => '站台目前離線';
+
+  @override
+  String get instanceOnline => '站台目前上線';
+
+  @override
+  String get instanceStatusUnknown => '站台狀態不明';
+
+  @override
+  String get instances => '站台';
+
+  @override
+  String get internetOrInstanceIssues => '您可能未連線至網際網路，或您的站台目前無法使用。';
+
+  @override
+  String get invalidUrl => '網址格式無效';
+
+  @override
+  String joined(Object x) {
+    return '於 $x 加入';
+  }
+
+  @override
+  String get keywordFilterDescription => '篩選標題、內文或網址中包含任一關鍵字的文章';
+
+  @override
+  String get keywordFilters => '關鍵字篩選器';
+
+  @override
+  String get label => '標籤';
+
+  @override
+  String get language => '語言';
+
+  @override
+  String get languageFilters => '在找語言篩選器嗎？';
+
+  @override
+  String get languageNotAllowed => '您要發文的看板不允許使用您所選的語言。請換一種語言試試。';
+
+  @override
+  String get large => '大';
+
+  @override
+  String get leftLongSwipe => '向左長滑';
+
+  @override
+  String get leftShortSwipe => '向左短滑';
+
+  @override
+  String get light => '淺色';
+
+  @override
+  String link(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '連結',
+      one: '連結',
+      zero: '連結',
+    );
+    return '$_temp0 ';
+  }
+
+  @override
+  String get linkActions => '連結操作';
+
+  @override
+  String get linkHandlingCustomTabs => '在應用程式內嵌系統瀏覽器中開啟';
+
+  @override
+  String get linkHandlingCustomTabsShort => '應用程式內嵌';
+
+  @override
+  String get linkHandlingExternal => '以外部系統瀏覽器開啟';
+
+  @override
+  String get linkHandlingExternalShort => '外部瀏覽器';
+
+  @override
+  String get linkHandlingInApp => '使用 Thunder 內建瀏覽器';
+
+  @override
+  String get linkHandlingInAppShort => '應用程式內';
+
+  @override
+  String get linkPostsUseCompactView => '連結文章使用精簡風格';
+
+  @override
+  String get linksBehaviourSettings => '連結';
+
+  @override
+  String loadMorePlural(Object count) {
+    return '載入另外 $count 則回覆…';
+  }
+
+  @override
+  String loadMoreSingular(Object count) {
+    return '載入另外 $count 則回覆…';
+  }
+
+  @override
+  String get loading => '載入中…';
+
+  @override
+  String get local => '本站';
+
+  @override
+  String get localNotifications => '本機通知';
+
+  @override
+  String get localOnly => '僅本站';
+
+  @override
+  String get localPosts => '本站文章';
+
+  @override
+  String get lockPost => '鎖定文章';
+
+  @override
+  String get locked => '已鎖定';
+
+  @override
+  String get lockedPost => '已鎖定的文章';
+
+  @override
+  String get logOut => '登出';
+
+  @override
+  String get login => '登入';
+
+  @override
+  String get loginAttemptCanceled => '登入已取消。';
+
+  @override
+  String loginFailed(Object errorMessage) {
+    return '無法登入，請再試一次。（錯誤：$errorMessage）';
+  }
+
+  @override
+  String get loginSucceeded => '已登入。';
+
+  @override
+  String get loginToPerformAction => '您必須先登入才能執行此操作。';
+
+  @override
+  String get loginToSeeInbox => '登入以查看您的信箱';
+
+  @override
+  String get lookingForAccountSpecificFeedSettings => '想找個別帳號的動態設定嗎？';
+
+  @override
+  String get malformedUri => '您提供的連結格式不受支援。請確認這是有效的連結。';
+
+  @override
+  String get manageAccounts => '管理帳號';
+
+  @override
+  String get manageMedia => '管理媒體';
+
+  @override
+  String get markAllAsRead => '全部標記為已讀';
+
+  @override
+  String get markAsRead => '標記為已讀';
+
+  @override
+  String get markPostAsReadOnMediaView => '檢視媒體後標記為已讀';
+
+  @override
+  String get markPostAsReadOnScroll => '捲動時標記為已讀';
+
+  @override
+  String get markReadColor => '標記已讀/未讀色彩';
+
+  @override
+  String get matrixUser => 'Matrix 使用者';
+
+  @override
+  String get me => '我';
+
+  @override
+  String get media => '媒體';
+
+  @override
+  String get medium => '中';
+
+  @override
+  String mention(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '提及',
+      one: '提及',
+      zero: '提及',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get menu => '選單';
+
+  @override
+  String message(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '站內信',
+      one: '站內信',
+      zero: '站內信',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get metadataFontScale => '中繼資料字型大小';
+
+  @override
+  String get missingErrorMessage => '沒有可用的錯誤訊息';
+
+  @override
+  String get modAdd => '新增/移除站台管理員';
+
+  @override
+  String get modAddCommunity => '新增/移除板主';
+
+  @override
+  String get modBan => '停權/解除停權站台使用者';
+
+  @override
+  String get modBanFromCommunity => '在看板停權/解除停權使用者';
+
+  @override
+  String get modFeaturePost => '設為精選/取消精選文章';
+
+  @override
+  String get modLockPost => '鎖定/解鎖文章';
+
+  @override
+  String get modRemoveComment => '移除/還原留言';
+
+  @override
+  String get modRemoveCommunity => '移除/還原看板';
+
+  @override
+  String get modRemovePost => '移除/還原文章';
+
+  @override
+  String get modTransferCommunity => '轉移看板';
+
+  @override
+  String get moderatedCommunities => '管理的看板';
+
+  @override
+  String get moderates => '擔任板主';
+
+  @override
+  String moderator(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '板主',
+      one: '板主',
+      zero: '板主',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get moderatorActions => '板主操作';
+
+  @override
+  String get modlog => '管理紀錄';
+
+  @override
+  String get mostComments => '最多留言';
+
+  @override
+  String get mustBeLoggedIn => '您需要先登入';
+
+  @override
+  String get mustBeLoggedInComment => '您需要先登入才能留言';
+
+  @override
+  String get mustBeLoggedInPost => '您需要先登入才能發文';
+
+  @override
+  String get names => '名稱';
+
+  @override
+  String get navbarDoubleTapGestures => '導覽列雙擊手勢';
+
+  @override
+  String get navbarSwipeGestures => '導覽列滑動手勢';
+
+  @override
+  String get navigateDown => '下一則留言';
+
+  @override
+  String get navigateUp => '上一則留言';
+
+  @override
+  String get navigation => '導覽';
+
+  @override
+  String get nestedCommentIndicatorColor => '巢狀留言指示線色彩';
+
+  @override
+  String get nestedCommentIndicatorStyle => '巢狀留言指示線樣式';
+
+  @override
+  String get networkErrorMessage => '無法連線至伺服器，請檢查您的網路連線後再試一次。';
+
+  @override
+  String get never => '從不';
+
+  @override
+  String get newComments => '最新留言';
+
+  @override
+  String get newPost => '新文章';
+
+  @override
+  String get new_ => '最新';
+
+  @override
+  String get no => '否';
+
+  @override
+  String get noAccountsAdded => '尚未新增任何帳號';
+
+  @override
+  String get noAnonymousInstances => '尚未新增任何匿名站台';
+
+  @override
+  String get noCommentsFound => '找不到留言';
+
+  @override
+  String get noCommunitiesFound => '找不到看板';
+
+  @override
+  String get noCommunityBlocks => '沒有已封鎖的看板';
+
+  @override
+  String get noCommunitySelected => '尚未選擇看板';
+
+  @override
+  String get noCompatibleAppFound => '找不到相容的應用程式';
+
+  @override
+  String get noDiscussionLanguages => '沒有依語言隱藏任何內容。';
+
+  @override
+  String get noDisplayNameSet => '尚未設定顯示名稱';
+
+  @override
+  String get noDrafts => '您目前沒有任何草稿';
+
+  @override
+  String get noEmailSet => '尚未設定電子郵件';
+
+  @override
+  String get noFavoritedCommunities => '沒有已加入最愛的看板';
+
+  @override
+  String get noImages => '看來您尚未上傳任何圖片。';
+
+  @override
+  String get noInstanceBlocks => '沒有已封鎖的站台。';
+
+  @override
+  String get noItems => '沒有項目';
+
+  @override
+  String get noKeywordFilters => '尚未新增任何關鍵字篩選器';
+
+  @override
+  String get noLanguage => '無語言';
+
+  @override
+  String get noMatrixUserSet => '尚未設定 Matrix 使用者';
+
+  @override
+  String get noMentions => '沒有提及';
+
+  @override
+  String get noMessages => '沒有站內信';
+
+  @override
+  String get noPostsFound => '找不到文章。';
+
+  @override
+  String get noProfileBioSet => '尚未設定個人簡介';
+
+  @override
+  String get noReferencesToImage => '找不到包含這張圖片的文章或留言，但它仍可能被用於網際網路上的其他地方。';
+
+  @override
+  String get noReplies => '沒有回覆';
+
+  @override
+  String get noResultsFound => '找不到結果。';
+
+  @override
+  String get noSubscriptions => '沒有訂閱';
+
+  @override
+  String get noUserBlocks => '沒有已封鎖的使用者。';
+
+  @override
+  String get noUserLabels => '您尚未建立任何使用者標籤';
+
+  @override
+  String get noUsersFound => '找不到使用者。';
+
+  @override
+  String get noVisibleComments => '因為此看板已被封鎖，留言可能無法顯示。';
+
+  @override
+  String get none => '無';
+
+  @override
+  String get normal => '正常';
+
+  @override
+  String get notAvailable => '不適用';
+
+  @override
+  String notValidLemmyInstance(Object instance) {
+    return '$instance 似乎不是有效的站台';
+  }
+
+  @override
+  String get notValidUrl => '不是有效的網址';
+
+  @override
+  String get nothingToShare => '沒有可分享的內容';
+
+  @override
+  String notifications(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '通知',
+      one: '通知',
+      zero: '通知',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get notificationsBehaviourSettings => '通知';
+
+  @override
+  String get notificationsNotAllowed => '系統設定未允許 Thunder 發送通知';
+
+  @override
+  String get notificationsWarningDialog =>
+      '通知屬於**實驗性功能**，在部分裝置上可能無法正常運作。\n\n - 系統約每 15 分鐘檢查一次，會消耗額外電量。\n\n - 關閉電池最佳化可提高成功收到通知的機率。\n\n 詳情請參閱以下頁面。';
+
+  @override
+  String get nsfw => 'NSFW';
+
+  @override
+  String get nsfwWarning => 'NSFW - 輕觸以顯示';
+
+  @override
+  String get off => '關閉';
+
+  @override
+  String get offline => '離線';
+
+  @override
+  String get ok => '確定';
+
+  @override
+  String get old => '最舊';
+
+  @override
+  String get on => '開啟';
+
+  @override
+  String get onWifi => '僅限 Wi-Fi';
+
+  @override
+  String get onlyModsCanPostInCommunity => '僅限板主能在此看板發文';
+
+  @override
+  String get open => '開啟';
+
+  @override
+  String get openAccountSwitcher => '開啟帳號切換器';
+
+  @override
+  String get openByDefault => '設為預設開啟';
+
+  @override
+  String get openInBrowser => '在瀏覽器中開啟';
+
+  @override
+  String get openInstance => '開啟站台';
+
+  @override
+  String get openLinksInExternalBrowser => '在外部瀏覽器中開啟連結';
+
+  @override
+  String get openLinksInReaderMode => '以閱讀模式開啟連結';
+
+  @override
+  String get openSettings => '開啟設定';
+
+  @override
+  String get orange => '橘色';
+
+  @override
+  String get originalPoster => '原 PO';
+
+  @override
+  String get overview => '總覽';
+
+  @override
+  String get password => '密碼';
+
+  @override
+  String get pending => '待處理';
+
+  @override
+  String performedBy(Object user) {
+    return '執行者：$user';
+  }
+
+  @override
+  String get permissionDenied => 'Thunder 尚未取得顯示通知的權限，請至系統設定中啟用。';
+
+  @override
+  String get permissionDeniedMessage => 'Thunder 需要儲存權限才能下載此圖片，但權限已被拒絕。';
+
+  @override
+  String get piefedSupportBeta => 'PieFed 支援目前仍處於 Beta 測試階段。\n尚未支援所有功能。';
+
+  @override
+  String get pinPostToCommunity => '在看板中置頂文章';
+
+  @override
+  String get pinToCommunity => '在看板中置頂';
+
+  @override
+  String get pinned => '已置頂';
+
+  @override
+  String get pinnedPostToCommunity => '已將文章置頂於看板';
+
+  @override
+  String get pinnedPostsUseCompactView => '置頂文章使用精簡風格';
+
+  @override
+  String get placeholderText =>
+      '這是一段用於預覽介面與字型顯示效果的範例文字，包含繁體中文、English words、數字 1234567890 以及常見標點符號「，。！？」。您可以透過調整字型大小、粗細與間距，即時確認文章標題、內文與留言在 Thunder 中的實際閱讀體驗。Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.';
+
+  @override
+  String get post => '文章';
+
+  @override
+  String get postActions => '文章操作';
+
+  @override
+  String get postBehaviourSettings => '文章';
+
+  @override
+  String get postBody => '文章內文';
+
+  @override
+  String get postBodySettings => '文章內文設定';
+
+  @override
+  String get postBodySettingsDescription => '這些設定會影響文章內文的顯示方式';
+
+  @override
+  String get postBodyShowCommunityInstance => '顯示看板所屬站台';
+
+  @override
+  String get postBodyShowUserInstance => '顯示使用者所屬站台';
+
+  @override
+  String get postBodyViewType => '文章內文檢視類型';
+
+  @override
+  String get postContentFontScale => '文章內文字型大小';
+
+  @override
+  String get postCreatedSuccessfully => '文章發表成功！';
+
+  @override
+  String get postFlairs => '分類標籤';
+
+  @override
+  String get postFlairsUnavailable => '此看板沒有可用的分類標籤';
+
+  @override
+  String get postLocked => '文章已鎖定，無法回覆。';
+
+  @override
+  String get postMetadataInstructions => '您可以透過拖放來調整要顯示的中繼資料項目與順序';
+
+  @override
+  String get postNSFW => '標記為 NSFW';
+
+  @override
+  String get postPreview => '依目前設定顯示文章預覽';
+
+  @override
+  String get postSavedAsDraft => '文章已存為草稿';
+
+  @override
+  String get postShowUserInstance => '顯示使用者所屬站台';
+
+  @override
+  String get postSwipeActions => '文章滑動操作';
+
+  @override
+  String get postSwipeGesturesHint => '想改用按鈕操作嗎？請到一般設定調整文章卡片上顯示的按鈕。';
+
+  @override
+  String get postTags => '標籤';
+
+  @override
+  String get postTagsHelperText => '請以逗號分隔多個標籤';
+
+  @override
+  String get postTitle => '標題';
+
+  @override
+  String get postTitleBold => '文章標題使用粗體';
+
+  @override
+  String get postTitleFontScale => '文章標題字型大小';
+
+  @override
+  String get postTitleFontWeight => '文章標題粗細';
+
+  @override
+  String get postTitleFontWeightBold => '粗體';
+
+  @override
+  String get postTitleFontWeightExtraBold => '特粗體';
+
+  @override
+  String get postTitleFontWeightNormal => '標準';
+
+  @override
+  String get postTogglePreview => '切換預覽';
+
+  @override
+  String get postURL => '網址';
+
+  @override
+  String get postUploadImageError => '無法上傳圖片';
+
+  @override
+  String get postViewType => '文章檢視類型';
+
+  @override
+  String get posts => '文章';
+
+  @override
+  String get preview => '預覽';
+
+  @override
+  String profileAppliedSuccessfully(Object profile) {
+    return '已成功套用 $profile！';
+  }
+
+  @override
+  String get profileBio => '個人簡介';
+
+  @override
+  String get profileOperationInProgress => '設定檔作業進行中';
+
+  @override
+  String get profiles => '設定檔';
+
+  @override
+  String get public => '公開';
+
+  @override
+  String get pureBlack => '純黑';
+
+  @override
+  String get purgedComment => '已徹底刪除的留言';
+
+  @override
+  String get purgedCommunity => '已徹底刪除的看板';
+
+  @override
+  String get purgedPerson => '已徹底刪除的使用者';
+
+  @override
+  String get purgedPost => '已徹底刪除的文章';
+
+  @override
+  String get purple => '紫色';
+
+  @override
+  String get pushNotification => '推播通知';
+
+  @override
+  String get pushNotificationDescription =>
+      '啟用後，Thunder 會將您的 JWT 權杖傳送至伺服器以輪詢新通知。\n\n **注意：** 此設定須於下次啟動應用程式時才會生效。';
+
+  @override
+  String get pushNotificationServer => '推播通知伺服器';
+
+  @override
+  String get pushNotificationServerDescription =>
+      '設定推播通知伺服器。該伺服器必須已正確設定，才能將推播通知傳送至您的裝置。\n\n **請只輸入您信任且願意交付憑證的伺服器。**';
+
+  @override
+  String get rateLimitErrorMessage => '此請求已達速率限制，請稍候再試。';
+
+  @override
+  String get reachedTheBottom => '已無更多內容可載入';
+
+  @override
+  String get read => '已讀';
+
+  @override
+  String get readAll => '全部已讀';
+
+  @override
+  String get readerMode => '閱讀模式';
+
+  @override
+  String get reason => '原因';
+
+  @override
+  String get red => '紅色';
+
+  @override
+  String get reduceAnimations => '減少動畫';
+
+  @override
+  String get reducesAnimations => '減少 Thunder 中的動畫效果';
+
+  @override
+  String get refresh => '重新整理';
+
+  @override
+  String get refreshContent => '重新整理內容';
+
+  @override
+  String get removalReason => '移除原因';
+
+  @override
+  String get remove => '移除';
+
+  @override
+  String get removeAccount => '移除帳號';
+
+  @override
+  String get removeAsCommunityModerator => '移除板主權限';
+
+  @override
+  String get removeComment => '移除留言';
+
+  @override
+  String get removeFromFavorites => '從最愛中移除';
+
+  @override
+  String get removeInstance => '移除站台';
+
+  @override
+  String removeKeyword(Object keyword) {
+    return '移除「$keyword」？';
+  }
+
+  @override
+  String get removeKeywordFilter => '移除關鍵字';
+
+  @override
+  String get removePost => '移除文章';
+
+  @override
+  String get removeUserData => '移除使用者資料';
+
+  @override
+  String get removed => '已移除';
+
+  @override
+  String get removedComment => '已移除的留言';
+
+  @override
+  String get removedCommunity => '已移除的看板';
+
+  @override
+  String get removedCommunityFromSubscriptions => '已取消訂閱看板';
+
+  @override
+  String get removedInstanceMod => '已移除站台管理員';
+
+  @override
+  String get removedModFromCommunity => '已移除板主';
+
+  @override
+  String get removedPost => '已移除的文章';
+
+  @override
+  String removedUserAsCommunityModerator(Object username) {
+    return '已移除 $username 的板主身分';
+  }
+
+  @override
+  String get reorder => '重新排序';
+
+  @override
+  String reply(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '回覆',
+      one: '回覆',
+      zero: '回覆',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get replyColor => '回覆色彩';
+
+  @override
+  String get replyNotSupported => '目前不支援從此檢視畫面回覆';
+
+  @override
+  String get replyToComment => '回覆留言';
+
+  @override
+  String get replyToPost => '回覆文章';
+
+  @override
+  String replyingTo(Object author) {
+    return '回覆 $author';
+  }
+
+  @override
+  String report(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '檢舉',
+      one: '檢舉',
+      zero: '檢舉',
+    );
+    return '$_temp0 ';
+  }
+
+  @override
+  String get reportComment => '檢舉留言';
+
+  @override
+  String get reportPost => '檢舉文章';
+
+  @override
+  String get reportedComment => '已檢舉的留言';
+
+  @override
+  String get reportedPost => '已檢舉的文章';
+
+  @override
+  String get reporter => '檢舉人：';
+
+  @override
+  String get requiredField => '*必填';
+
+  @override
+  String get reset => '重設';
+
+  @override
+  String get resetCommentPreferences => '重設留言偏好設定';
+
+  @override
+  String get resetPostPreferences => '重設文章偏好設定';
+
+  @override
+  String get resetPreferences => '重設偏好設定';
+
+  @override
+  String get resetPreferencesAndData => '重設偏好設定與資料';
+
+  @override
+  String get restore => '還原';
+
+  @override
+  String get restoreComment => '還原留言';
+
+  @override
+  String get restorePost => '還原文章';
+
+  @override
+  String get restoredComment => '已還原留言';
+
+  @override
+  String get restoredCommentFromDraft => '已從草稿還原留言';
+
+  @override
+  String get restoredCommunity => '已還原看板';
+
+  @override
+  String get restoredPost => '已還原文章';
+
+  @override
+  String get restoredPostFromDraft => '已從草稿還原文章';
+
+  @override
+  String get retry => '重試';
+
+  @override
+  String get rightLongSwipe => '向右長滑';
+
+  @override
+  String get rightShortSwipe => '向右短滑';
+
+  @override
+  String get save => '收藏';
+
+  @override
+  String get saveColor => '收藏色彩';
+
+  @override
+  String get saveSettings => '儲存設定';
+
+  @override
+  String get saved => '已收藏';
+
+  @override
+  String get scaled => '加權熱門';
+
+  @override
+  String get scrapeMissingLinkPreviews => '擷取缺少的連結預覽';
+
+  @override
+  String get screenReaderProfile => '螢幕閱讀器設定檔';
+
+  @override
+  String get screenReaderProfileDescription =>
+      '透過精簡整體元素並移除可能衝突的手勢，為螢幕閱讀器最佳化 Thunder。';
+
+  @override
+  String get search => '搜尋';
+
+  @override
+  String get searchByText => '依文字搜尋';
+
+  @override
+  String get searchByUrl => '依網址搜尋';
+
+  @override
+  String get searchComments => '搜尋留言';
+
+  @override
+  String searchCommentsFederatedWith(Object instance) {
+    return '搜尋與 $instance 聯邦的留言';
+  }
+
+  @override
+  String searchCommunitiesFederatedWith(Object instance) {
+    return '搜尋與 $instance 聯邦的看板';
+  }
+
+  @override
+  String searchInstance(Object instance) {
+    return '搜尋 $instance';
+  }
+
+  @override
+  String searchInstancesFederatedWith(Object instance) {
+    return '搜尋與 $instance 聯邦的站台';
+  }
+
+  @override
+  String get searchPostSearchType => '選擇文章搜尋類型';
+
+  @override
+  String searchPostsFederatedWith(Object instance) {
+    return '搜尋與 $instance 聯邦的文章';
+  }
+
+  @override
+  String get searchTerm => '搜尋關鍵字';
+
+  @override
+  String searchUsersFederatedWith(Object instance) {
+    return '搜尋與 $instance 聯邦的使用者';
+  }
+
+  @override
+  String get selectAccountToCommentAs => '選擇要以哪個帳號留言';
+
+  @override
+  String get selectAccountToPostAs => '選擇要以哪個帳號發文';
+
+  @override
+  String get selectAll => '全選';
+
+  @override
+  String get selectCommunity => '選擇看板（必填）';
+
+  @override
+  String get selectFeedType => '選擇動態類型';
+
+  @override
+  String get selectLanguage => '選擇語言';
+
+  @override
+  String get selectRecipient => '選擇收件人';
+
+  @override
+  String get selectSearchType => '選擇搜尋類型';
+
+  @override
+  String get selectText => '選取文字';
+
+  @override
+  String get send => '傳送';
+
+  @override
+  String get sendBackgroundTestLocalNotification => '傳送背景測試本機通知';
+
+  @override
+  String get sendBackgroundTestUnifiedPushNotification =>
+      '傳送背景測試 UnifiedPush 通知';
+
+  @override
+  String get sendTestLocalNotification => '傳送測試本機通知';
+
+  @override
+  String get sendTestUnifiedPushNotification => '傳送測試 UnifiedPush 通知';
+
+  @override
+  String get sensitiveContentWarning => '可能包含敏感內容，輕觸以顯示。';
+
+  @override
+  String get sentRequestForTestNotification => '已送出測試通知請求。';
+
+  @override
+  String serverErrorComments(Object message) {
+    return '取得更多留言時發生伺服器錯誤：$message';
+  }
+
+  @override
+  String get setAction => '設定操作';
+
+  @override
+  String get setLongPress => '設為長按操作';
+
+  @override
+  String get setShortPress => '設為短按操作';
+
+  @override
+  String get settingOverrideLabel => '這些設定會覆蓋 Thunder 的預設設定。';
+
+  @override
+  String settingTypeNotSupported(Object settingType) {
+    return '尚不支援 $settingType 類型的設定。';
+  }
+
+  @override
+  String get settings => '設定';
+
+  @override
+  String settingsExportedSuccessfully(Object savedFilePath) {
+    return '設定已成功儲存至「$savedFilePath」';
+  }
+
+  @override
+  String get settingsFeedCards => '這些設定適用於主動態中的卡片，實際點開文章時仍可使用所有操作。';
+
+  @override
+  String get settingsImportedSuccessfully => '設定已成功匯入！';
+
+  @override
+  String get settingsNotExportedSuccessfully => '設定未成功儲存，或操作已取消。';
+
+  @override
+  String get settingsNotImportedSuccessfully => '設定未成功匯入，或操作已取消。';
+
+  @override
+  String get settingsPage => '設定頁面';
+
+  @override
+  String get settingsPageAbout => '關於';
+
+  @override
+  String get settingsPageAccessibility => '無障礙功能';
+
+  @override
+  String get settingsPageAccount => '帳號';
+
+  @override
+  String get settingsPageAccountBlocks => '封鎖清單';
+
+  @override
+  String get settingsPageAccountLanguages => '討論語言';
+
+  @override
+  String get settingsPageAccountMedia => '管理媒體';
+
+  @override
+  String get settingsPageAppearance => '外觀';
+
+  @override
+  String get settingsPageAppearanceComments => '留言';
+
+  @override
+  String get settingsPageAppearancePosts => '文章';
+
+  @override
+  String get settingsPageAppearanceTheming => '佈景主題';
+
+  @override
+  String get settingsPageDebug => '除錯';
+
+  @override
+  String get settingsPageFilters => '篩選器';
+
+  @override
+  String get settingsPageFloatingActionButton => '浮動操作按鈕';
+
+  @override
+  String get settingsPageGeneral => '一般';
+
+  @override
+  String get settingsPageGestures => '手勢';
+
+  @override
+  String get settingsPageUserLabels => '使用者標籤';
+
+  @override
+  String get settingsPageVideo => '影片';
+
+  @override
+  String get share => '分享';
+
+  @override
+  String get shareComment => '分享留言連結';
+
+  @override
+  String get shareCommentLocal => '分享留言連結（我的站台）';
+
+  @override
+  String get shareCommunity => '分享看板';
+
+  @override
+  String get shareCommunityLink => '分享看板連結';
+
+  @override
+  String get shareCommunityLinkLocal => '分享看板連結（我的站台）';
+
+  @override
+  String get shareImage => '分享圖片';
+
+  @override
+  String get shareLemmyLink => '分享 Lemmy 連結';
+
+  @override
+  String get shareLink => '分享外部連結';
+
+  @override
+  String get shareMedia => '分享媒體';
+
+  @override
+  String get shareMediaLink => '分享媒體連結';
+
+  @override
+  String get shareOriginalLink => '分享原始連結';
+
+  @override
+  String get sharePost => '分享文章連結';
+
+  @override
+  String get sharePostLocal => '分享文章連結（我的站台）';
+
+  @override
+  String get shareThumbnail => '分享縮圖';
+
+  @override
+  String get shareThumbnailAsImage => '以圖片形式分享縮圖';
+
+  @override
+  String get shareUser => '分享使用者';
+
+  @override
+  String get shareUserLink => '分享使用者連結';
+
+  @override
+  String get shareUserLinkLocal => '分享使用者連結（我的站台）';
+
+  @override
+  String get showAll => '顯示全部';
+
+  @override
+  String get showBotAccounts => '顯示機器人帳號';
+
+  @override
+  String get showCommentActionButtons => '顯示留言操作按鈕';
+
+  @override
+  String get showCommunityDisplayNames => '顯示看板顯示名稱';
+
+  @override
+  String get showCrossPosts => '顯示轉貼';
+
+  @override
+  String get showEdgeToEdgeImages => '圖片滿版顯示';
+
+  @override
+  String get showExpandedTaglines => '顯示展開的標語';
+
+  @override
+  String get showFullDate => '顯示完整日期';
+
+  @override
+  String get showFullDateDescription => '在文章上顯示完整日期';
+
+  @override
+  String get showFullHeightImages => '顯示完整高度圖片';
+
+  @override
+  String get showHiddenPosts => '顯示已隱藏的文章';
+
+  @override
+  String get showInAppUpdateNotifications => '有新的 GitHub 版本時通知我';
+
+  @override
+  String get showLess => '顯示較少';
+
+  @override
+  String get showMore => '顯示更多';
+
+  @override
+  String get showNavigationLabels => '顯示導覽標籤';
+
+  @override
+  String get showNavigationLabelsDescription => '是否在底部導覽按鈕下方顯示文字標籤';
+
+  @override
+  String get showNsfwContent => '顯示 NSFW 內容';
+
+  @override
+  String get showOwnContent => '顯示自己的內容';
+
+  @override
+  String get showPassword => '顯示密碼';
+
+  @override
+  String get showPostAuthor => '顯示文章作者';
+
+  @override
+  String get showPostAuthorSubtitle => '在看板動態中一律會顯示文章作者';
+
+  @override
+  String get showPostCommunityFirst => '優先顯示看板與作者';
+
+  @override
+  String get showPostCommunityIcons => '顯示看板圖示';
+
+  @override
+  String get showPostSaveAction => '顯示收藏按鈕';
+
+  @override
+  String get showPostTextContentPreview => '顯示文字預覽';
+
+  @override
+  String get showPostTitleFirst => '優先顯示標題';
+
+  @override
+  String get showPostVoteActions => '顯示讚/倒讚按鈕';
+
+  @override
+  String get showReadPosts => '顯示已讀文章';
+
+  @override
+  String get showSavedContent => '顯示已收藏的內容';
+
+  @override
+  String get showScoreCounters => '顯示使用者分數';
+
+  @override
+  String get showScores => '顯示文章/留言分數';
+
+  @override
+  String get showTextPostIndicator => '顯示純文字文章標示';
+
+  @override
+  String get showThumbnailPreviewOnRight => '在右側顯示縮圖';
+
+  @override
+  String get showUnreadOnly => '僅顯示未讀';
+
+  @override
+  String get showUpdateChangelogs => '顯示更新紀錄';
+
+  @override
+  String get showUpdateChangelogsSubtitle => '更新後顯示變更清單';
+
+  @override
+  String get showUserAvatar => '顯示使用者頭像';
+
+  @override
+  String get showUserDisplayNames => '顯示使用者顯示名稱';
+
+  @override
+  String get showUserInstance => '顯示使用者所屬站台';
+
+  @override
+  String get sidebar => '側邊欄';
+
+  @override
+  String get sidebarBottomNavDoubleTapDescription => '雙擊底部導覽列以開啟側邊欄';
+
+  @override
+  String get sidebarBottomNavSwipeDescription => '滑動底部導覽列以開啟側邊欄';
+
+  @override
+  String get small => '小';
+
+  @override
+  String get somethingWentWrong => '哎呀，出了點問題！';
+
+  @override
+  String get sortBy => '排序方式';
+
+  @override
+  String get sortByTop => '依最高分排序';
+
+  @override
+  String get sortOptions => '排序選項';
+
+  @override
+  String get spoiler => '防雷';
+
+  @override
+  String get standard => '標準';
+
+  @override
+  String get stats => '統計';
+
+  @override
+  String get status => '狀態';
+
+  @override
+  String get submit => '送出';
+
+  @override
+  String get subscribe => '訂閱';
+
+  @override
+  String get subscribeToCommunity => '訂閱看板';
+
+  @override
+  String get subscribed => '已訂閱';
+
+  @override
+  String get subscriptionRequestSent => '已送出訂閱請求';
+
+  @override
+  String get subscriptions => '訂閱清單';
+
+  @override
+  String successfullyBannedUser(Object username) {
+    return '已停權 $username';
+  }
+
+  @override
+  String get successfullyBlocked => '已封鎖。';
+
+  @override
+  String successfullyBlockedCommunity(Object communityName) {
+    return '已封鎖 $communityName';
+  }
+
+  @override
+  String successfullyBlockedUser(Object username) {
+    return '已封鎖 $username';
+  }
+
+  @override
+  String successfullyUnbannedUser(Object username) {
+    return '已解除停權 $username';
+  }
+
+  @override
+  String get successfullyUnblocked => '已解除封鎖。';
+
+  @override
+  String successfullyUnblockedCommunity(Object communityName) {
+    return '已解除封鎖 $communityName';
+  }
+
+  @override
+  String successfullyUnblockedUser(Object username) {
+    return '已解除封鎖 $username';
+  }
+
+  @override
+  String get suchAs => '例如';
+
+  @override
+  String get suggestedTitle => '建議標題';
+
+  @override
+  String switchedAccount(Object username) {
+    return '已切換至 $username';
+  }
+
+  @override
+  String get system => '跟隨系統';
+
+  @override
+  String get systemDarkMode => '純黑模式';
+
+  @override
+  String get systemDarkModeDescription => '在深色模式下啟用純黑佈景主題';
+
+  @override
+  String get tabletMode => '平板模式（雙欄檢視）';
+
+  @override
+  String get tapToExit => '再按一次返回鍵即可退出';
+
+  @override
+  String get tappableAuthorCommunity => '可點擊的作者與看板';
+
+  @override
+  String get teal => '藍綠色';
+
+  @override
+  String get testBackgroundNotificationDescription =>
+      'Thunder 將會自動關閉，並嘗試在背景產生通知。（至少需要 15 分鐘。）';
+
+  @override
+  String get testBackgroundUnifiedPushNotificationDescription =>
+      'Thunder 將要求通知伺服器傳送延遲通知，然後自動關閉。（可能需要幾分鐘。）';
+
+  @override
+  String get text => '文字';
+
+  @override
+  String get textActions => '文字操作';
+
+  @override
+  String get theme => '佈景主題';
+
+  @override
+  String get themeAccentColor => '強調色';
+
+  @override
+  String get themePrimary => '主題主色';
+
+  @override
+  String get themeSecondary => '主題次色';
+
+  @override
+  String get themeTertiary => '主題第三色';
+
+  @override
+  String get theming => '佈景主題';
+
+  @override
+  String get thickness => '粗細';
+
+  @override
+  String get thisAccount => '此帳號';
+
+  @override
+  String get thumbnailUrl => '縮圖網址';
+
+  @override
+  String thunderHasBeenUpdated(Object version) {
+    return 'Thunder 已更新至 $version！';
+  }
+
+  @override
+  String thunderNotificationServer(Object server) {
+    return 'Thunder 通知伺服器：$server';
+  }
+
+  @override
+  String get timeoutComments => '錯誤：取得留言時逾時';
+
+  @override
+  String get timeoutErrorMessage => '等待回應逾時。';
+
+  @override
+  String get timeoutSaveComment => '錯誤：收藏留言時逾時';
+
+  @override
+  String get timeoutSavingPost => '錯誤：收藏文章時逾時。';
+
+  @override
+  String get timeoutUpvoteComment => '錯誤：對留言投票時逾時';
+
+  @override
+  String get timeoutVotingPost => '錯誤：對文章投票時逾時。';
+
+  @override
+  String get toggelRead => '切換已讀狀態';
+
+  @override
+  String get top => '最高分';
+
+  @override
+  String get topAll => '歷史最高分';
+
+  @override
+  String get topDay => '今日最高分';
+
+  @override
+  String get topHour => '過去 1 小時最高分';
+
+  @override
+  String get topMonth => '本月最高分';
+
+  @override
+  String get topNineMonths => '過去 9 個月最高分';
+
+  @override
+  String get topSixHour => '過去 6 小時最高分';
+
+  @override
+  String get topSixMonths => '過去 6 個月最高分';
+
+  @override
+  String get topThreeMonths => '過去 3 個月最高分';
+
+  @override
+  String get topTwelveHour => '過去 12 小時最高分';
+
+  @override
+  String get topWeek => '本週最高分';
+
+  @override
+  String get topYear => '今年最高分';
+
+  @override
+  String totalComments(Object x) {
+    return '$x 則留言';
+  }
+
+  @override
+  String totalPosts(Object x) {
+    return '$x 篇文章';
+  }
+
+  @override
+  String get totp => 'TOTP（選填）';
+
+  @override
+  String get transferredModToCommunity => '已轉移看板';
+
+  @override
+  String get translationsMayNotBeComplete => '請注意，翻譯可能尚未完全完成';
+
+  @override
+  String get trendingCommunities => '熱門看板';
+
+  @override
+  String get trySearchingFor => '試著搜尋…';
+
+  @override
+  String get unableToFindCommunity => '找不到看板';
+
+  @override
+  String unableToFindCommunityName(Object communityName) {
+    return '找不到看板「$communityName」';
+  }
+
+  @override
+  String get unableToFindCommunityOnInstance => '在所選使用者的站台上找不到該看板。';
+
+  @override
+  String get unableToFindInstance => '找不到站台';
+
+  @override
+  String get unableToFindLanguage => '找不到語言';
+
+  @override
+  String get unableToFindPost => '找不到文章';
+
+  @override
+  String get unableToFindUser => '找不到使用者';
+
+  @override
+  String unableToFindUserName(Object username) {
+    return '找不到使用者「$username」';
+  }
+
+  @override
+  String get unableToLoadImage => '無法載入圖片';
+
+  @override
+  String unableToLoadImageFrom(Object domain) {
+    return '無法從 $domain 載入圖片';
+  }
+
+  @override
+  String unableToLoadInstance(Object instance) {
+    return '無法載入 $instance';
+  }
+
+  @override
+  String get unableToLoadPost => '無法載入文章';
+
+  @override
+  String unableToLoadPostsFrominstance(Object instance) {
+    return '無法從 $instance 載入文章';
+  }
+
+  @override
+  String get unableToLoadReplies => '無法載入更多回覆。';
+
+  @override
+  String unableToNavigateToInstance(Object instanceHost) {
+    return '無法前往 $instanceHost，它可能不是有效的 Lemmy 站台。';
+  }
+
+  @override
+  String get unableToResolveReport => '無法處理檢舉';
+
+  @override
+  String unableToRetrieveChangelog(Object version) {
+    return '無法取得版本 $version 的更新紀錄。';
+  }
+
+  @override
+  String get unbanFromCommunity => '解除看板停權';
+
+  @override
+  String get unbannedUser => '已解除停權的使用者';
+
+  @override
+  String unbannedUserFromCommunity(Object username) {
+    return '已解除 $username 的看板停權';
+  }
+
+  @override
+  String get unblock => '解除封鎖';
+
+  @override
+  String get unblockCommunity => '解除封鎖看板';
+
+  @override
+  String get unblockCommunityInstance => '解除封鎖看板所屬站台';
+
+  @override
+  String get unblockInstance => '解除封鎖站台';
+
+  @override
+  String get unblockUser => '解除封鎖使用者';
+
+  @override
+  String get unblockUserInstance => '解除封鎖使用者所屬站台';
+
+  @override
+  String get understandEnable => '我了解，啟用';
+
+  @override
+  String get unexpectedError => '發生預期外的錯誤';
+
+  @override
+  String get unfavorite => '從最愛中移除';
+
+  @override
+  String get unfeaturedPost => '已取消精選文章';
+
+  @override
+  String get unhidCommunity => '已取消隱藏看板';
+
+  @override
+  String get unhide => '取消隱藏';
+
+  @override
+  String unifiedPushDistributorApp(Object app, Object count) {
+    return 'UnifiedPush 分發應用程式：$app（$count 個可用）';
+  }
+
+  @override
+  String get unifiedPushNotifications => 'UnifiedPush 通知';
+
+  @override
+  String unifiedPushServer(Object server) {
+    return 'UnifiedPush 伺服器：$server';
+  }
+
+  @override
+  String get unifiedpush => 'UnifiedPush';
+
+  @override
+  String get unlockPost => '解鎖文章';
+
+  @override
+  String get unlockedPost => '已解鎖的文章';
+
+  @override
+  String get unpinFromCommunity => '從看板取消置頂';
+
+  @override
+  String get unpinPostFromCommunity => '取消文章置頂';
+
+  @override
+  String get unpinnedPostFromCommunity => '已從看板取消文章置頂';
+
+  @override
+  String get unreachable => '無法連線';
+
+  @override
+  String get unresolved => '未解決';
+
+  @override
+  String get unsubscribe => '取消訂閱';
+
+  @override
+  String get unsubscribeFromCommunity => '取消訂閱看板';
+
+  @override
+  String get unsubscribePending => '取消訂閱（訂閱待審核）';
+
+  @override
+  String get unsubscribed => '已取消訂閱';
+
+  @override
+  String get untitledCommentDraft => '未命名的留言草稿';
+
+  @override
+  String get untitledPostDraft => '未命名的文章草稿';
+
+  @override
+  String updateReleased(Object version) {
+    return '已發布新版本：$version';
+  }
+
+  @override
+  String get uploadImage => '上傳圖片';
+
+  @override
+  String uploadedDate(Object date) {
+    return '上傳時間：$date';
+  }
+
+  @override
+  String get upvote => '讚';
+
+  @override
+  String get upvoteColor => '按讚色彩';
+
+  @override
+  String get upvoted => '已按讚';
+
+  @override
+  String get uriNotSupported => '目前尚未支援此類型的連結。';
+
+  @override
+  String get url => '網址';
+
+  @override
+  String get useAdvancedShareSheet => '使用進階分享選單';
+
+  @override
+  String get useApplePushNotifications => '使用 APNs 通知';
+
+  @override
+  String get useApplePushNotificationsDescription => '使用 Apple 的推播通知服務';
+
+  @override
+  String get useCompactView => '開啟為精簡文章風格，關閉為大圖風格。';
+
+  @override
+  String get useLocalNotifications => '使用本機通知（實驗性）';
+
+  @override
+  String get useLocalNotificationsDescription => '定期在背景檢查通知';
+
+  @override
+  String get useMaterialYouTheme => '使用 Material You 佈景主題';
+
+  @override
+  String get useMaterialYouThemeDescription => '覆蓋目前所選的自訂佈景主題';
+
+  @override
+  String get useProfilePictureForDrawer => '側邊欄圖示使用個人頭像';
+
+  @override
+  String get useProfilePictureForDrawerSubtitle => '登入後，以使用者頭像取代側邊欄圖示';
+
+  @override
+  String useSuggestedTitle(Object title) {
+    return '使用建議標題：$title';
+  }
+
+  @override
+  String get useUnifiedPushNotifications => '使用 UnifiedPush 通知';
+
+  @override
+  String get useUnifiedPushNotificationsDescription => '需要相容的應用程式';
+
+  @override
+  String get user => '使用者';
+
+  @override
+  String get userActions => '使用者操作';
+
+  @override
+  String userEntry(Object username) {
+    return '使用者「$username」';
+  }
+
+  @override
+  String get userFormat => '使用者顯示格式';
+
+  @override
+  String get userLabelHint => '這是我最喜歡的使用者';
+
+  @override
+  String get userLabels => '使用者標籤';
+
+  @override
+  String get userLabelsSettingsPageDescription => '您可以新增、修改或移除與使用者相關聯的標籤。';
+
+  @override
+  String get userNameColor => '使用者名稱色彩';
+
+  @override
+  String get userNameThickness => '使用者名稱粗細';
+
+  @override
+  String get userNotLoggedIn => '使用者未登入';
+
+  @override
+  String get userProfiles => '個人檔案';
+
+  @override
+  String get userSettingDescription => '這些設定會與您的 Lemmy 帳號同步，且僅套用至個別帳號。';
+
+  @override
+  String get userStyle => '使用者樣式';
+
+  @override
+  String get username => '使用者名稱';
+
+  @override
+  String get usernameFormattingRedirect => '想找使用者名稱格式設定嗎？';
+
+  @override
+  String get users => '使用者';
+
+  @override
+  String versionNumber(Object version) {
+    return '版本 $version';
+  }
+
+  @override
+  String get video => '影片';
+
+  @override
+  String get videoAutoFullscreen => '自動全螢幕';
+
+  @override
+  String get videoAutoLoop => '循環播放影片';
+
+  @override
+  String get videoAutoMute => '影片預設靜音';
+
+  @override
+  String get videoAutoPlay => '自動播放影片';
+
+  @override
+  String get videoDefaultPlaybackSpeed => '預設播放速度';
+
+  @override
+  String get videoLinkHandlingExternal => '以外部應用程式播放影片';
+
+  @override
+  String get videoPlayerInApp => '使用 Thunder 內建播放器';
+
+  @override
+  String get videoPlayerMode => '播放器模式';
+
+  @override
+  String get viewAll => '檢視全部';
+
+  @override
+  String get viewAllComments => '檢視所有留言';
+
+  @override
+  String get viewCommentSource => '檢視留言原始碼';
+
+  @override
+  String get viewModlog => '檢視管理紀錄';
+
+  @override
+  String get viewOriginal => '檢視原文';
+
+  @override
+  String get viewPostAsDifferentAccount => '以其他帳號檢視文章';
+
+  @override
+  String get viewPostSource => '檢視文章原始碼';
+
+  @override
+  String get viewSource => '檢視原始碼';
+
+  @override
+  String get viewingAll => '檢視全部';
+
+  @override
+  String visibility(Object visibility) {
+    return '可見性：$visibility';
+  }
+
+  @override
+  String get visitCommunity => '前往看板';
+
+  @override
+  String get visitCommunityInstance => '前往看板所屬站台';
+
+  @override
+  String get visitInstance => '前往站台';
+
+  @override
+  String get visitUserInstance => '前往使用者所屬站台';
+
+  @override
+  String get visitUserProfile => '檢視個人檔案';
+
+  @override
+  String get warning => '警告';
+
+  @override
+  String xDownvotes(Object x) {
+    return '$x 個倒讚';
+  }
+
+  @override
+  String xScore(Object x) {
+    return '$x 分';
+  }
+
+  @override
+  String xUpvotes(Object x) {
+    return '$x 個讚';
+  }
+
+  @override
+  String xYearsOld(num count, Object x) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$x 歲',
+      one: '$x 歲',
+      zero: '$x 歲',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get yes => '是';
+
+  @override
+  String get youMustSelectAJsonFile => '您必須選擇一個 .json 檔案。';
+}

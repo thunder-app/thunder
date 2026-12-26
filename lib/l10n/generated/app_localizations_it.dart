@@ -2946,7 +2946,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String unbannedUserFromCommunity(Object username) {
-    return 'Sbanna Utente dalla Comunità';
+    return 'Sbannato $username dalla comunità';
   }
 
   @override
