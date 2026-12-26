@@ -541,7 +541,7 @@ class FeedBloc extends Bloc<FeedEvent, FeedState> {
           case FeedType.community:
             // Fetch community information
             try {
-              final result = await communityRepository.getCommunity(id: event.communityId, name: event.communityName);
+              final result = await communityRepository.getCommunity(id: event.communityId, name: event.communityId == null ? event.communityName : null);
               community = result.community;
               communityInstance = result.site;
               communityModerators = result.moderators;
@@ -594,7 +594,7 @@ class FeedBloc extends Bloc<FeedEvent, FeedState> {
           cursor: null,
           feedListType: event.feedListType,
           postSortType: event.postSortType,
-          communityId: event.communityId,
+          communityId: event.communityId ?? community?.id,
           communityName: event.communityName,
           userId: event.userId ?? user?.id,
           username: event.username,
@@ -626,7 +626,7 @@ class FeedBloc extends Bloc<FeedEvent, FeedState> {
             communityModerators: communityModerators,
             user: user,
             userModerates: userModerates,
-            communityId: event.communityId,
+            communityId: event.communityId ?? community?.id,
             communityName: event.communityName,
             userId: event.userId ?? user?.id,
             username: event.username,
