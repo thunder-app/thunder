@@ -42,6 +42,9 @@ class _ThunderVideoPlayerState extends State<ThunderVideoPlayer> {
 
   @override
   void dispose() async {
+    // Bring back the system bars if the player is closed while in fullscreen.
+    if (isFullScreen) SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge, overlays: SystemUiOverlay.values);
+
     timer?.cancel();
     debounceTimer?.cancel();
     _videoPlayerController.dispose();
@@ -103,6 +106,8 @@ class _ThunderVideoPlayerState extends State<ThunderVideoPlayer> {
     });
 
     _videoPlayerController.initialize().then((value) {
+      if (!mounted) return;
+
       setState(() {
         isFullScreen = videoState.videoAutoFullscreen;
         if (isFullScreen) {
