@@ -313,13 +313,19 @@ class SearchBloc extends Bloc<SearchEvent, SearchState> {
   }
 
   void _onFiltersUpdated(SearchFiltersUpdated event, Emitter<SearchState> emit) {
+    final searchType = event.searchType ?? state.searchType;
+    final feedListType = event.feedListType ?? state.feedListType;
+
+    // Users cannot be subscribed to, so that filter would never return any results.
+    final isUnsupportedFeedListType = searchType == MetaSearchType.users && feedListType == FeedListType.subscribed;
+
     emit(
       state.copyWith(
         searchSortType: event.sortType ?? _searchUnset,
         sortTypeIcon: event.sortTypeIcon ?? _searchUnset,
         sortTypeLabel: event.sortTypeLabel ?? _searchUnset,
-        searchType: event.searchType,
-        feedListType: event.feedListType,
+        searchType: searchType,
+        feedListType: isUnsupportedFeedListType ? FeedListType.all : feedListType,
         searchByUrl: event.searchByUrl,
         communityFilter: event.communityFilter ?? _searchUnset,
         communityFilterName: event.communityFilterName ?? _searchUnset,
