@@ -43,7 +43,8 @@ Future<FeedResult> fetchFeedItems({
         postSortType: postSortType,
         feedListType: feedListType,
         communityId: communityId,
-        communityName: communityName,
+        // Prefer the ID, since some servers match community names case-sensitively.
+        communityName: communityId == null ? communityName : null,
         showHidden: showHidden,
         showSaved: showSaved,
       );

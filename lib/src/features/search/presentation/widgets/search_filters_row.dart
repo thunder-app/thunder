@@ -85,7 +85,7 @@ class _SearchFiltersRowState extends State<SearchFiltersRow> {
                     _SortChip(onShowSortPicker: widget.onShowSortPicker),
                     if (widget.community == null) ...[
                       const SizedBox(width: 10),
-                      _FeedTypeChip(onSearch: widget.onSearch),
+                      _FeedTypeChip(showSubscribed: state.searchType != MetaSearchType.users, onSearch: widget.onSearch),
                       if (!(state.searchType == MetaSearchType.users || state.searchType == MetaSearchType.communities)) ...[
                         const SizedBox(width: 10),
                         _CommunityFilterChip(account: widget.account, onSearch: widget.onSearch),
@@ -208,9 +208,10 @@ class _SortChip extends StatelessWidget {
 
 /// Chip widget for selecting feed type (All, Local, Subscribed).
 class _FeedTypeChip extends StatelessWidget {
+  final bool showSubscribed;
   final VoidCallback onSearch;
 
-  const _FeedTypeChip({required this.onSearch});
+  const _FeedTypeChip({required this.showSubscribed, required this.onSearch});
 
   @override
   Widget build(BuildContext context) {
@@ -230,7 +231,7 @@ class _FeedTypeChip extends StatelessWidget {
               builder: (ctx) => ThunderBottomSheetListPicker(
                 title: l10n.selectFeedType,
                 items: [
-                  ThunderListPickerItem(label: l10n.subscribed, payload: FeedListType.subscribed, icon: Icons.view_list_rounded),
+                  if (showSubscribed) ThunderListPickerItem(label: l10n.subscribed, payload: FeedListType.subscribed, icon: Icons.view_list_rounded),
                   ThunderListPickerItem(label: l10n.local, payload: FeedListType.local, icon: Icons.home_rounded),
                   ThunderListPickerItem(label: l10n.all, payload: FeedListType.all, icon: Icons.grid_view_rounded),
                 ],
