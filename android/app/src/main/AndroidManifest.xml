@@ -81,6 +81,7 @@
               <data android:host="aussie.zone" />
               <data android:host="awful.systems" />
               <data android:host="beehaw.org" />
+              <data android:host="community.asin-hhc.org" />
               <data android:host="cozyver.se" />
               <data android:host="discuss.online" />
               <data android:host="discuss.tchncs.de" />
@@ -131,6 +132,7 @@
               <data android:host="sopuli.xyz" />
               <data android:host="startrek.website" />
               <data android:host="szmer.info" />
+              <data android:host="test2.lemmy.ddenis.info" />
               <data android:host="ttrpg.network" />
               <!--#INSTANCE_LIST_END#-->
             </intent-filter>

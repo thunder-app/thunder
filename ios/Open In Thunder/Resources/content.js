@@ -5,6 +5,7 @@ let instances = [
     "aussie.zone",
     "awful.systems",
     "beehaw.org",
+    "community.asin-hhc.org",
     "cozyver.se",
     "discuss.online",
     "discuss.tchncs.de",
@@ -55,6 +56,7 @@ let instances = [
     "sopuli.xyz",
     "startrek.website",
     "szmer.info",
+    "test2.lemmy.ddenis.info",
     "ttrpg.network"
 ];
 
